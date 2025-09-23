@@ -107,7 +107,7 @@ async def create_contact_message(contact_data: ContactMessageCreate):
 @api_router.get("/contact", response_model=dict)
 async def get_contact_messages():
     try:
-        messages = await db.contact_messages.find().sort("createdAt", -1).to_list(100)
+        messages = await db.contact_messages.find({}, {"_id": 0}).sort("createdAt", -1).to_list(100)
         return {"messages": messages}
     except Exception as e:
         logging.error(f"Error fetching contact messages: {e}")
