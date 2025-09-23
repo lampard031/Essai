@@ -244,11 +244,7 @@ metadata:
   run_ui: false
 
 test_plan:
-  current_focus:
-    - "API Contact Messages"
-    - "API Winners Management"
-    - "API Reservations"
-    - "MongoDB Models"
+  current_focus: []
   stuck_tasks: []
   test_all: false
   test_priority: "high_first"
