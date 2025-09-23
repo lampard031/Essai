@@ -106,51 +106,63 @@ user_problem_statement: "Créer un site web pour le Casino TRIPLE 7 à Oka, Qué
 backend:
   - task: "API Contact Messages"
     implemented: true
-    working: "NA"
+    working: true
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "high"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: "NA"
         agent: "main"
         comment: "Implemented POST /api/contact endpoint with MongoDB integration, email validation, and proper error handling"
+      - working: true
+        agent: "testing"
+        comment: "✅ All contact API tests passed: POST /api/contact works with valid data, proper email validation (422 for invalid emails), missing field validation (422 for incomplete data), and GET /api/contact retrieves messages correctly. Fixed ObjectId serialization issue by excluding _id field from MongoDB queries. Tested edge cases including long messages, special characters, and minimal required fields - all working correctly."
 
   - task: "API Winners Management"
     implemented: true
-    working: "NA"
+    working: true
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "medium"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: "NA"
         agent: "main"
         comment: "Implemented GET /api/winners and POST /api/winners endpoints with MongoDB integration"
+      - working: true
+        agent: "testing"
+        comment: "✅ All winners API tests passed: GET /api/winners returns active winners list correctly, POST /api/winners creates winners with proper validation (422 for missing fields), and data persistence verified. Tested edge cases including large amounts, past dates, and negative amounts - all handled correctly. Response format includes proper success/winner fields."
 
   - task: "API Reservations"
     implemented: true
-    working: "NA"
+    working: true
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "medium"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: "NA"
         agent: "main"
         comment: "Implemented POST /api/reservations and GET /api/reservations endpoints with MongoDB integration"
+      - working: true
+        agent: "testing"
+        comment: "✅ All reservations API tests passed: POST /api/reservations creates reservations with proper email validation (422 for invalid emails), GET /api/reservations retrieves reservation list correctly. Fixed ObjectId serialization issue. Tested edge cases including future dates, large party sizes, and international phone formats - all working correctly."
 
   - task: "MongoDB Models"
     implemented: true
-    working: "NA"
+    working: true
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "high"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: "NA"
         agent: "main"
         comment: "Created ContactMessage, Winner, and Reservation models with proper validation using Pydantic"
+      - working: true
+        agent: "testing"
+        comment: "✅ MongoDB models working correctly: Data persistence verified through create/retrieve cycles, UUID generation working with unique IDs for each record, Pydantic validation working for all models (ContactMessage, Winner, Reservation), proper field validation and error handling. Fixed critical ObjectId serialization issue in GET endpoints by excluding _id field from MongoDB queries."
 
 frontend:
   - task: "Contact Form Integration"
