@@ -1,6 +1,6 @@
 import React from "react";
 import "./App.css";
-import { BrowserRouter } from "react-router-dom";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 // Import components
 import Header from "./components/Header";
@@ -9,19 +9,29 @@ import WinnersCarousel from "./components/WinnersCarousel";
 import Services from "./components/Services";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import AdminPage from "./components/AdminPage";
+
+const HomePage = () => (
+  <>
+    <Header />
+    <main>
+      <Hero />
+      <WinnersCarousel />
+      <Services />
+      <Contact />
+    </main>
+    <Footer />
+  </>
+);
 
 function App() {
   return (
     <div className="App">
       <BrowserRouter>
-        <Header />
-        <main>
-          <Hero />
-          <WinnersCarousel />
-          <Services />
-          <Contact />
-        </main>
-        <Footer />
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/admin" element={<AdminPage />} />
+        </Routes>
       </BrowserRouter>
     </div>
   );
