@@ -117,7 +117,7 @@ async def get_contact_messages():
 @api_router.get("/winners", response_model=dict)
 async def get_winners():
     try:
-        winners = await db.winners.find({"isActive": True}).sort("date", -1).limit(10).to_list(10)
+        winners = await db.winners.find({"isActive": True}, {"_id": 0}).sort("date", -1).limit(10).to_list(10)
         return {"winners": winners}
     except Exception as e:
         logging.error(f"Error fetching winners: {e}")
