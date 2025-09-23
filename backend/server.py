@@ -157,7 +157,7 @@ async def create_reservation(reservation_data: ReservationCreate):
 @api_router.get("/reservations", response_model=dict)
 async def get_reservations():
     try:
-        reservations = await db.reservations.find().sort("createdAt", -1).to_list(100)
+        reservations = await db.reservations.find({}, {"_id": 0}).sort("createdAt", -1).to_list(100)
         return {"reservations": reservations}
     except Exception as e:
         logging.error(f"Error fetching reservations: {e}")
