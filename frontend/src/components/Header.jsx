@@ -3,10 +3,13 @@ import { Button } from './ui/button';
 import { Sheet, SheetContent, SheetTrigger } from './ui/sheet';
 import { Menu, Phone, MapPin } from 'lucide-react';
 import { mockData } from '../mockData';
+import { useLanguage } from '../context/LanguageContext';
+import LanguageSelector from './LanguageSelector';
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const { t } = useLanguage();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -23,6 +26,13 @@ const Header = () => {
       setIsMobileMenuOpen(false);
     }
   };
+
+  const navigation = [
+    { id: 'accueil', label: t('nav.home'), href: '#hero' },
+    { id: 'gagnants', label: t('nav.winners'), href: '#winners' },
+    { id: 'services', label: t('nav.services'), href: '#services' },
+    { id: 'contact', label: t('nav.contact'), href: '#contact' }
+  ];
 
   return (
     <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
@@ -47,7 +57,7 @@ const Header = () => {
 
           {/* Navigation Desktop */}
           <nav className="hidden lg:flex items-center space-x-8">
-            {mockData.navigation.map((item) => (
+            {navigation.map((item) => (
               <button
                 key={item.id}
                 onClick={() => scrollToSection(item.href)}
@@ -59,8 +69,9 @@ const Header = () => {
             ))}
           </nav>
 
-          {/* Contact Info & CTA Desktop */}
+          {/* Contact Info, Language Selector & CTA Desktop */}
           <div className="hidden lg:flex items-center space-x-4">
+            <LanguageSelector />
             <div className="flex items-center space-x-2 text-sm text-white/80">
               <Phone className="h-4 w-4 text-yellow-400" />
               <span>{mockData.casinoInfo.phone}</span>
@@ -69,7 +80,7 @@ const Header = () => {
               className="bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-semibold px-6 py-2 rounded-full shadow-lg hover:shadow-red-500/25 transition-all duration-300 transform hover:scale-105"
               onClick={() => scrollToSection('#contact')}
             >
-              Réserver
+              {t('nav.reserve')}
             </Button>
           </div>
 
@@ -88,9 +99,14 @@ const Header = () => {
                   </h2>
                   <p className="text-yellow-300/80">Casino • Oka, Québec</p>
                 </div>
+
+                {/* Language Selector Mobile */}
+                <div className="flex justify-center">
+                  <LanguageSelector />
+                </div>
                 
                 <nav className="flex flex-col space-y-4">
-                  {mockData.navigation.map((item) => (
+                  {navigation.map((item) => (
                     <button
                       key={item.id}
                       onClick={() => scrollToSection(item.href)}
@@ -114,7 +130,7 @@ const Header = () => {
                     className="w-full bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-semibold py-3 rounded-full shadow-lg"
                     onClick={() => scrollToSection('#contact')}
                   >
-                    Réserver Maintenant
+                    {t('nav.reserve')}
                   </Button>
                 </div>
               </div>
