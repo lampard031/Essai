@@ -28,6 +28,8 @@ const AdminDashboard = ({ onLogout }) => {
   const [winners, setWinners] = useState([]);
   const [contactMessages, setContactMessages] = useState([]);
   const [reservations, setReservations] = useState([]);
+  const [events, setEvents] = useState([]);
+  const [promotions, setPromotions] = useState([]);
   const [isLoading, setIsLoading] = useState(false);
   const [newWinner, setNewWinner] = useState({
     name: '',
@@ -35,6 +37,25 @@ const AdminDashboard = ({ onLogout }) => {
     game: '',
     date: new Date().toISOString().split('T')[0],
     photo: ''
+  });
+  const [newEvent, setNewEvent] = useState({
+    title: '',
+    description: '',
+    date: new Date().toISOString().split('T')[0],
+    time: '',
+    price: '',
+    image: '',
+    category: 'general'
+  });
+  const [newPromotion, setNewPromotion] = useState({
+    title: '',
+    description: '',
+    startDate: new Date().toISOString().split('T')[0],
+    endDate: new Date().toISOString().split('T')[0],
+    discountPercent: '',
+    discountAmount: '',
+    code: '',
+    image: ''
   });
 
   useEffect(() => {
