@@ -211,6 +211,107 @@ class ReservationDB:
             rows = cursor.fetchall()
             return [dict(row) for row in rows]
 
+class EventDB:
+    @staticmethod
+    def create(event_data):
+        """Créer un nouveau événement"""
+        with get_db_connection() as conn:
+            cursor = conn.cursor()
+            cursor.execute('''
+                INSERT INTO events (id, title, description, date, time, price, image, category, isActive, createdAt)
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            ''', (
+                event_data['id'],
+                event_data['title'],
+                event_data['description'],
+                event_data['date'],
+                event_data['time'],
+                event_data.get('price'),
+                event_data.get('image'),
+                event_data.get('category', 'general'),
+                event_data.get('isActive', True),
+                event_data['createdAt']
+            ))
+            conn.commit()
+            return event_data
+    
+    @staticmethod
+    def get_all(limit=100):
+        """Récupérer tous les événements"""
+        with get_db_connection() as conn:
+            cursor = conn.cursor()
+            cursor.execute('''
+                SELECT * FROM events 
+                ORDER BY date DESC 
+                LIMIT ?
+            ''', (limit,))
+            rows = cursor.fetchall()
+            return [dict(row) for row in rows]
+    
+    @staticmethod
+    def get_active():
+        """Récupérer les événements actifs"""
+        with get_db_connection() as conn:
+            cursor = conn.cursor()
+            cursor.execute('''
+                SELECT * FROM events 
+                WHERE isActive = 1 
+                ORDER BY date ASC
+            ''')
+            rows = cursor.fetchall()
+            return [dict(row) for row in rows]
+
+class PromotionDB:
+    @staticmethod
+    def create(promotion_data):
+        """Créer une nouvelle promotion"""
+        with get_db_connection() as conn:
+            cursor = conn.cursor()
+            cursor.execute('''
+                INSERT INTO promotions (id, title, description, startDate, endDate, discountPercent, discountAmount, code, image, isActive, createdAt)
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            ''', (
+                promotion_data['id'],
+                promotion_data['title'],
+                promotion_data['description'],
+                promotion_data['startDate'],
+                promotion_data['endDate'],
+                promotion_data.get('discountPercent'),
+                promotion_data.get('discountAmount'),
+                promotion_data.get('code'),
+                promotion_data.get('image'),
+                promotion_data.get('isActive', True),
+                promotion_data['createdAt']
+            ))
+            conn.commit()
+            return promotion_data
+    
+    @staticmethod
+    def get_all(limit=100):
+        """Récupérer toutes les promotions"""
+        with get_db_connection() as conn:
+            cursor = conn.cursor()
+            cursor.execute('''
+                SELECT * FROM promotions 
+                ORDER BY createdAt DESC 
+                LIMIT ?
+            ''', (limit,))
+            rows = cursor.fetchall()
+            return [dict(row) for row in rows]
+    
+    @staticmethod
+    def get_active():
+        """Récupérer les promotions actives"""
+        with get_db_connection() as conn:
+            cursor = conn.cursor()
+            cursor.execute('''
+                SELECT * FROM promotions 
+                WHERE isActive = 1 
+                ORDER BY startDate ASC
+            ''')
+            rows = cursor.fetchall()
+            return [dict(row) for row in rows]
+
 # Initialiser la base de données au démarrage
 if __name__ == "__main__":
     init_database()
