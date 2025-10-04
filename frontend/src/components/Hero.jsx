@@ -78,7 +78,7 @@ const Hero = () => {
       </div>
 
       {/* Hero Content */}
-      <div className="relative z-20 text-center max-w-6xl mx-auto px-4">
+      <div className="relative z-20 text-center max-w-6xl mx-auto px-4 py-8">
         {/* Casino Logo */}
         <div className="mb-8 animate-fade-in-up">
           <img 
