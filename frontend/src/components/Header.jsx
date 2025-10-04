@@ -8,6 +8,7 @@ import LanguageSelector from './LanguageSelector';
 
 const Header = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [activeDropdown, setActiveDropdown] = useState(null);
   const { t } = useLanguage();
 
   const scrollToSection = (href) => {
