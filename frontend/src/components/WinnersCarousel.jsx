@@ -119,7 +119,7 @@ const WinnersCarousel = () => {
 
                       {/* Amount Display */}
                       <div className="text-center">
-                        <div className="bg-gradient-to-r from-yellow-500/20 to-red-500/20 rounded-2xl p-6 border border-yellow-400/30">
+                        <div className="bg-yellow-500/20 rounded-2xl p-6 border border-yellow-500/30">
                           <p className="text-sm text-yellow-300/80 font-medium mb-2">GAINS</p>
                           <p className="text-4xl font-bold text-transparent bg-gradient-to-r from-yellow-400 to-red-500 bg-clip-text">
                             {formatAmount(winner.amount)}
