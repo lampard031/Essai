@@ -105,9 +105,10 @@ const Header = () => {
                     alt="TRIPLE 7 Casino" 
                     className="h-16 w-auto mx-auto mb-4"
                   />
-                  <h2 className="text-2xl font-bold text-transparent bg-gradient-to-r from-yellow-400 to-red-500 bg-clip-text mb-2">
+                  <h2 className="text-2xl font-bold text-white mb-2">
                     TRIPLE 7
                   </h2>
+                  <div className="w-16 h-0.5 bg-red-600 mx-auto mb-2"></div>
                   <p className="text-yellow-300/80">Casino • Oka, Québec</p>
                 </div>
 
@@ -122,7 +123,7 @@ const Header = () => {
                     <button
                       key={item.id}
                       onClick={() => scrollToSection(item.href)}
-                      className="text-left text-white/90 hover:text-yellow-400 transition-colors duration-300 font-medium py-3 px-4 rounded-lg hover:bg-white/5 border-b border-white/10 last:border-b-0"
+                      className="text-left text-white/90 hover:text-yellow-400 transition-colors duration-300 font-medium py-3 px-4 rounded-sm hover:bg-white/5 border-b border-white/10 last:border-b-0 uppercase tracking-wide text-sm"
                     >
                       {item.label}
                     </button>
@@ -139,23 +140,49 @@ const Header = () => {
                     <span>Oka, Québec</span>
                   </div>
                   <Button 
-                    className="w-full bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-semibold py-3 rounded-full shadow-lg mb-4"
+                    className="w-full bg-red-600 hover:bg-red-700 text-white font-semibold py-3 rounded-sm shadow-lg mb-4"
                     onClick={() => scrollToSection('#contact')}
                   >
                     {t('nav.reserve')}
                   </Button>
                   <Button 
                     variant="outline"
-                    className="w-full border-2 border-yellow-400 text-yellow-400 hover:bg-yellow-400 hover:text-black font-semibold py-3 rounded-full backdrop-blur-sm"
+                    className="w-full border-2 border-yellow-400 text-yellow-400 hover:bg-yellow-400 hover:text-black font-semibold py-3 rounded-sm backdrop-blur-sm"
                     onClick={openLocation}
                   >
                     <MapPin className="h-4 w-4 mr-2" />
-                    Localisation
+                    Visite
                   </Button>
                 </div>
               </div>
             </SheetContent>
           </Sheet>
+
+          {/* Logo central sur mobile */}
+          <div className="flex items-center space-x-2">
+            <img 
+              src="https://customer-assets.emergentagent.com/job_bfcf573f-3f35-45ed-8482-517185aee71f/artifacts/89y4fcq0_Untitled%20design%20%281%29.png" 
+              alt="TRIPLE 7 Casino" 
+              className="h-8 w-auto"
+            />
+            <div>
+              <h1 className="text-lg font-bold text-white tracking-wider">
+                TRIPLE 7
+              </h1>
+              <div className="w-10 h-0.5 bg-red-600 mt-0.5"></div>
+            </div>
+          </div>
+
+          {/* Bouton Localisation à droite - Style Playground */}
+          <div 
+            className="flex flex-col items-center space-y-1 cursor-pointer group"
+            onClick={openLocation}
+          >
+            <div className="w-12 h-12 bg-black border border-white/20 rounded-sm flex items-center justify-center group-hover:bg-white/10 transition-all duration-300">
+              <MapPin className="h-6 w-6 text-white" strokeWidth={2.5} />
+            </div>
+            <span className="text-xs text-white font-medium tracking-wide">Visite</span>
+          </div>
         </div>
       </div>
     </header>
