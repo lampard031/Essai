@@ -155,19 +155,41 @@ const Header = () => {
           </div>
         </div>
 
-        {/* VERSION MOBILE - Style Playground */}
+        {/* VERSION MOBILE - Menu transparent à droite */}
         <div className="lg:hidden flex items-center justify-between">
           
-          {/* Bouton Menu à gauche - Style Playground */}
-          <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
-            <SheetTrigger asChild>
-              <div className="flex flex-col items-center space-y-1 cursor-pointer group">
-                <div className="w-12 h-12 bg-black border border-white/20 rounded-sm flex items-center justify-center group-hover:bg-white/10 transition-all duration-300">
-                  <Menu className="h-6 w-6 text-white" strokeWidth={2.5} />
-                </div>
-                <span className="text-xs text-white font-medium tracking-wide">Menu</span>
+          {/* Logo seul sur mobile */}
+          <div className="flex items-center">
+            <img 
+              src="https://customer-assets.emergentagent.com/job_bfcf573f-3f35-45ed-8482-517185aee71f/artifacts/89y4fcq0_Untitled%20design%20%281%29.png" 
+              alt="TRIPLE 7 Casino" 
+              className="h-12 w-auto"
+            />
+          </div>
+
+          {/* Boutons à droite - Menu et Visite */}
+          <div className="flex items-center space-x-3">
+            {/* Bouton Visite */}
+            <div 
+              className="flex flex-col items-center space-y-1 cursor-pointer group"
+              onClick={openLocation}
+            >
+              <div className="w-12 h-12 bg-transparent border border-white/30 rounded-sm flex items-center justify-center group-hover:bg-white/10 transition-all duration-300">
+                <MapPin className="h-6 w-6 text-white" strokeWidth={2.5} />
               </div>
-            </SheetTrigger>
+              <span className="text-xs text-white font-medium tracking-wide">Visite</span>
+            </div>
+
+            {/* Bouton Menu transparent */}
+            <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
+              <SheetTrigger asChild>
+                <div className="flex flex-col items-center space-y-1 cursor-pointer group">
+                  <div className="w-12 h-12 bg-transparent border border-white/30 rounded-sm flex items-center justify-center group-hover:bg-white/10 transition-all duration-300">
+                    <Menu className="h-6 w-6 text-white" strokeWidth={2.5} />
+                  </div>
+                  <span className="text-xs text-white font-medium tracking-wide">Menu</span>
+                </div>
+              </SheetTrigger>
             <SheetContent side="right" className="w-80 bg-black/95 backdrop-blur-md border-red-600/20">
               <div className="flex flex-col space-y-6 mt-8">
                 {/* Logo dans le menu */}
