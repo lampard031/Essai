@@ -98,14 +98,6 @@ const AdminLogin = ({ onLogin }) => {
               {isLoading ? 'Connexion...' : 'Se connecter'}
             </Button>
           </form>
-
-          <div className="mt-6 p-3 bg-yellow-500/10 border border-yellow-500/30 rounded-lg">
-            <p className="text-yellow-200 text-xs text-center">
-              <strong>Identifiants par défaut:</strong><br/>
-              Utilisateur: admin<br/>
-              Mot de passe: casino2024
-            </p>
-          </div>
         </CardContent>
       </Card>
     </div>
