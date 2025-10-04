@@ -57,6 +57,39 @@ def init_database():
             )
         ''')
         
+        # Table des événements
+        cursor.execute('''
+            CREATE TABLE IF NOT EXISTS events (
+                id TEXT PRIMARY KEY,
+                title TEXT NOT NULL,
+                description TEXT NOT NULL,
+                date TEXT NOT NULL,
+                time TEXT NOT NULL,
+                price REAL,
+                image TEXT,
+                category TEXT DEFAULT 'general',
+                isActive BOOLEAN DEFAULT 1,
+                createdAt TEXT DEFAULT CURRENT_TIMESTAMP
+            )
+        ''')
+        
+        # Table des promotions
+        cursor.execute('''
+            CREATE TABLE IF NOT EXISTS promotions (
+                id TEXT PRIMARY KEY,
+                title TEXT NOT NULL,
+                description TEXT NOT NULL,
+                startDate TEXT NOT NULL,
+                endDate TEXT NOT NULL,
+                discountPercent INTEGER,
+                discountAmount REAL,
+                code TEXT,
+                image TEXT,
+                isActive BOOLEAN DEFAULT 1,
+                createdAt TEXT DEFAULT CURRENT_TIMESTAMP
+            )
+        ''')
+        
         conn.commit()
 
 @contextmanager
