@@ -64,10 +64,10 @@ const Services = () => {
           {mockData.services.map((service) => (
             <Card 
               key={service.id}
-              className={`group bg-gradient-to-br from-black/80 via-red-950/30 to-black/80 backdrop-blur-sm border transition-all duration-500 cursor-pointer transform hover:scale-105 ${
+              className={`group bg-black/80 backdrop-blur-sm border transition-all duration-500 cursor-pointer transform hover:scale-105 ${
                 hoveredService === service.id 
-                  ? 'border-yellow-400/60 shadow-2xl shadow-yellow-500/20' 
-                  : 'border-red-500/20 hover:border-red-400/40'
+                  ? 'border-yellow-500 shadow-2xl shadow-yellow-500/20' 
+                  : 'border-red-500/20 hover:border-red-500/40'
               }`}
               onMouseEnter={() => setHoveredService(service.id)}
               onMouseLeave={() => setHoveredService(null)}
@@ -80,18 +80,18 @@ const Services = () => {
                     alt={service.title}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                  <div className="absolute inset-0 bg-black/60"></div>
                   
                   {/* Icon Overlay */}
-                  <div className="absolute top-4 right-4 p-3 bg-black/60 backdrop-blur-sm rounded-full border border-yellow-400/30">
-                    <div className="text-yellow-400">
+                  <div className="absolute top-4 right-4 p-3 bg-black/60 backdrop-blur-sm rounded-full border border-yellow-500/30">
+                    <div className="text-yellow-500">
                       {getIcon(service.icon)}
                     </div>
                   </div>
                 </div>
 
                 {/* Title */}
-                <CardTitle className="text-2xl text-white mb-2 group-hover:text-yellow-400 transition-colors duration-300">
+                <CardTitle className="text-2xl text-white mb-2 group-hover:text-yellow-500 transition-colors duration-300">
                   {service.title}
                 </CardTitle>
               </CardHeader>
@@ -104,13 +104,13 @@ const Services = () => {
 
                 {/* Features */}
                 <div className="space-y-2">
-                  <h4 className="text-yellow-400 font-semibold text-sm uppercase tracking-wide">
+                  <h4 className="text-yellow-500 font-semibold text-sm uppercase tracking-wide">
                     Caractéristiques
                   </h4>
                   <div className="grid grid-cols-1 gap-2">
                     {service.features.map((feature, index) => (
                       <div key={index} className="flex items-center space-x-2">
-                        <Star className="h-4 w-4 text-yellow-400 flex-shrink-0" />
+                        <Star className="h-4 w-4 text-yellow-500 flex-shrink-0" />
                         <span className="text-white/70 text-sm">{feature}</span>
                       </div>
                     ))}
@@ -120,7 +120,7 @@ const Services = () => {
                 {/* Action Button */}
                 <div className="pt-4">
                   <Button 
-                    className="w-full bg-gradient-to-r from-red-600/80 to-red-700/80 hover:from-red-600 hover:to-red-700 text-white font-semibold py-2 rounded-lg transition-all duration-300 group-hover:shadow-lg group-hover:shadow-red-500/25"
+                    className="w-full bg-red-600 hover:bg-red-700 text-white font-semibold py-2 rounded-lg transition-all duration-300 group-hover:shadow-lg group-hover:shadow-red-500/25"
                     onClick={scrollToContact}
                   >
                     <span>Réserver</span>
@@ -132,70 +132,28 @@ const Services = () => {
           ))}
         </div>
 
-        {/* Opening Hours Section */}
-        <div className="bg-gradient-to-r from-black/60 via-red-950/40 to-black/60 backdrop-blur-sm rounded-2xl p-8 border border-yellow-400/20">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
-            {/* Hours Info */}
-            <div>
-              <div className="flex items-center space-x-3 mb-6">
-                <Clock className="h-8 w-8 text-yellow-400" />
-                <h3 className="text-2xl font-bold text-white">Heures d'Ouverture</h3>
-              </div>
-              
-              <div className="space-y-3">
-                {Object.entries(mockData.openingHours).map(([day, hours]) => (
-                  <div key={day} className="flex justify-between items-center py-2 border-b border-white/10 last:border-b-0">
-                    <span className="text-white/80 capitalize font-medium">{day}</span>
-                    <span className="text-yellow-400 font-semibold">{hours}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            {/* Contact Info */}
-            <div className="space-y-6">
-              <h3 className="text-2xl font-bold text-white mb-6">Contact & Réservation</h3>
-              
-              <div className="space-y-4">
-                <div className="flex items-center space-x-4">
-                  <div className="p-3 bg-red-600/20 rounded-full">
-                    <Phone className="h-6 w-6 text-red-400" />
-                  </div>
-                  <div>
-                    <p className="text-white/60 text-sm">Téléphone</p>
-                    <p className="text-white font-semibold text-lg">{mockData.casinoInfo.phone}</p>
-                  </div>
-                </div>
-                
-                <div className="flex items-center space-x-4">
-                  <div className="p-3 bg-yellow-600/20 rounded-full">
-                    <Mail className="h-6 w-6 text-yellow-400" />
-                  </div>
-                  <div>
-                    <p className="text-white/60 text-sm">Email</p>
-                    <p className="text-white font-semibold">{mockData.casinoInfo.email}</p>
-                  </div>
-                </div>
-              </div>
-
-              <div className="flex flex-col sm:flex-row gap-4 pt-4">
-                <Button 
-                  className="flex-1 bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-bold py-3 rounded-full shadow-lg"
-                  onClick={scrollToContact}
-                >
-                  <Phone className="h-5 w-5 mr-2" />
-                  Réserver
-                </Button>
-                <Button 
-                  variant="outline"
-                  className="flex-1 border-2 border-yellow-400 text-yellow-400 hover:bg-yellow-400 hover:text-black font-bold py-3 rounded-full backdrop-blur-sm"
-                  onClick={scrollToContact}
-                >
-                  <Mail className="h-5 w-5 mr-2" />
-                  Contact
-                </Button>
-              </div>
-            </div>
+        {/* Contact CTA Section */}
+        <div className="bg-black/60 backdrop-blur-sm rounded-2xl p-8 border border-yellow-500/20 text-center">
+          <h3 className="text-3xl font-bold text-white mb-4">Prêt à Jouer ?</h3>
+          <p className="text-white/80 mb-6 max-w-2xl mx-auto">
+            Rejoignez-nous dès aujourd'hui et découvrez pourquoi le Casino TRIPLE 7 est la destination de choix pour le divertissement à Oka.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Button 
+              className="bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded-full"
+              onClick={scrollToContact}
+            >
+              <Phone className="h-5 w-5 mr-2" />
+              Réserver Maintenant
+            </Button>
+            <Button 
+              variant="outline"
+              className="border-2 border-yellow-500 text-yellow-500 hover:bg-yellow-500 hover:text-black font-bold py-3 px-8 rounded-full"
+              onClick={scrollToContact}
+            >
+              <Mail className="h-5 w-5 mr-2" />
+              Nous Contacter
+            </Button>
           </div>
         </div>
       </div>
