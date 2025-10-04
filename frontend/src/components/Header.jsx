@@ -30,8 +30,8 @@ const Header = () => {
   ];
 
   return (
-    <header className="absolute top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur-md">
-      <div className="container mx-auto px-4 py-4">
+    <header className="absolute top-0 left-0 right-0 z-50 bg-black/90 backdrop-blur-lg border-b border-white/10">
+      <div className="container mx-auto px-6 py-4">
         
         {/* VERSION DESKTOP - Style Playground */}
         <div className="hidden lg:flex items-center justify-between w-full">
