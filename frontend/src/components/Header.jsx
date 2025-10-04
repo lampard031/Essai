@@ -33,52 +33,55 @@ const Header = () => {
     <header className="absolute top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur-md">
       <div className="container mx-auto px-4 py-4">
         
-        {/* VERSION DESKTOP */}
-        <div className="hidden lg:flex items-center justify-between">
+        {/* VERSION DESKTOP - Style Playground */}
+        <div className="hidden lg:flex items-center justify-between w-full">
           {/* Logo à gauche */}
-          <div className="flex items-center space-x-3">
+          <div className="flex items-center space-x-3 flex-shrink-0">
             <img 
               src="https://customer-assets.emergentagent.com/job_bfcf573f-3f35-45ed-8482-517185aee71f/artifacts/89y4fcq0_Untitled%20design%20%281%29.png" 
               alt="TRIPLE 7 Casino" 
-              className="h-10 w-auto"
+              className="h-12 w-auto"
             />
             <div>
-              <h1 className="text-xl font-bold text-white tracking-wider">
+              <h1 className="text-2xl font-bold text-white tracking-wider">
                 TRIPLE 7
               </h1>
-              <div className="w-12 h-0.5 bg-red-600 mt-1"></div>
+              <div className="w-16 h-0.5 bg-red-600 mt-1"></div>
             </div>
           </div>
 
-          {/* Navigation au centre */}
-          <nav className="flex items-center space-x-8">
-            {navigation.map((item) => (
-              <button
-                key={item.id}
-                onClick={() => scrollToSection(item.href)}
-                className="text-white/90 hover:text-yellow-400 transition-colors duration-300 font-medium text-sm uppercase tracking-wide"
-              >
-                {item.label}
-              </button>
-            ))}
-          </nav>
+          {/* Navigation principale au centre - Style Playground */}
+          <div className="flex-1 flex justify-center">
+            <nav className="flex items-center space-x-12 bg-black/40 backdrop-blur-sm px-8 py-3 rounded-sm">
+              {navigation.map((item) => (
+                <button
+                  key={item.id}
+                  onClick={() => scrollToSection(item.href)}
+                  className="text-white hover:text-yellow-400 transition-colors duration-300 font-medium text-base tracking-wide capitalize"
+                >
+                  {item.label}
+                </button>
+              ))}
+            </nav>
+          </div>
 
-          {/* Actions à droite */}
-          <div className="flex items-center space-x-4">
+          {/* Utilities à droite - Style Playground */}
+          <div className="flex items-center space-x-1 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-sm flex-shrink-0">
             <LanguageSelector />
+            <div className="w-px h-6 bg-white/20 mx-2"></div>
             <Button 
               onClick={() => scrollToSection('#contact')}
-              className="bg-transparent border border-white/30 text-white hover:bg-white/10 hover:border-yellow-400/50 transition-all duration-300 px-4 py-2 rounded-sm flex items-center space-x-2"
+              className="bg-transparent hover:bg-white/10 text-white text-sm font-medium px-3 py-2 h-auto flex items-center space-x-2 transition-all duration-300"
             >
               <ArrowRight className="h-4 w-4" />
-              <span className="text-sm font-medium">{t('nav.reserve')}</span>
+              <span>Réserver</span>
             </Button>
             <Button 
               onClick={openLocation}
-              className="bg-transparent border border-white/30 text-white hover:bg-white/10 hover:border-yellow-400/50 transition-all duration-300 px-4 py-2 rounded-sm flex items-center space-x-2"
+              className="bg-transparent hover:bg-white/10 text-white text-sm font-medium px-3 py-2 h-auto flex items-center space-x-2 transition-all duration-300"
             >
               <MapPin className="h-4 w-4" />
-              <span className="text-sm font-medium">Visite</span>
+              <span>Visite</span>
             </Button>
           </div>
         </div>
