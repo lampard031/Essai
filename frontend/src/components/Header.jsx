@@ -184,10 +184,10 @@ const Header = () => {
             {/* Bouton Menu complètement transparent */}
             <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
               <SheetTrigger asChild>
-                <div className="flex flex-col items-center cursor-pointer group">
+                <button className="flex flex-col items-center cursor-pointer group bg-transparent border-0 p-0">
                   <Menu className="h-6 w-6 text-white group-hover:text-yellow-400 transition-colors duration-300" strokeWidth={1.5} />
                   <span className="text-xs text-white mt-1 group-hover:text-yellow-400 transition-colors duration-300">Menu</span>
-                </div>
+                </button>
               </SheetTrigger>
             <SheetContent side="right" className="w-80 bg-black/95 backdrop-blur-md border-red-600/20">
               <div className="flex flex-col space-y-6 mt-8">
