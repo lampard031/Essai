@@ -205,33 +205,23 @@ const Header = () => {
                   <LanguageSelector />
                 </div>
                 
-                {/* Navigation */}
-                <nav className="flex flex-col space-y-2">
+                {/* Navigation Mobile Simplifiée */}
+                <nav className="flex flex-col space-y-4">
                   {navigation.map((item) => (
-                    <div key={item.id} className="border-b border-white/10 last:border-b-0">
-                      <button
-                        onClick={() => item.href && scrollToSection(item.href)}
-                        className="w-full text-left text-white/90 hover:text-yellow-400 transition-colors duration-300 font-medium py-3 px-4 rounded-sm hover:bg-white/5 flex items-center justify-between"
-                      >
-                        <span className="flex items-center space-x-2">
-                          <span>{item.label}</span>
-                          {item.hasDropdown && <span className="text-sm">⬇</span>}
-                        </span>
-                      </button>
-                      {item.hasDropdown && (
-                        <div className="ml-4 pb-2">
-                          {item.items.map((subItem, index) => (
-                            <button
-                              key={index}
-                              onClick={() => scrollToSection(subItem.href)}
-                              className="w-full text-left text-white/70 hover:text-yellow-400 transition-colors duration-300 text-sm py-2 px-4 rounded-sm hover:bg-white/5"
-                            >
-                              {subItem.label}
-                            </button>
-                          ))}
-                        </div>
-                      )}
-                    </div>
+                    <button
+                      key={item.id}
+                      onClick={() => {
+                        if (item.href) {
+                          scrollToSection(item.href);
+                        } else if (item.items && item.items[0]) {
+                          // Si pas de href direct, utiliser le premier sous-élément
+                          scrollToSection(item.items[0].href);
+                        }
+                      }}
+                      className="w-full text-left text-white/90 hover:text-yellow-400 transition-colors duration-300 font-medium py-4 px-4 rounded-sm hover:bg-white/5 border-b border-white/10 last:border-b-0 text-lg"
+                    >
+                      {item.label}
+                    </button>
                   ))}
                 </nav>
 
