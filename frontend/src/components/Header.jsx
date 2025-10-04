@@ -26,8 +26,7 @@ const Header = () => {
   const navigation = [
     { 
       id: 'play', 
-      label: 'Play', 
-      icon: '⬇️',
+      label: 'Play',
       hasDropdown: true,
       items: [
         { label: 'Gaming Machine Promotions', href: '#gaming-machines' },
@@ -38,8 +37,7 @@ const Header = () => {
     },
     { 
       id: 'restaurant', 
-      label: 'Restaurant', 
-      icon: '🍽️',
+      label: 'Restaurant',
       hasDropdown: true,
       items: [
         { label: 'Menu', href: '#menu' },
@@ -48,8 +46,7 @@ const Header = () => {
     },
     { 
       id: 'entertainment', 
-      label: 'Entertainment', 
-      icon: '🎭',
+      label: 'Entertainment',
       hasDropdown: true,
       items: [
         { label: 'Live Events', href: '#events' },
@@ -58,8 +55,7 @@ const Header = () => {
     },
     { 
       id: 'promotions', 
-      label: 'Promotions', 
-      icon: '⭐',
+      label: 'Promotions',
       hasDropdown: true,
       items: [
         { label: 'Current Promotions', href: '#promotions' },
@@ -68,8 +64,7 @@ const Header = () => {
     },
     { 
       id: 'contact', 
-      label: 'Contact', 
-      icon: '📞',
+      label: 'Contact',
       hasDropdown: false,
       href: '#contact'
     }
