@@ -199,10 +199,6 @@ const Header = () => {
                     alt="TRIPLE 7 Casino" 
                     className="h-16 w-auto mx-auto mb-4"
                   />
-                  <h2 className="text-2xl font-bold text-white mb-2">
-                    TRIPLE 7
-                  </h2>
-                  <div className="w-16 h-0.5 bg-red-600 mx-auto mb-2"></div>
                   <p className="text-yellow-300/80">Casino • Oka, Québec</p>
                 </div>
 
