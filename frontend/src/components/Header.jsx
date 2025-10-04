@@ -181,12 +181,11 @@ const Header = () => {
               <span className="text-xs text-white mt-1 group-hover:text-yellow-400 transition-colors duration-300">Visite</span>
             </div>
 
-            {/* Bouton Menu complètement transparent */}
+            {/* Bouton Menu style carré arrondi */}
             <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
               <SheetTrigger asChild>
-                <button className="flex flex-col items-center cursor-pointer group bg-transparent border-0 p-0">
-                  <Menu className="h-6 w-6 text-white group-hover:text-yellow-400 transition-colors duration-300" strokeWidth={1.5} />
-                  <span className="text-xs text-white mt-1 group-hover:text-yellow-400 transition-colors duration-300">Menu</span>
+                <button className="w-10 h-10 bg-black/70 backdrop-blur-sm rounded-lg flex items-center justify-center hover:bg-black/80 transition-all duration-300 border border-white/10">
+                  <Menu className="h-5 w-5 text-white" strokeWidth={2} />
                 </button>
               </SheetTrigger>
             <SheetContent side="right" className="w-80 bg-black/95 backdrop-blur-md border-red-600/20">
