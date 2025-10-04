@@ -74,25 +74,7 @@ const Hero = () => {
           <div className="absolute bottom-60 left-40 w-20 h-20 bg-yellow-500/20 rounded-full blur-xl animate-pulse delay-1000"></div>
         </div>
 
-        {/* Video Controls */}
-        <div className="absolute bottom-8 right-8 flex items-center space-x-3 z-10">
-          <Button
-            variant="ghost"
-            size="icon"
-            onClick={togglePlay}
-            className="bg-black/50 hover:bg-black/70 text-white backdrop-blur-sm rounded-full"
-          >
-            {isPlaying ? <Pause className="h-5 w-5" /> : <Play className="h-5 w-5 ml-1" />}
-          </Button>
-          <Button
-            variant="ghost"
-            size="icon"
-            onClick={toggleMute}
-            className="bg-black/50 hover:bg-black/70 text-white backdrop-blur-sm rounded-full"
-          >
-            {isMuted ? <VolumeX className="h-5 w-5" /> : <Volume2 className="h-5 w-5" />}
-          </Button>
-        </div>
+        {/* Video Controls supprimés */}
       </div>
 
       {/* Hero Content */}
