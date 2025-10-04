@@ -237,6 +237,30 @@ const AdminDashboard = ({ onLogout }) => {
             </div>
           </CardContent>
         </Card>
+
+        <Card className="bg-gradient-to-br from-black/80 via-blue-950/40 to-black/80 border border-blue-500/20">
+          <CardContent className="p-6">
+            <div className="flex items-center space-x-4">
+              <Calendar className="h-8 w-8 text-blue-400" />
+              <div>
+                <p className="text-blue-400 font-semibold">Événements</p>
+                <p className="text-2xl text-white font-bold">{events.length}</p>
+              </div>
+            </div>
+          </CardContent>
+        </Card>
+
+        <Card className="bg-gradient-to-br from-black/80 via-purple-950/40 to-black/80 border border-purple-500/20">
+          <CardContent className="p-6">
+            <div className="flex items-center space-x-4">
+              <CheckCircle className="h-8 w-8 text-purple-400" />
+              <div>
+                <p className="text-purple-400 font-semibold">Promotions</p>
+                <p className="text-2xl text-white font-bold">{promotions.length}</p>
+              </div>
+            </div>
+          </CardContent>
+        </Card>
       </div>
 
       {/* Tabs */}
