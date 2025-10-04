@@ -170,27 +170,23 @@ const Header = () => {
             />
           </div>
 
-          {/* Boutons transparents à droite */}
-          <div className="flex items-center space-x-3">
-            {/* Bouton Visite transparent */}
+          {/* Boutons complètement transparents à droite */}
+          <div className="flex items-center space-x-4">
+            {/* Bouton Visite complètement transparent */}
             <div 
-              className="flex flex-col items-center space-y-1 cursor-pointer group"
+              className="flex flex-col items-center cursor-pointer group"
               onClick={openLocation}
             >
-              <div className="w-10 h-10 bg-transparent flex items-center justify-center group-hover:bg-white/5 transition-all duration-300 rounded">
-                <MapPin className="h-5 w-5 text-white/90" strokeWidth={2} />
-              </div>
-              <span className="text-xs text-white/90 font-medium tracking-wide">Visite</span>
+              <MapPin className="h-6 w-6 text-white group-hover:text-yellow-400 transition-colors duration-300" strokeWidth={1.5} />
+              <span className="text-xs text-white mt-1 group-hover:text-yellow-400 transition-colors duration-300">Visite</span>
             </div>
 
-            {/* Bouton Menu transparent */}
+            {/* Bouton Menu complètement transparent */}
             <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
               <SheetTrigger asChild>
-                <div className="flex flex-col items-center space-y-1 cursor-pointer group">
-                  <div className="w-10 h-10 bg-transparent flex items-center justify-center group-hover:bg-white/5 transition-all duration-300 rounded">
-                    <Menu className="h-5 w-5 text-white/90" strokeWidth={2} />
-                  </div>
-                  <span className="text-xs text-white/90 font-medium tracking-wide">Menu</span>
+                <div className="flex flex-col items-center cursor-pointer group">
+                  <Menu className="h-6 w-6 text-white group-hover:text-yellow-400 transition-colors duration-300" strokeWidth={1.5} />
+                  <span className="text-xs text-white mt-1 group-hover:text-yellow-400 transition-colors duration-300">Menu</span>
                 </div>
               </SheetTrigger>
             <SheetContent side="right" className="w-80 bg-black/95 backdrop-blur-md border-red-600/20">
