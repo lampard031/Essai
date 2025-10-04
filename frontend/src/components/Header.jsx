@@ -247,19 +247,13 @@ const Header = () => {
             </SheetContent>
           </Sheet>
 
-          {/* Logo central sur mobile */}
-          <div className="flex items-center space-x-2">
+          {/* Logo seul sur mobile */}
+          <div className="flex items-center">
             <img 
               src="https://customer-assets.emergentagent.com/job_bfcf573f-3f35-45ed-8482-517185aee71f/artifacts/89y4fcq0_Untitled%20design%20%281%29.png" 
               alt="TRIPLE 7 Casino" 
-              className="h-8 w-auto"
+              className="h-12 w-auto"
             />
-            <div>
-              <h1 className="text-lg font-bold text-white tracking-wider">
-                TRIPLE 7
-              </h1>
-              <div className="w-10 h-0.5 bg-red-600 mt-0.5"></div>
-            </div>
           </div>
 
           {/* Bouton Localisation à droite - Style Playground */}
