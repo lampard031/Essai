@@ -278,6 +278,14 @@ const AdminDashboard = ({ onLogout }) => {
             <Calendar className="h-4 w-4 mr-2" />
             Réservations
           </TabsTrigger>
+          <TabsTrigger value="events" className="data-[state=active]:bg-blue-600/20 data-[state=active]:text-blue-400">
+            <Calendar className="h-4 w-4 mr-2" />
+            Événements
+          </TabsTrigger>
+          <TabsTrigger value="promotions" className="data-[state=active]:bg-purple-600/20 data-[state=active]:text-purple-400">
+            <CheckCircle className="h-4 w-4 mr-2" />
+            Promotions
+          </TabsTrigger>
         </TabsList>
 
         {/* Winners Tab */}
