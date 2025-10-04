@@ -77,7 +77,7 @@ const WinnersCarousel = () => {
           >
             {winners.map((winner, index) => (
               <div key={winner.id} className="w-full flex-shrink-0 px-4">
-                <Card className="bg-gradient-to-br from-black/80 via-red-950/40 to-black/80 backdrop-blur-sm border border-yellow-500/20 hover:border-yellow-400/40 transition-all duration-300 transform hover:scale-105 shadow-2xl">
+                <Card className="bg-black/80 backdrop-blur-sm border border-yellow-500/20 hover:border-yellow-500/40 transition-all duration-300 transform hover:scale-105 shadow-2xl">
                   <CardContent className="p-8">
                     <div className="flex flex-col lg:flex-row items-center gap-8">
                       {/* Winner Photo */}
