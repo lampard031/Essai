@@ -269,24 +269,7 @@ const Header = () => {
             </SheetContent>
           </Sheet>
 
-          {/* Logo seul sur mobile */}
-          <div className="flex items-center">
-            <img 
-              src="https://customer-assets.emergentagent.com/job_bfcf573f-3f35-45ed-8482-517185aee71f/artifacts/89y4fcq0_Untitled%20design%20%281%29.png" 
-              alt="TRIPLE 7 Casino" 
-              className="h-12 w-auto"
-            />
-          </div>
-
-          {/* Bouton Localisation à droite - Style Playground */}
-          <div 
-            className="flex flex-col items-center space-y-1 cursor-pointer group"
-            onClick={openLocation}
-          >
-            <div className="w-12 h-12 bg-black border border-white/20 rounded-sm flex items-center justify-center group-hover:bg-white/10 transition-all duration-300">
-              <MapPin className="h-6 w-6 text-white" strokeWidth={2.5} />
-            </div>
-            <span className="text-xs text-white font-medium tracking-wide">Visite</span>
+            </Sheet>
           </div>
         </div>
       </div>
