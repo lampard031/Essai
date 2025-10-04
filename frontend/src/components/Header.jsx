@@ -199,7 +199,7 @@ const Header = () => {
                       >
                         <span className="flex items-center space-x-2">
                           <span>{item.label}</span>
-                          <span className="text-sm">{item.icon}</span>
+                          {item.hasDropdown && <span className="text-sm">⬇</span>}
                         </span>
                       </button>
                       {item.hasDropdown && (
