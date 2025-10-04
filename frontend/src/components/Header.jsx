@@ -23,10 +23,55 @@ const Header = () => {
   };
 
   const navigation = [
-    { id: 'accueil', label: t('nav.home'), href: '#hero' },
-    { id: 'gagnants', label: t('nav.winners'), href: '#winners' },
-    { id: 'services', label: t('nav.services'), href: '#services' },
-    { id: 'contact', label: t('nav.contact'), href: '#contact' }
+    { 
+      id: 'play', 
+      label: 'Play', 
+      icon: '⬇️',
+      hasDropdown: true,
+      items: [
+        { label: 'Gaming Machine Promotions', href: '#gaming-machines' },
+        { label: 'Poker Promotions', href: '#poker' },
+        { label: 'Recent Jackpots', href: '#winners' },
+        { label: 'Hockey Night', href: '#hockey' }
+      ]
+    },
+    { 
+      id: 'restaurant', 
+      label: 'Restaurant', 
+      icon: '🍽️',
+      hasDropdown: true,
+      items: [
+        { label: 'Menu', href: '#menu' },
+        { label: 'Reservation', href: '#contact' }
+      ]
+    },
+    { 
+      id: 'entertainment', 
+      label: 'Entertainment', 
+      icon: '🎭',
+      hasDropdown: true,
+      items: [
+        { label: 'Live Events', href: '#events' },
+        { label: 'Shows', href: '#shows' }
+      ]
+    },
+    { 
+      id: 'promotions', 
+      label: 'Promotions', 
+      icon: '⭐',
+      hasDropdown: true,
+      items: [
+        { label: 'Current Promotions', href: '#promotions' },
+        { label: 'Upcoming Events', href: '#events' }
+      ]
+    },
+    { 
+      id: 'contact', 
+      label: 'Contact', 
+      icon: '📞',
+      hasDropdown: false,
+      href: '#contact'
+    }
   ];
 
   return (
