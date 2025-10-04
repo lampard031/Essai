@@ -264,8 +264,6 @@ const Header = () => {
               </div>
             </SheetContent>
           </Sheet>
-
-            </Sheet>
           </div>
         </div>
       </div>
