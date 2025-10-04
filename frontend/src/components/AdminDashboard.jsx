@@ -110,6 +110,60 @@ const AdminDashboard = ({ onLogout }) => {
     }
   };
 
+  const handleAddEvent = async (e) => {
+    e.preventDefault();
+    try {
+      const eventData = {
+        ...newEvent,
+        price: newEvent.price ? parseFloat(newEvent.price) : null
+      };
+
+      await axios.post(`${BACKEND_URL}/api/events`, eventData);
+      
+      setNewEvent({
+        title: '',
+        description: '',
+        date: new Date().toISOString().split('T')[0],
+        time: '',
+        price: '',
+        image: '',
+        category: 'general'
+      });
+      
+      fetchData();
+    } catch (error) {
+      console.error('Error adding event:', error);
+    }
+  };
+
+  const handleAddPromotion = async (e) => {
+    e.preventDefault();
+    try {
+      const promotionData = {
+        ...newPromotion,
+        discountPercent: newPromotion.discountPercent ? parseInt(newPromotion.discountPercent) : null,
+        discountAmount: newPromotion.discountAmount ? parseFloat(newPromotion.discountAmount) : null
+      };
+
+      await axios.post(`${BACKEND_URL}/api/promotions`, promotionData);
+      
+      setNewPromotion({
+        title: '',
+        description: '',
+        startDate: new Date().toISOString().split('T')[0],
+        endDate: new Date().toISOString().split('T')[0],
+        discountPercent: '',
+        discountAmount: '',
+        code: '',
+        image: ''
+      });
+      
+      fetchData();
+    } catch (error) {
+      console.error('Error adding promotion:', error);
+    }
+  };
+
   const handleLogout = () => {
     localStorage.removeItem('adminAuth');
     onLogout(false);
