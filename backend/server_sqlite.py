@@ -10,7 +10,7 @@ import uuid
 from datetime import datetime
 
 # Import des fonctions database
-from database import init_database, WinnerDB, ContactMessageDB, ReservationDB
+from database import init_database, WinnerDB, ContactMessageDB, ReservationDB, EventDB, PromotionDB
 
 ROOT_DIR = Path(__file__).parent
 load_dotenv(ROOT_DIR / '.env')
