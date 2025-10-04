@@ -124,10 +124,9 @@ const Header = () => {
                   ) : (
                     <button
                       onClick={() => scrollToSection(item.href)}
-                      className="text-white hover:text-yellow-400 transition-colors duration-300 font-medium text-base tracking-wide flex items-center space-x-2"
+                      className="text-white hover:text-yellow-400 transition-colors duration-300 font-medium text-base tracking-wide"
                     >
                       <span>{item.label}</span>
-                      <span className="text-sm">{item.icon}</span>
                     </button>
                   )}
                 </div>
