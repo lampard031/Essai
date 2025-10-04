@@ -71,6 +71,7 @@ const Header = () => {
   ];
 
   return (
+    <>
     {/* Header supprimé - boutons flottants seulement */}
     
     {/* Boutons flottants pour mobile seulement */}
