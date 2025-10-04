@@ -466,6 +466,26 @@ const AdminDashboard = ({ onLogout }) => {
             </CardContent>
           </Card>
         </TabsContent>
+
+        {/* Events Tab */}
+        <TabsContent value="events" className="space-y-6">
+          <EventsTab 
+            events={events}
+            newEvent={newEvent}
+            setNewEvent={setNewEvent}
+            handleAddEvent={handleAddEvent}
+          />
+        </TabsContent>
+
+        {/* Promotions Tab */}
+        <TabsContent value="promotions" className="space-y-6">
+          <PromotionsTab 
+            promotions={promotions}
+            newPromotion={newPromotion}
+            setNewPromotion={setNewPromotion}
+            handleAddPromotion={handleAddPromotion}
+          />
+        </TabsContent>
       </Tabs>
     </div>
   );
