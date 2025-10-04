@@ -53,11 +53,11 @@ const WinnersCarousel = () => {
       <div className="container mx-auto px-4">
         {/* Section Header */}
         <div className="text-center mb-16">
-          <Badge className="mb-4 bg-gradient-to-r from-yellow-500 to-red-500 text-black font-bold px-6 py-2 text-sm rounded-full">
+          <Badge className="mb-4 bg-yellow-600 text-black font-bold px-6 py-2 text-sm rounded-full">
             GAGNANTS DE LA SEMAINE
           </Badge>
           <h2 className="text-4xl md:text-6xl font-bold mb-6">
-            <span className="text-transparent bg-gradient-to-r from-yellow-400 via-red-500 to-yellow-600 bg-clip-text">
+            <span className="text-yellow-500">
               Nos Champions
             </span>
           </h2>
