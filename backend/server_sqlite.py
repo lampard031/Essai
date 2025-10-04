@@ -221,6 +221,80 @@ async def get_reservations():
         logging.error(f"Error fetching reservations: {e}")
         raise HTTPException(status_code=500, detail="Erreur lors de la récupération des réservations")
 
+# Events Endpoints
+@app.get("/api/events", response_model=dict)
+async def get_events():
+    try:
+        events = EventDB.get_all()
+        return {"events": events}
+    except Exception as e:
+        logging.error(f"Error fetching events: {e}")
+        raise HTTPException(status_code=500, detail="Erreur lors de la récupération des événements")
+
+@app.get("/api/events/active", response_model=dict)
+async def get_active_events():
+    try:
+        events = EventDB.get_active()
+        return {"events": events}
+    except Exception as e:
+        logging.error(f"Error fetching active events: {e}")
+        raise HTTPException(status_code=500, detail="Erreur lors de la récupération des événements actifs")
+
+@app.post("/api/events", response_model=dict)
+async def create_event(event_data: EventCreate):
+    try:
+        # Créer l'objet événement
+        event = Event(**event_data.dict())
+        
+        # Sauvegarder en SQLite
+        result = EventDB.create(event.dict())
+        
+        return {
+            "success": True,
+            "message": "Événement ajouté avec succès",
+            "event": result
+        }
+    except Exception as e:
+        logging.error(f"Error creating event: {e}")
+        raise HTTPException(status_code=500, detail="Erreur lors de l'ajout de l'événement")
+
+# Promotions Endpoints
+@app.get("/api/promotions", response_model=dict)
+async def get_promotions():
+    try:
+        promotions = PromotionDB.get_all()
+        return {"promotions": promotions}
+    except Exception as e:
+        logging.error(f"Error fetching promotions: {e}")
+        raise HTTPException(status_code=500, detail="Erreur lors de la récupération des promotions")
+
+@app.get("/api/promotions/active", response_model=dict)
+async def get_active_promotions():
+    try:
+        promotions = PromotionDB.get_active()
+        return {"promotions": promotions}
+    except Exception as e:
+        logging.error(f"Error fetching active promotions: {e}")
+        raise HTTPException(status_code=500, detail="Erreur lors de la récupération des promotions actives")
+
+@app.post("/api/promotions", response_model=dict)
+async def create_promotion(promotion_data: PromotionCreate):
+    try:
+        # Créer l'objet promotion
+        promotion = Promotion(**promotion_data.dict())
+        
+        # Sauvegarder en SQLite
+        result = PromotionDB.create(promotion.dict())
+        
+        return {
+            "success": True,
+            "message": "Promotion ajoutée avec succès",
+            "promotion": result
+        }
+    except Exception as e:
+        logging.error(f"Error creating promotion: {e}")
+        raise HTTPException(status_code=500, detail="Erreur lors de l'ajout de la promotion")
+
 # Configure logging
 logging.basicConfig(
     level=logging.INFO,
