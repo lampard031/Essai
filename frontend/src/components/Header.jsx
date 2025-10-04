@@ -135,7 +135,7 @@ const Header = () => {
           </div>
 
           {/* Utilities à droite - Style Playground */}
-          <div className="flex items-center space-x-1 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-sm flex-shrink-0">
+          <div className="flex items-center space-x-1 bg-white/20 backdrop-blur-sm px-4 py-2 rounded-sm flex-shrink-0">
             <LanguageSelector />
             <div className="w-px h-6 bg-white/20 mx-2"></div>
             <Button 
