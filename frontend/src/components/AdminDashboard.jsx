@@ -20,6 +20,7 @@ import {
   XCircle,
   MessageSquare
 } from 'lucide-react';
+import { EventsTab, PromotionsTab } from './AdminTabs';
 import axios from 'axios';
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
