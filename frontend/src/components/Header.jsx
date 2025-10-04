@@ -196,15 +196,32 @@ const Header = () => {
                 </div>
                 
                 {/* Navigation */}
-                <nav className="flex flex-col space-y-4">
+                <nav className="flex flex-col space-y-2">
                   {navigation.map((item) => (
-                    <button
-                      key={item.id}
-                      onClick={() => scrollToSection(item.href)}
-                      className="text-left text-white/90 hover:text-yellow-400 transition-colors duration-300 font-medium py-3 px-4 rounded-sm hover:bg-white/5 border-b border-white/10 last:border-b-0 uppercase tracking-wide text-sm"
-                    >
-                      {item.label}
-                    </button>
+                    <div key={item.id} className="border-b border-white/10 last:border-b-0">
+                      <button
+                        onClick={() => item.href && scrollToSection(item.href)}
+                        className="w-full text-left text-white/90 hover:text-yellow-400 transition-colors duration-300 font-medium py-3 px-4 rounded-sm hover:bg-white/5 flex items-center justify-between"
+                      >
+                        <span className="flex items-center space-x-2">
+                          <span>{item.label}</span>
+                          <span className="text-sm">{item.icon}</span>
+                        </span>
+                      </button>
+                      {item.hasDropdown && (
+                        <div className="ml-4 pb-2">
+                          {item.items.map((subItem, index) => (
+                            <button
+                              key={index}
+                              onClick={() => scrollToSection(subItem.href)}
+                              className="w-full text-left text-white/70 hover:text-yellow-400 transition-colors duration-300 text-sm py-2 px-4 rounded-sm hover:bg-white/5"
+                            >
+                              {subItem.label}
+                            </button>
+                          ))}
+                        </div>
+                      )}
+                    </div>
                   ))}
                 </nav>
 
