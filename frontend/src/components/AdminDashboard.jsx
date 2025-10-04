@@ -65,15 +65,19 @@ const AdminDashboard = ({ onLogout }) => {
   const fetchData = async () => {
     setIsLoading(true);
     try {
-      const [winnersRes, contactRes, reservationsRes] = await Promise.all([
+      const [winnersRes, contactRes, reservationsRes, eventsRes, promotionsRes] = await Promise.all([
         axios.get(`${BACKEND_URL}/api/winners`),
         axios.get(`${BACKEND_URL}/api/contact`),
-        axios.get(`${BACKEND_URL}/api/reservations`)
+        axios.get(`${BACKEND_URL}/api/reservations`),
+        axios.get(`${BACKEND_URL}/api/events`),
+        axios.get(`${BACKEND_URL}/api/promotions`)
       ]);
 
       setWinners(winnersRes.data.winners || []);
       setContactMessages(contactRes.data.messages || []);
       setReservations(reservationsRes.data.reservations || []);
+      setEvents(eventsRes.data.events || []);
+      setPromotions(promotionsRes.data.promotions || []);
     } catch (error) {
       console.error('Error fetching data:', error);
     } finally {
