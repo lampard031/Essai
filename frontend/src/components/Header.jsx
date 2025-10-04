@@ -98,7 +98,7 @@ const Header = () => {
                     >
                       <button className="text-white hover:text-yellow-400 transition-colors duration-300 font-medium text-base tracking-wide flex items-center space-x-2">
                         <span>{item.label}</span>
-                        <span className="text-sm">{item.icon}</span>
+                        <span className="text-sm">⬇</span>
                       </button>
                       
                       {/* Dropdown Menu */}
