@@ -1,18 +1,30 @@
-import React, { useState } from 'react';
+import React, { useState, useRef } from 'react';
 import { Button } from './ui/button';
 import { Play, Pause, Volume2, VolumeX, Calendar, Clock, Trophy } from 'lucide-react';
-import { mockData } from '../mockData';
+import { useLanguage } from '../context/LanguageContext';
 
 const Hero = () => {
   const [isPlaying, setIsPlaying] = useState(false);
   const [isMuted, setIsMuted] = useState(true);
+  const videoRef = useRef(null);
+  const { t } = useLanguage();
 
   const togglePlay = () => {
-    setIsPlaying(!isPlaying);
+    if (videoRef.current) {
+      if (isPlaying) {
+        videoRef.current.pause();
+      } else {
+        videoRef.current.play();
+      }
+      setIsPlaying(!isPlaying);
+    }
   };
 
   const toggleMute = () => {
-    setIsMuted(!isMuted);
+    if (videoRef.current) {
+      videoRef.current.muted = !isMuted;
+      setIsMuted(!isMuted);
+    }
   };
 
   const scrollToSection = (href) => {
@@ -26,29 +38,40 @@ const Hero = () => {
     <section id="hero" className="relative min-h-screen flex items-center justify-center overflow-hidden bg-black">
       {/* Video Background */}
       <div className="absolute inset-0 z-0">
-        <div className="relative w-full h-full bg-gradient-to-br from-black via-red-950/50 to-yellow-900/30">
-          {/* Placeholder for video - would be replaced with actual video */}
-          <div className="absolute inset-0 bg-gradient-to-br from-black/70 via-red-900/40 to-yellow-800/30">
+        <video
+          ref={videoRef}
+          className="w-full h-full object-cover"
+          muted={isMuted}
+          loop
+          playsInline
+          poster="https://images.unsplash.com/photo-1596838132731-3301c3fd4317?w=1920&h=1080&fit=crop"
+        >
+          <source src="/casino-video.mp4" type="video/mp4" />
+          {/* Fallback background si pas de vidéo */}
+          <div className="w-full h-full bg-gradient-to-br from-black via-red-950/50 to-yellow-900/30">
             <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1596838132731-3301c3fd4317?w=1920&h=1080&fit=crop')] bg-cover bg-center opacity-30"></div>
           </div>
-          
-          {/* Animated Casino Elements */}
-          <div className="absolute inset-0">
-            {/* Floating coins */}
-            <div className="absolute top-20 left-10 animate-bounce delay-100">
-              <div className="w-8 h-8 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-full shadow-lg"></div>
-            </div>
-            <div className="absolute top-40 right-20 animate-bounce delay-300">
-              <div className="w-6 h-6 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-full shadow-lg"></div>
-            </div>
-            <div className="absolute bottom-40 left-20 animate-bounce delay-500">
-              <div className="w-10 h-10 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-full shadow-lg"></div>
-            </div>
-            
-            {/* Glowing orbs */}
-            <div className="absolute top-60 right-40 w-16 h-16 bg-red-500/20 rounded-full blur-xl animate-pulse"></div>
-            <div className="absolute bottom-60 left-40 w-20 h-20 bg-yellow-500/20 rounded-full blur-xl animate-pulse delay-1000"></div>
+        </video>
+        
+        {/* Overlay sombre */}
+        <div className="absolute inset-0 bg-black/60"></div>
+        
+        {/* Animated Casino Elements */}
+        <div className="absolute inset-0">
+          {/* Floating coins */}
+          <div className="absolute top-20 left-10 animate-bounce delay-100">
+            <div className="w-8 h-8 bg-yellow-500 rounded-full shadow-lg"></div>
           </div>
+          <div className="absolute top-40 right-20 animate-bounce delay-300">
+            <div className="w-6 h-6 bg-yellow-500 rounded-full shadow-lg"></div>
+          </div>
+          <div className="absolute bottom-40 left-20 animate-bounce delay-500">
+            <div className="w-10 h-10 bg-yellow-500 rounded-full shadow-lg"></div>
+          </div>
+          
+          {/* Glowing orbs */}
+          <div className="absolute top-60 right-40 w-16 h-16 bg-red-500/20 rounded-full blur-xl animate-pulse"></div>
+          <div className="absolute bottom-60 left-40 w-20 h-20 bg-yellow-500/20 rounded-full blur-xl animate-pulse delay-1000"></div>
         </div>
 
         {/* Video Controls */}
@@ -85,38 +108,37 @@ const Hero = () => {
 
         {/* Main Heading */}
         <h1 className="text-4xl md:text-7xl lg:text-8xl font-bold mb-6 animate-fade-in-up delay-200">
-          <span className="text-transparent bg-gradient-to-r from-yellow-400 via-red-500 to-yellow-600 bg-clip-text">
+          <span className="text-yellow-500">
             TRIPLE 7
           </span>
         </h1>
 
         {/* Subtitle */}
         <p className="text-xl md:text-3xl lg:text-4xl font-bold text-white mb-4 animate-fade-in-up delay-300">
-          CASINO • OKA
+          {t('hero.subtitle')}
         </p>
 
         {/* Description */}
         <p className="text-lg md:text-xl text-white/90 mb-8 max-w-3xl mx-auto animate-fade-in-up delay-400">
-          Découvrez l'expérience ultime du jeu dans un cadre exceptionnel au cœur d'Oka, Québec. 
-          Machines à sous, tables de jeu, restaurant gastronomique et promotions exclusives vous attendent.
+          {t('hero.description')}
         </p>
 
         {/* Key Features */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12 animate-fade-in-up delay-500">
           <div className="bg-black/40 backdrop-blur-sm rounded-2xl p-6 border border-yellow-500/20">
-            <Trophy className="h-8 w-8 text-yellow-400 mx-auto mb-3" />
-            <h3 className="text-lg font-bold text-white mb-2">300+ Machines</h3>
-            <p className="text-white/80 text-sm">Machines à sous modernes avec jackpots progressifs</p>
+            <Trophy className="h-8 w-8 text-yellow-500 mx-auto mb-3" />
+            <h3 className="text-lg font-bold text-white mb-2">{t('hero.features.machines')}</h3>
+            <p className="text-white/80 text-sm">{t('hero.features.machinesDesc')}</p>
           </div>
           <div className="bg-black/40 backdrop-blur-sm rounded-2xl p-6 border border-red-500/20">
-            <Calendar className="h-8 w-8 text-red-400 mx-auto mb-3" />
-            <h3 className="text-lg font-bold text-white mb-2">Promotions Exclusives</h3>
-            <p className="text-white/80 text-sm">20 000$ en prix à gagner chaque mois</p>
+            <Calendar className="h-8 w-8 text-red-500 mx-auto mb-3" />
+            <h3 className="text-lg font-bold text-white mb-2">{t('hero.features.promotions')}</h3>
+            <p className="text-white/80 text-sm">{t('hero.features.promotionsDesc')}</p>
           </div>
           <div className="bg-black/40 backdrop-blur-sm rounded-2xl p-6 border border-yellow-500/20">
-            <Clock className="h-8 w-8 text-yellow-400 mx-auto mb-3" />
-            <h3 className="text-lg font-bold text-white mb-2">Ouvert 7j/7</h3>
-            <p className="text-white/80 text-sm">Jusqu'à 4h du matin les weekends</p>
+            <Clock className="h-8 w-8 text-yellow-500 mx-auto mb-3" />
+            <h3 className="text-lg font-bold text-white mb-2">{t('hero.features.hours')}</h3>
+            <p className="text-white/80 text-sm">{t('hero.features.hoursDesc')}</p>
           </div>
         </div>
 
@@ -124,18 +146,18 @@ const Hero = () => {
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center animate-fade-in-up delay-600">
           <Button 
             size="lg"
-            className="bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-bold px-8 py-4 rounded-full shadow-2xl hover:shadow-red-500/50 transition-all duration-300 transform hover:scale-105 text-lg"
+            className="bg-red-600 hover:bg-red-700 text-white font-bold px-8 py-4 rounded-full shadow-2xl transition-all duration-300 transform hover:scale-105 text-lg"
             onClick={() => scrollToSection('#services')}
           >
-            Découvrir Nos Services
+            {t('hero.cta.discover')}
           </Button>
           <Button 
             variant="outline"
             size="lg"
-            className="border-2 border-yellow-400 text-yellow-400 hover:bg-yellow-400 hover:text-black font-bold px-8 py-4 rounded-full backdrop-blur-sm bg-black/20 transition-all duration-300 transform hover:scale-105 text-lg"
+            className="border-2 border-yellow-500 text-yellow-500 hover:bg-yellow-500 hover:text-black font-bold px-8 py-4 rounded-full backdrop-blur-sm bg-black/20 transition-all duration-300 transform hover:scale-105 text-lg"
             onClick={() => scrollToSection('#contact')}
           >
-            Réserver Une Table
+            {t('hero.cta.reserve')}
           </Button>
         </div>
 
@@ -150,10 +172,10 @@ const Hero = () => {
       {/* Decorative Elements */}
       <div className="absolute inset-0 pointer-events-none">
         {/* Corner decorations */}
-        <div className="absolute top-0 left-0 w-32 h-32 bg-gradient-to-br from-yellow-500/20 to-transparent rounded-br-full"></div>
-        <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-bl from-red-500/20 to-transparent rounded-bl-full"></div>
-        <div className="absolute bottom-0 left-0 w-32 h-32 bg-gradient-to-tr from-red-500/20 to-transparent rounded-tr-full"></div>
-        <div className="absolute bottom-0 right-0 w-32 h-32 bg-gradient-to-tl from-yellow-500/20 to-transparent rounded-tl-full"></div>
+        <div className="absolute top-0 left-0 w-32 h-32 bg-yellow-500/20 rounded-br-full"></div>
+        <div className="absolute top-0 right-0 w-32 h-32 bg-red-500/20 rounded-bl-full"></div>
+        <div className="absolute bottom-0 left-0 w-32 h-32 bg-red-500/20 rounded-tr-full"></div>
+        <div className="absolute bottom-0 right-0 w-32 h-32 bg-yellow-500/20 rounded-tl-full"></div>
       </div>
     </section>
   );
