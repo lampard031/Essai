@@ -88,6 +88,50 @@ class ReservationCreate(BaseModel):
     preferredTime: Optional[str] = None
     message: Optional[str] = None
 
+class Event(BaseModel):
+    id: str = Field(default_factory=lambda: str(uuid.uuid4()))
+    title: str
+    description: str
+    date: str
+    time: str
+    price: Optional[float] = None
+    image: Optional[str] = None
+    category: str = "general"
+    isActive: bool = True
+    createdAt: str = Field(default_factory=lambda: datetime.utcnow().isoformat())
+
+class EventCreate(BaseModel):
+    title: str
+    description: str
+    date: str
+    time: str
+    price: Optional[float] = None
+    image: Optional[str] = None
+    category: str = "general"
+
+class Promotion(BaseModel):
+    id: str = Field(default_factory=lambda: str(uuid.uuid4()))
+    title: str
+    description: str
+    startDate: str
+    endDate: str
+    discountPercent: Optional[int] = None
+    discountAmount: Optional[float] = None
+    code: Optional[str] = None
+    image: Optional[str] = None
+    isActive: bool = True
+    createdAt: str = Field(default_factory=lambda: datetime.utcnow().isoformat())
+
+class PromotionCreate(BaseModel):
+    title: str
+    description: str
+    startDate: str
+    endDate: str
+    discountPercent: Optional[int] = None
+    discountAmount: Optional[float] = None
+    code: Optional[str] = None
+    image: Optional[str] = None
+
 # API Routes
 @app.get("/api/")
 async def root():
