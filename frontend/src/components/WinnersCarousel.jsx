@@ -173,7 +173,7 @@ const WinnersCarousel = () => {
           <p className="text-xl text-white/80 mb-6">Vous pourriez être le prochain grand gagnant!</p>
           <Button 
             size="lg"
-            className="bg-gradient-to-r from-yellow-500 to-red-600 hover:from-yellow-600 hover:to-red-700 text-black font-bold px-8 py-4 rounded-full shadow-2xl hover:shadow-yellow-500/50 transition-all duration-300 transform hover:scale-105"
+            className="bg-yellow-600 hover:bg-yellow-700 text-black font-bold px-8 py-4 rounded-full shadow-2xl transition-all duration-300 transform hover:scale-105"
           >
             Tentez Votre Chance
           </Button>
