@@ -87,7 +87,7 @@ const Header = () => {
 
           {/* Navigation principale au centre avec Mega Menu */}
           <div className="flex-1 flex justify-center">
-            <nav className="flex items-center space-x-8 bg-black/40 backdrop-blur-sm px-8 py-3 rounded-sm relative">
+            <nav className="flex items-center space-x-8 bg-black/60 backdrop-blur-sm px-8 py-3 rounded-sm relative">
               {navigation.map((item) => (
                 <div key={item.id} className="relative">
                   {item.hasDropdown ? (
