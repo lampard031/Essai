@@ -72,7 +72,91 @@ const Header = () => {
 
   return (
     <>
-    {/* Header supprimé - boutons flottants seulement */}
+    {/* Header Desktop avec Menu Transparent */}
+    <header className="absolute top-0 left-0 right-0 z-50 bg-black/90 backdrop-blur-lg border-b border-white/10 hidden lg:block">
+      <div className="container mx-auto px-6 py-4">
+        {/* VERSION DESKTOP - Style Playground avec Mega Menu */}
+        <div className="flex items-center justify-between w-full relative">
+          {/* Logo à gauche - Plus grand, sans texte */}
+          <div className="flex items-center flex-shrink-0">
+            <img 
+              src="https://customer-assets.emergentagent.com/job_bfcf573f-3f35-45ed-8482-517185aee71f/artifacts/89y4fcq0_Untitled%20design%20%281%29.png" 
+              alt="TRIPLE 7 Casino" 
+              className="h-20 w-auto"
+            />
+          </div>
+
+          {/* Navigation principale au centre avec Mega Menu */}
+          <div className="flex-1 flex justify-center">
+            <nav className="flex items-center space-x-8 bg-black/60 backdrop-blur-sm px-8 py-3 rounded-sm relative">
+              {navigation.map((item) => (
+                <div key={item.id} className="relative">
+                  {item.hasDropdown ? (
+                    <div
+                      className="relative"
+                      onMouseEnter={() => setActiveDropdown(item.id)}
+                      onMouseLeave={() => setActiveDropdown(null)}
+                    >
+                      <button className="text-white hover:text-yellow-400 transition-colors duration-300 font-medium text-base tracking-wide flex items-center space-x-2">
+                        <span>{item.label}</span>
+                        <span className="text-sm">⬇</span>
+                      </button>
+                      
+                      {/* Dropdown Menu */}
+                      {activeDropdown === item.id && (
+                        <div className="absolute top-full left-0 mt-2 w-64 bg-black/95 backdrop-blur-md border border-white/20 rounded-sm shadow-2xl z-50">
+                          <div className="py-2">
+                            {item.items.map((subItem, index) => (
+                              <button
+                                key={index}
+                                onClick={() => {
+                                  scrollToSection(subItem.href);
+                                  setActiveDropdown(null);
+                                }}
+                                className="w-full text-left px-4 py-3 text-white/90 hover:text-yellow-400 hover:bg-white/5 transition-all duration-300 text-sm font-medium"
+                              >
+                                {subItem.label}
+                              </button>
+                            ))}
+                          </div>
+                        </div>
+                      )}
+                    </div>
+                  ) : (
+                    <button
+                      onClick={() => scrollToSection(item.href)}
+                      className="text-white hover:text-yellow-400 transition-colors duration-300 font-medium text-base tracking-wide"
+                    >
+                      <span>{item.label}</span>
+                    </button>
+                  )}
+                </div>
+              ))}
+            </nav>
+          </div>
+
+          {/* Utilities à droite - Style Playground */}
+          <div className="flex items-center space-x-1 bg-white/20 backdrop-blur-sm px-4 py-2 rounded-sm flex-shrink-0">
+            <LanguageSelector />
+            <div className="w-px h-6 bg-white/20 mx-2"></div>
+            <Button 
+              onClick={() => scrollToSection('#contact')}
+              className="bg-transparent hover:bg-white/10 text-white text-sm font-medium px-3 py-2 h-auto flex items-center space-x-2 transition-all duration-300"
+            >
+              <ArrowRight className="h-4 w-4" />
+              <span>Réserver</span>
+            </Button>
+            <Button 
+              onClick={openLocation}
+              className="bg-transparent hover:bg-white/10 text-white text-sm font-medium px-3 py-2 h-auto flex items-center space-x-2 transition-all duration-300"
+            >
+              <MapPin className="h-4 w-4" />
+              <span>Visite</span>
+            </Button>
+          </div>
+        </div>
+      </div>
+    </header>
     
     {/* Boutons flottants pour mobile seulement */}
     <div className="lg:hidden flex items-center justify-end fixed top-4 right-4 z-50 space-x-4">
