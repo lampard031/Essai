@@ -51,17 +51,19 @@ const WinnersCarousel = () => {
   return (
     <section id="winners" className="py-20 bg-gradient-to-br from-black via-red-950/30 to-black">
       <div className="container mx-auto px-4">
-        {/* Section Header */}
+        {/* Section Header Amélioré */}
         <div className="text-center mb-16">
-          <Badge className="mb-4 bg-yellow-600 text-black font-bold px-6 py-2 text-sm rounded-full">
-            GAGNANTS DE LA SEMAINE
-          </Badge>
-          <h2 className="text-4xl md:text-6xl font-bold mb-6">
-            <span className="text-yellow-500">
+          <div className="inline-block bg-gradient-to-r from-yellow-400 via-yellow-500 to-red-500 text-transparent bg-clip-text mb-6">
+            <h2 className="text-5xl md:text-7xl font-black tracking-tight drop-shadow-2xl">
+              GAGNANTS DE LA SEMAINE
+            </h2>
+          </div>
+          <div className="mb-6">
+            <span className="text-4xl md:text-6xl font-bold text-white drop-shadow-lg">
               Nos Champions
             </span>
-          </h2>
-          <p className="text-xl text-white/80 max-w-3xl mx-auto">
+          </div>
+          <p className="text-xl text-white/90 max-w-3xl mx-auto font-medium">
             Découvrez nos derniers grands gagnants et rejoignez-les à nos tables de jeu exceptionnelles
           </p>
         </div>
