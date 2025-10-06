@@ -87,20 +87,28 @@ const Hero = () => {
       <div className="relative z-20 text-center max-w-6xl mx-auto px-4 py-8">
         {/* Logo supprimé du hero */}
 
-        {/* Main Heading */}
-        <h1 className="text-4xl md:text-7xl lg:text-8xl font-bold mb-6 animate-fade-in-up delay-200">
-          <span className="text-yellow-500">
-            TRIPLE 7
-          </span>
-        </h1>
+        {/* Main Title Spectaculaire */}
+        <div className="mb-8 animate-fade-in-up">
+          <h1 className="text-7xl md:text-9xl font-black mb-4 tracking-tight">
+            <span className="text-transparent bg-gradient-to-r from-yellow-400 via-yellow-500 to-red-500 bg-clip-text drop-shadow-2xl">
+              🎰 TRIPLE 7 🎰
+            </span>
+          </h1>
+          <div className="h-2 w-32 bg-gradient-to-r from-yellow-400 to-red-500 mx-auto rounded-full"></div>
+        </div>
 
-        {/* Subtitle */}
-        <p className="text-xl md:text-3xl lg:text-4xl font-bold text-white mb-4 animate-fade-in-up delay-300">
-          {t('hero.subtitle')}
-        </p>
+        {/* Subtitle Amélioré */}
+        <div className="mb-6 animate-fade-in-up delay-200">
+          <h2 className="text-3xl md:text-5xl font-black text-white drop-shadow-lg mb-2">
+            {t('hero.subtitle')}
+          </h2>
+          <div className="inline-block bg-red-600 text-white px-6 py-2 rounded-full font-bold text-lg">
+            🏆 L'EXPÉRIENCE ULTIME DU JEU 🏆
+          </div>
+        </div>
 
-        {/* Description */}
-        <p className="text-lg md:text-xl text-white/90 mb-8 max-w-3xl mx-auto animate-fade-in-up delay-400">
+        {/* Description Renforcée */}
+        <p className="text-xl md:text-2xl text-white font-bold mb-8 max-w-4xl mx-auto animate-fade-in-up delay-400 drop-shadow-lg">
           {t('hero.description')}
         </p>
 
