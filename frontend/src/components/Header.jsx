@@ -75,19 +75,10 @@ const Header = () => {
     {/* Header Desktop avec Menu Transparent */}
     <header className="absolute top-0 left-0 right-0 z-50 bg-black/90 backdrop-blur-lg border-b border-white/10 hidden lg:block">
       <div className="container mx-auto px-6 py-4">
-        {/* VERSION DESKTOP - Style Playground avec Mega Menu */}
+        {/* VERSION DESKTOP - Menu à gauche, Logo au centre */}
         <div className="flex items-center justify-between w-full relative">
-          {/* Logo à gauche - Plus grand, sans texte */}
-          <div className="flex items-center flex-shrink-0">
-            <img 
-              src="https://customer-assets.emergentagent.com/job_bfcf573f-3f35-45ed-8482-517185aee71f/artifacts/89y4fcq0_Untitled%20design%20%281%29.png" 
-              alt="TRIPLE 7 Casino" 
-              className="h-20 w-auto"
-            />
-          </div>
-
-          {/* Navigation principale au centre avec Mega Menu */}
-          <div className="flex-1 flex justify-center">
+          {/* Navigation à gauche avec Mega Menu */}
+          <div className="flex-shrink-0">
             <nav className="flex items-center space-x-8 bg-black/60 backdrop-blur-sm px-8 py-3 rounded-sm relative">
               {navigation.map((item) => (
                 <div key={item.id} className="relative">
@@ -97,9 +88,8 @@ const Header = () => {
                       onMouseEnter={() => setActiveDropdown(item.id)}
                       onMouseLeave={() => setActiveDropdown(null)}
                     >
-                      <button className="text-white hover:text-yellow-400 transition-colors duration-300 font-medium text-base tracking-wide flex items-center space-x-2">
+                      <button className="text-white hover:text-yellow-400 transition-colors duration-300 font-medium text-base tracking-wide">
                         <span>{item.label}</span>
-                        <span className="text-sm">⬇</span>
                       </button>
                       
                       {/* Dropdown Menu */}
@@ -133,6 +123,15 @@ const Header = () => {
                 </div>
               ))}
             </nav>
+          </div>
+
+          {/* Logo au centre - Plus grand */}
+          <div className="absolute left-1/2 transform -translate-x-1/2 flex items-center">
+            <img 
+              src="https://customer-assets.emergentagent.com/job_bfcf573f-3f35-45ed-8482-517185aee71f/artifacts/89y4fcq0_Untitled%20design%20%281%29.png" 
+              alt="TRIPLE 7 Casino" 
+              className="h-24 w-auto"
+            />
           </div>
 
           {/* Utilities à droite - Style Playground */}
