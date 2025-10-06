@@ -79,14 +79,7 @@ const Hero = () => {
 
       {/* Hero Content */}
       <div className="relative z-20 text-center max-w-6xl mx-auto px-4 py-8">
-        {/* Casino Logo */}
-        <div className="mb-8 animate-fade-in-up">
-          <img 
-            src="https://customer-assets.emergentagent.com/job_bfcf573f-3f35-45ed-8482-517185aee71f/artifacts/89y4fcq0_Untitled%20design%20%281%29.png" 
-            alt="TRIPLE 7 Casino" 
-            className="h-24 md:h-32 w-auto mx-auto mb-4"
-          />
-        </div>
+        {/* Logo supprimé du hero */}
 
         {/* Main Heading */}
         <h1 className="text-4xl md:text-7xl lg:text-8xl font-bold mb-6 animate-fade-in-up delay-200">
