@@ -67,10 +67,10 @@ const Services = () => {
           {mockData.services.map((service) => (
             <Card 
               key={service.id}
-              className={`group bg-black/80 backdrop-blur-sm border transition-all duration-500 cursor-pointer transform hover:scale-105 ${
+              className={`group bg-gradient-to-br from-black via-gray-900/90 to-black backdrop-blur-sm border-2 transition-all duration-500 cursor-pointer transform hover:scale-105 ${
                 hoveredService === service.id 
-                  ? 'border-yellow-500 shadow-2xl shadow-yellow-500/20' 
-                  : 'border-red-500/20 hover:border-red-500/40'
+                  ? 'border-yellow-400/60 shadow-2xl shadow-yellow-500/25' 
+                  : 'border-red-500/30 hover:border-red-500/50'
               }`}
               onMouseEnter={() => setHoveredService(service.id)}
               onMouseLeave={() => setHoveredService(null)}
