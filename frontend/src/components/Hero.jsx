@@ -41,17 +41,23 @@ const Hero = () => {
         <video
           ref={videoRef}
           className="w-full h-full object-cover"
-          muted={isMuted}
+          muted
+          autoPlay
           loop
           playsInline
+          preload="metadata"
           poster="https://images.unsplash.com/photo-1596838132731-3301c3fd4317?w=1920&h=1080&fit=crop"
         >
           <source src="/casino-video.mp4" type="video/mp4" />
+          <source src="./casino-video.mp4" type="video/mp4" />
           {/* Fallback background si pas de vidéo */}
-          <div className="w-full h-full bg-gradient-to-br from-black via-red-950/50 to-yellow-900/30">
-            <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1596838132731-3301c3fd4317?w=1920&h=1080&fit=crop')] bg-cover bg-center opacity-30"></div>
-          </div>
+          Votre navigateur ne supporte pas la lecture vidéo.
         </video>
+        
+        {/* Fallback background si vidéo ne charge pas */}
+        <div className="absolute inset-0 bg-gradient-to-br from-black via-red-950/50 to-yellow-900/30 -z-10">
+          <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1596838132731-3301c3fd4317?w=1920&h=1080&fit=crop')] bg-cover bg-center opacity-30"></div>
+        </div>
         
         {/* Overlay sombre */}
         <div className="absolute inset-0 bg-black/60"></div>
