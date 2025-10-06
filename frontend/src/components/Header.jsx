@@ -25,42 +25,22 @@ const Header = () => {
 
   const navigation = [
     { 
-      id: 'play', 
-      label: 'Play',
-      hasDropdown: true,
-      items: [
-        { label: 'Gaming Machine Promotions', href: '#gaming-machines' },
-        { label: 'Poker Promotions', href: '#poker' },
-        { label: 'Recent Jackpots', href: '#winners' },
-        { label: 'Hockey Night', href: '#hockey' }
-      ]
+      id: 'accueil', 
+      label: 'Accueil',
+      hasDropdown: false,
+      href: '#hero'
     },
     { 
-      id: 'restaurant', 
-      label: 'Restaurant',
-      hasDropdown: true,
-      items: [
-        { label: 'Menu', href: '#menu' },
-        { label: 'Reservation', href: '#contact' }
-      ]
+      id: 'gagnants', 
+      label: 'Gagnants',
+      hasDropdown: false,
+      href: '#winners'
     },
     { 
-      id: 'entertainment', 
-      label: 'Entertainment',
-      hasDropdown: true,
-      items: [
-        { label: 'Live Events', href: '#events' },
-        { label: 'Shows', href: '#shows' }
-      ]
-    },
-    { 
-      id: 'promotions', 
-      label: 'Promotions',
-      hasDropdown: true,
-      items: [
-        { label: 'Current Promotions', href: '#promotions' },
-        { label: 'Upcoming Events', href: '#events' }
-      ]
+      id: 'services', 
+      label: 'Services',
+      hasDropdown: false,
+      href: '#services'
     },
     { 
       id: 'contact', 
