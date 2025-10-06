@@ -105,16 +105,20 @@ const Services = () => {
                   {service.description}
                 </p>
 
-                {/* Features */}
-                <div className="space-y-2">
-                  <h4 className="text-yellow-500 font-semibold text-sm uppercase tracking-wide">
-                    Caractéristiques
+                {/* Features Améliorées */}
+                <div className="space-y-3">
+                  <h4 className="text-yellow-400 font-black text-base uppercase tracking-wide drop-shadow-lg">
+                    ⭐ CARACTÉRISTIQUES ⭐
                   </h4>
-                  <div className="grid grid-cols-1 gap-2">
+                  <div className="grid grid-cols-1 gap-3">
                     {service.features.map((feature, index) => (
-                      <div key={index} className="flex items-center space-x-2">
-                        <Star className="h-4 w-4 text-yellow-500 flex-shrink-0" />
-                        <span className="text-white/70 text-sm">{feature}</span>
+                      <div key={index} className="bg-gradient-to-r from-red-500/20 to-yellow-500/20 rounded-lg p-3 border border-yellow-500/30">
+                        <div className="flex items-center space-x-3">
+                          <div className="bg-yellow-400 rounded-full p-1">
+                            <Star className="h-3 w-3 text-black" />
+                          </div>
+                          <span className="text-white font-medium text-sm">{feature}</span>
+                        </div>
                       </div>
                     ))}
                   </div>
