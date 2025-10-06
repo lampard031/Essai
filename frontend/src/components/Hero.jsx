@@ -36,10 +36,12 @@ const Hero = () => {
 
   return (
     <section id="hero" className="relative overflow-hidden bg-black">
-      {/* Mobile Video Full Height */}
+      {/* Mobile Version - Deux sections distinctes */}
       <div className="lg:hidden">
-        <div className="relative h-screen w-full">
-          {/* Video Background Mobile */}
+        
+        {/* SECTION 1 MOBILE : Vidéo horizontale + nom casino seulement */}
+        <div className="relative h-96 w-full overflow-hidden">
+          {/* Video Background Horizontal */}
           <div className="absolute inset-0 z-0">
             <video
               ref={videoRef}
@@ -57,26 +59,33 @@ const Hero = () => {
             </video>
             
             {/* Overlay sombre mobile */}
-            <div className="absolute inset-0 bg-black/30 z-10"></div>
+            <div className="absolute inset-0 bg-black/40 z-10"></div>
           </div>
           
           {/* Fallback background mobile */}
           <div className="absolute inset-0 bg-gradient-to-br from-black via-red-950/50 to-yellow-900/30 -z-10">
             <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1596838132731-3301c3fd4317?w=1920&h=1080&fit=crop')] bg-cover bg-center opacity-30"></div>
           </div>
+
+          {/* SEULEMENT le nom du casino */}
+          <div className="absolute inset-0 z-20 flex items-center justify-center">
+            <div className="text-center">
+              <h1 className="text-5xl md:text-6xl font-black tracking-tight">
+                <span className="text-transparent bg-gradient-to-r from-yellow-400 via-yellow-500 to-red-500 bg-clip-text drop-shadow-2xl">
+                  🎰 TRIPLE 7 🎰
+                </span>
+              </h1>
+              <div className="h-2 w-20 bg-gradient-to-r from-yellow-400 to-red-500 mx-auto rounded-full mt-3"></div>
+            </div>
+          </div>
         </div>
         
-        {/* Contenu Mobile - En dessous de la vidéo */}
-        <div className="relative z-20 bg-black px-4 py-16">
-          {/* Main Title Mobile */}
+        {/* SECTION 2 MOBILE : Background fixe couleur + tout le reste du contenu */}
+        <div className="bg-gradient-to-br from-gray-900 via-black to-gray-900 px-4 py-16">
+          
+          {/* Subtitle et badge */}
           <div className="text-center mb-8">
-            <h1 className="text-6xl font-black mb-4 tracking-tight">
-              <span className="text-transparent bg-gradient-to-r from-yellow-400 via-yellow-500 to-red-500 bg-clip-text drop-shadow-2xl">
-                🎰 TRIPLE 7 🎰
-              </span>
-            </h1>
-            <div className="h-2 w-24 bg-gradient-to-r from-yellow-400 to-red-500 mx-auto rounded-full mb-6"></div>
-            <h2 className="text-2xl font-black text-white drop-shadow-lg mb-4">
+            <h2 className="text-2xl md:text-3xl font-black text-white drop-shadow-lg mb-4">
               {t('hero.subtitle')}
             </h2>
             <div className="inline-block bg-red-600 text-white px-4 py-2 rounded-full font-bold">
@@ -89,27 +98,8 @@ const Hero = () => {
             {t('hero.description')}
           </p>
 
-          {/* CTA Buttons Mobile */}
-          <div className="flex flex-col gap-4 justify-center items-center mb-12">
-            <Button 
-              size="lg"
-              className="w-full max-w-sm bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-black text-lg px-8 py-4 rounded-xl shadow-2xl transition-all duration-300 transform hover:scale-105"
-              onClick={() => scrollToSection('#contact')}
-            >
-              🎰 {t('hero.cta.reserve')} 🎰
-            </Button>
-            <Button 
-              size="lg" 
-              variant="outline"
-              className="w-full max-w-sm bg-transparent border-2 border-yellow-400 text-yellow-400 hover:bg-yellow-400 hover:text-black font-black text-lg px-8 py-4 rounded-xl shadow-2xl transition-all duration-300 transform hover:scale-105 backdrop-blur-sm"
-              onClick={() => scrollToSection('#winners')}
-            >
-              🏆 VOIR LES GAGNANTS 🏆
-            </Button>
-          </div>
-
           {/* Key Features Mobile */}
-          <div className="grid grid-cols-1 gap-6">
+          <div className="grid grid-cols-1 gap-6 mb-12">
             <div className="bg-gradient-to-br from-black via-gray-900/90 to-black backdrop-blur-sm rounded-2xl p-6 border-2 border-yellow-500/40 shadow-2xl">
               <div className="bg-yellow-400 rounded-full p-3 w-fit mx-auto mb-4">
                 <Trophy className="h-8 w-8 text-black" />
@@ -140,6 +130,25 @@ const Hero = () => {
                 <span className="text-yellow-400 font-bold text-sm">OUVERT 7J/7</span>
               </div>
             </div>
+          </div>
+
+          {/* CTA Buttons Mobile */}
+          <div className="flex flex-col gap-4 justify-center items-center">
+            <Button 
+              size="lg"
+              className="w-full max-w-sm bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-black text-lg px-8 py-4 rounded-xl shadow-2xl transition-all duration-300 transform hover:scale-105"
+              onClick={() => scrollToSection('#contact')}
+            >
+              🎰 {t('hero.cta.reserve')} 🎰
+            </Button>
+            <Button 
+              size="lg" 
+              variant="outline"
+              className="w-full max-w-sm bg-transparent border-2 border-yellow-400 text-yellow-400 hover:bg-yellow-400 hover:text-black font-black text-lg px-8 py-4 rounded-xl shadow-2xl transition-all duration-300 transform hover:scale-105 backdrop-blur-sm"
+              onClick={() => scrollToSection('#winners')}
+            >
+              🏆 VOIR LES GAGNANTS 🏆
+            </Button>
           </div>
         </div>
       </div>
