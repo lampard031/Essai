@@ -70,46 +70,13 @@ const Header = () => {
           <div className="w-1/3 flex justify-start pl-8">
             <nav className="flex items-center space-x-8 bg-black/60 backdrop-blur-sm px-8 py-3 rounded-sm relative">
               {navigation.map((item) => (
-                <div key={item.id} className="relative">
-                  {item.hasDropdown ? (
-                    <div
-                      className="relative"
-                      onMouseEnter={() => setActiveDropdown(item.id)}
-                      onMouseLeave={() => setActiveDropdown(null)}
-                    >
-                      <button className="text-white hover:text-yellow-400 transition-colors duration-300 font-medium text-base tracking-wide">
-                        <span>{item.label}</span>
-                      </button>
-                      
-                      {/* Dropdown Menu */}
-                      {activeDropdown === item.id && (
-                        <div className="absolute top-full left-0 mt-2 w-64 bg-black/95 backdrop-blur-md border border-white/20 rounded-sm shadow-2xl z-50">
-                          <div className="py-2">
-                            {item.items.map((subItem, index) => (
-                              <button
-                                key={index}
-                                onClick={() => {
-                                  scrollToSection(subItem.href);
-                                  setActiveDropdown(null);
-                                }}
-                                className="w-full text-left px-4 py-3 text-white/90 hover:text-yellow-400 hover:bg-white/5 transition-all duration-300 text-sm font-medium"
-                              >
-                                {subItem.label}
-                              </button>
-                            ))}
-                          </div>
-                        </div>
-                      )}
-                    </div>
-                  ) : (
-                    <button
-                      onClick={() => scrollToSection(item.href)}
-                      className="text-white hover:text-yellow-400 transition-colors duration-300 font-medium text-base tracking-wide"
-                    >
-                      <span>{item.label}</span>
-                    </button>
-                  )}
-                </div>
+                <button
+                  key={item.id}
+                  onClick={() => scrollToSection(item.href)}
+                  className="text-white hover:text-yellow-400 transition-colors duration-300 font-medium text-base tracking-wide uppercase"
+                >
+                  {item.label}
+                </button>
               ))}
             </nav>
           </div>
