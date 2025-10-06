@@ -85,9 +85,9 @@ const Services = () => {
                   />
                   <div className="absolute inset-0 bg-black/60"></div>
                   
-                  {/* Icon Overlay */}
-                  <div className="absolute top-4 right-4 p-3 bg-black/60 backdrop-blur-sm rounded-full border border-yellow-500/30">
-                    <div className="text-yellow-500">
+                  {/* Icon Overlay Amélioré */}
+                  <div className="absolute top-4 right-4 p-4 bg-yellow-400 backdrop-blur-sm rounded-full border-2 border-yellow-300 shadow-lg">
+                    <div className="text-black">
                       {getIcon(service.icon)}
                     </div>
                   </div>
