@@ -5,11 +5,15 @@ export const mockData = {
   casinoInfo: {
     name: "TRIPLE 7",
     location: "Oka, Québec",
-    phone: "(450) 479-1700",
+    phone: "(450) 479-1257",
     email: "info@triple7casino.ca", 
-    address: "123 Route du Casino, Oka, QC J0N 1E0",
-    googleMapsUrl: "https://maps.app.goo.gl/HNqyVVgJ6SsPKYJc9",
-    website: "https://triple7casino.ca"
+    address: "473a Rang Ste Philomène, Oka, QC J0N 1E0",
+    googleMapsUrl: "https://maps.app.goo.gl/vyW424Y7rv1wbiaU7",
+    website: "https://triple7casino.ca",
+    socialMedia: {
+      instagram: "https://www.instagram.com/triple7scasino/",
+      facebook: "https://www.facebook.com/VegasClubCasino"
+    }
   },
 
   // Navigation du menu
