@@ -155,22 +155,18 @@ const Header = () => {
               <LanguageSelector />
             </div>
             
-            {/* Navigation Mobile Simplifiée */}
+            {/* Navigation Mobile One-Page */}
             <nav className="flex flex-col space-y-4">
               {navigation.map((item) => (
                 <button
                   key={item.id}
                   onClick={() => {
-                    if (item.href) {
-                      scrollToSection(item.href);
-                    } else if (item.items && item.items[0]) {
-                      // Si pas de href direct, utiliser le premier sous-élément
-                      scrollToSection(item.items[0].href);
-                    }
+                    scrollToSection(item.href);
+                    setIsMobileMenuOpen(false); // Fermer le menu après clic
                   }}
-                  className="w-full text-left text-white/90 hover:text-yellow-400 transition-colors duration-300 font-medium py-4 px-4 rounded-sm hover:bg-white/5 border-b border-white/10 last:border-b-0 text-lg"
+                  className="w-full text-left text-white/90 hover:text-yellow-400 transition-colors duration-300 font-bold py-4 px-4 rounded-sm hover:bg-white/5 border-b border-white/10 last:border-b-0 text-lg uppercase tracking-wide"
                 >
-                  {item.label}
+                  🎰 {item.label}
                 </button>
               ))}
             </nav>
