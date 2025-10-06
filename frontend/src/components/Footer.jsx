@@ -57,30 +57,18 @@ const Footer = () => {
                 <Button 
                   variant="ghost" 
                   size="icon" 
-                  className="bg-red-600/20 hover:bg-red-600/40 text-red-400 rounded-full border border-red-500/30"
+                  className="bg-blue-600/20 hover:bg-blue-600/40 text-blue-400 rounded-full border border-blue-500/30"
+                  onClick={() => window.open(mockData.casinoInfo.socialMedia.facebook, '_blank')}
                 >
                   <Facebook className="h-5 w-5" />
                 </Button>
                 <Button 
                   variant="ghost" 
                   size="icon" 
-                  className="bg-yellow-600/20 hover:bg-yellow-600/40 text-yellow-400 rounded-full border border-yellow-500/30"
+                  className="bg-pink-600/20 hover:bg-pink-600/40 text-pink-400 rounded-full border border-pink-500/30"
+                  onClick={() => window.open(mockData.casinoInfo.socialMedia.instagram, '_blank')}
                 >
                   <Instagram className="h-5 w-5" />
-                </Button>
-                <Button 
-                  variant="ghost" 
-                  size="icon" 
-                  className="bg-red-600/20 hover:bg-red-600/40 text-red-400 rounded-full border border-red-500/30"
-                >
-                  <Twitter className="h-5 w-5" />
-                </Button>
-                <Button 
-                  variant="ghost" 
-                  size="icon" 
-                  className="bg-yellow-600/20 hover:bg-yellow-600/40 text-yellow-400 rounded-full border border-yellow-500/30"
-                >
-                  <Youtube className="h-5 w-5" />
                 </Button>
               </div>
             </div>
