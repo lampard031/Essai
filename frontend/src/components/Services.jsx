@@ -93,9 +93,9 @@ const Services = () => {
                   </div>
                 </div>
 
-                {/* Title */}
-                <CardTitle className="text-2xl text-white mb-2 group-hover:text-yellow-500 transition-colors duration-300">
-                  {service.title}
+                {/* Title Amélioré */}
+                <CardTitle className="text-2xl md:text-3xl font-black text-white mb-3 group-hover:text-yellow-400 transition-colors duration-300 drop-shadow-lg">
+                  🎲 {service.title} 🎲
                 </CardTitle>
               </CardHeader>
 
