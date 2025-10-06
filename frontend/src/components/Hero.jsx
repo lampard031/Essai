@@ -146,22 +146,22 @@ const Hero = () => {
           </div>
         </div>
 
-        {/* CTA Buttons */}
-        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center animate-fade-in-up delay-600">
+        {/* CTA Buttons Spectaculaires */}
+        <div className="flex flex-col sm:flex-row gap-6 justify-center items-center animate-fade-in-up delay-600">
           <Button 
             size="lg"
-            className="bg-red-600 hover:bg-red-700 text-white font-bold px-8 py-4 rounded-full shadow-2xl transition-all duration-300 transform hover:scale-105 text-lg"
-            onClick={() => scrollToSection('#services')}
-          >
-            {t('hero.cta.discover')}
-          </Button>
-          <Button 
-            variant="outline"
-            size="lg"
-            className="border-2 border-yellow-500 text-yellow-500 hover:bg-yellow-500 hover:text-black font-bold px-8 py-4 rounded-full backdrop-blur-sm bg-black/20 transition-all duration-300 transform hover:scale-105 text-lg"
+            className="bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-black text-xl px-12 py-6 rounded-xl shadow-2xl transition-all duration-300 transform hover:scale-105 hover:shadow-red-600/25 border-2 border-red-500/50"
             onClick={() => scrollToSection('#contact')}
           >
-            {t('hero.cta.reserve')}
+            🎰 {t('hero.cta.reserve')} 🎰
+          </Button>
+          <Button 
+            size="lg" 
+            variant="outline"
+            className="bg-transparent border-2 border-yellow-400 text-yellow-400 hover:bg-yellow-400 hover:text-black font-black text-xl px-12 py-6 rounded-xl shadow-2xl transition-all duration-300 transform hover:scale-105 backdrop-blur-sm"
+            onClick={() => scrollToSection('#winners')}
+          >
+            🏆 VOIR LES GAGNANTS 🏆
           </Button>
         </div>
 
