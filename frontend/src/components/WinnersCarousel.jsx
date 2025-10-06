@@ -119,13 +119,18 @@ const WinnersCarousel = () => {
                         </div>
                       </div>
 
-                      {/* Amount Display */}
+                      {/* Amount Display Amélioré */}
                       <div className="text-center">
-                        <div className="bg-yellow-500/20 rounded-2xl p-6 border border-yellow-500/30">
-                          <p className="text-sm text-yellow-300/80 font-medium mb-2">GAINS</p>
-                          <p className="text-4xl font-bold text-transparent bg-gradient-to-r from-yellow-400 to-red-500 bg-clip-text">
+                        <div className="bg-gradient-to-br from-yellow-500/20 via-yellow-400/10 to-red-500/20 rounded-2xl p-6 border-2 border-yellow-500/40 shadow-lg backdrop-blur-sm">
+                          <p className="text-sm text-yellow-300 font-bold mb-2 tracking-wide">💰 GAINS 💰</p>
+                          <p className="text-3xl md:text-4xl font-black text-transparent bg-gradient-to-r from-yellow-400 via-yellow-300 to-red-400 bg-clip-text drop-shadow-lg">
                             {formatAmount(winner.amount)}
                           </p>
+                          <div className="mt-3 flex justify-center">
+                            <div className="bg-red-600 text-white text-xs font-bold px-3 py-1 rounded-full">
+                              JACKPOT!
+                            </div>
+                          </div>
                         </div>
                       </div>
                     </div>
