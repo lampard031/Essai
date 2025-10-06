@@ -29,7 +29,7 @@ const Footer = () => {
   };
 
   return (
-    <footer className="bg-gradient-to-t from-black via-red-950/20 to-black border-t border-red-500/20">
+    <footer className="bg-gradient-to-t from-black via-black/90 to-gray-900 border-t border-red-500/20">
       <div className="container mx-auto px-4">
         {/* Main Footer Content */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 py-16">
