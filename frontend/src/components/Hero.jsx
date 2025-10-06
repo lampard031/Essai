@@ -112,22 +112,37 @@ const Hero = () => {
           {t('hero.description')}
         </p>
 
-        {/* Key Features */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12 animate-fade-in-up delay-500">
-          <div className="bg-black/40 backdrop-blur-sm rounded-2xl p-6 border border-yellow-500/20">
-            <Trophy className="h-8 w-8 text-yellow-500 mx-auto mb-3" />
-            <h3 className="text-lg font-bold text-white mb-2">{t('hero.features.machines')}</h3>
-            <p className="text-white/80 text-sm">{t('hero.features.machinesDesc')}</p>
+        {/* Key Features Spectaculaires */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12 animate-fade-in-up delay-500">
+          <div className="bg-gradient-to-br from-black via-gray-900/90 to-black backdrop-blur-sm rounded-2xl p-8 border-2 border-yellow-500/40 hover:border-yellow-400/60 transition-all duration-300 transform hover:scale-105 shadow-2xl hover:shadow-yellow-500/20">
+            <div className="bg-yellow-400 rounded-full p-3 w-fit mx-auto mb-4">
+              <Trophy className="h-10 w-10 text-black" />
+            </div>
+            <h3 className="text-xl font-black text-white mb-3 drop-shadow-lg">🎰 {t('hero.features.machines')}</h3>
+            <p className="text-white/90 font-medium">{t('hero.features.machinesDesc')}</p>
+            <div className="mt-4 bg-yellow-500/20 rounded-lg px-3 py-1 text-center">
+              <span className="text-yellow-400 font-bold text-sm">300+ MACHINES</span>
+            </div>
           </div>
-          <div className="bg-black/40 backdrop-blur-sm rounded-2xl p-6 border border-red-500/20">
-            <Calendar className="h-8 w-8 text-red-500 mx-auto mb-3" />
-            <h3 className="text-lg font-bold text-white mb-2">{t('hero.features.promotions')}</h3>
-            <p className="text-white/80 text-sm">{t('hero.features.promotionsDesc')}</p>
+          <div className="bg-gradient-to-br from-black via-gray-900/90 to-black backdrop-blur-sm rounded-2xl p-8 border-2 border-red-500/40 hover:border-red-400/60 transition-all duration-300 transform hover:scale-105 shadow-2xl hover:shadow-red-500/20">
+            <div className="bg-red-600 rounded-full p-3 w-fit mx-auto mb-4">
+              <Calendar className="h-10 w-10 text-white" />
+            </div>
+            <h3 className="text-xl font-black text-white mb-3 drop-shadow-lg">🎁 {t('hero.features.promotions')}</h3>
+            <p className="text-white/90 font-medium">{t('hero.features.promotionsDesc')}</p>
+            <div className="mt-4 bg-red-500/20 rounded-lg px-3 py-1 text-center">
+              <span className="text-red-400 font-bold text-sm">PROMOS QUOTIDIENNES</span>
+            </div>
           </div>
-          <div className="bg-black/40 backdrop-blur-sm rounded-2xl p-6 border border-yellow-500/20">
-            <Clock className="h-8 w-8 text-yellow-500 mx-auto mb-3" />
-            <h3 className="text-lg font-bold text-white mb-2">{t('hero.features.hours')}</h3>
-            <p className="text-white/80 text-sm">{t('hero.features.hoursDesc')}</p>
+          <div className="bg-gradient-to-br from-black via-gray-900/90 to-black backdrop-blur-sm rounded-2xl p-8 border-2 border-yellow-500/40 hover:border-yellow-400/60 transition-all duration-300 transform hover:scale-105 shadow-2xl hover:shadow-yellow-500/20">
+            <div className="bg-yellow-400 rounded-full p-3 w-fit mx-auto mb-4">
+              <Clock className="h-10 w-10 text-black" />
+            </div>
+            <h3 className="text-xl font-black text-white mb-3 drop-shadow-lg">⏰ {t('hero.features.hours')}</h3>
+            <p className="text-white/90 font-medium">{t('hero.features.hoursDesc')}</p>
+            <div className="mt-4 bg-yellow-500/20 rounded-lg px-3 py-1 text-center">
+              <span className="text-yellow-400 font-bold text-sm">OUVERT 7J/7</span>
+            </div>
           </div>
         </div>
 
