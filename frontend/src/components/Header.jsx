@@ -20,7 +20,16 @@ const Header = () => {
   };
 
   const openLocation = () => {
-    window.open('https://maps.app.goo.gl/vyW424Y7rv1wbiaU7', '_blank');
+    // Desktop : nouveau lien
+    const desktopLink = 'https://maps.app.goo.gl/agkh9UEyLuUxCpZc7';
+    // Mobile : ancien lien conservé
+    const mobileLink = 'https://maps.app.goo.gl/vyW424Y7rv1wbiaU7';
+    
+    // Détecter si c'est desktop ou mobile
+    const isDesktop = window.innerWidth >= 1024; // lg breakpoint
+    const linkToOpen = isDesktop ? desktopLink : mobileLink;
+    
+    window.open(linkToOpen, '_blank');
   };
 
   const navigation = [
