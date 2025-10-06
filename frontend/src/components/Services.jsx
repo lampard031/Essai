@@ -43,17 +43,20 @@ const Services = () => {
   return (
     <section id="services" className="py-20 bg-gradient-to-br from-black via-red-950/20 to-black">
       <div className="container mx-auto px-4">
-        {/* Section Header */}
+        {/* Section Header Spectaculaire */}
         <div className="text-center mb-16">
-          <Badge className="mb-4 bg-gradient-to-r from-red-500 to-yellow-500 text-black font-bold px-6 py-2 text-sm rounded-full">
-            NOS SERVICES
-          </Badge>
-          <h2 className="text-4xl md:text-6xl font-bold mb-6">
-            <span className="text-transparent bg-gradient-to-r from-red-500 via-yellow-500 to-red-600 bg-clip-text">
+          <div className="inline-block bg-gradient-to-r from-yellow-400 via-yellow-500 to-red-500 text-transparent bg-clip-text mb-6">
+            <h2 className="text-5xl md:text-7xl font-black tracking-tight drop-shadow-2xl">
+              🎯 NOS SERVICES 🎯
+            </h2>
+          </div>
+          <div className="mb-6">
+            <span className="text-4xl md:text-6xl font-bold text-white drop-shadow-lg">
               Expérience Premium
             </span>
-          </h2>
-          <p className="text-xl text-white/80 max-w-3xl mx-auto">
+          </div>
+          <div className="h-2 w-40 bg-gradient-to-r from-yellow-400 to-red-500 mx-auto rounded-full mb-6"></div>
+          <p className="text-xl md:text-2xl text-white font-bold max-w-4xl mx-auto drop-shadow-lg">
             Découvrez nos services exceptionnels alliant jeu, gastronomie et divertissement 
             dans un environnement luxueux et accueillant
           </p>
