@@ -75,10 +75,10 @@ const Header = () => {
     {/* Header Desktop avec Menu Transparent */}
     <header className="absolute top-0 left-0 right-0 z-50 bg-black/90 backdrop-blur-lg border-b border-white/10 hidden lg:block">
       <div className="container mx-auto px-6 py-4">
-        {/* VERSION DESKTOP - Menu à gauche, Logo au centre */}
-        <div className="flex items-center justify-between w-full relative">
-          {/* Navigation à gauche avec Mega Menu */}
-          <div className="flex-shrink-0">
+        {/* VERSION DESKTOP - Layout équilibré avec logo centré parfaitement */}
+        <div className="flex items-center w-full relative">
+          {/* Navigation à gauche avec distance calculée */}
+          <div className="w-1/3 flex justify-start pl-8">
             <nav className="flex items-center space-x-8 bg-black/60 backdrop-blur-sm px-8 py-3 rounded-sm relative">
               {navigation.map((item) => (
                 <div key={item.id} className="relative">
@@ -125,33 +125,35 @@ const Header = () => {
             </nav>
           </div>
 
-          {/* Logo au centre - Plus grand */}
-          <div className="absolute left-1/2 transform -translate-x-1/2 flex items-center">
+          {/* Logo au centre parfait */}
+          <div className="w-1/3 flex justify-center">
             <img 
               src="https://customer-assets.emergentagent.com/job_bfcf573f-3f35-45ed-8482-517185aee71f/artifacts/89y4fcq0_Untitled%20design%20%281%29.png" 
               alt="TRIPLE 7 Casino" 
-              className="h-24 w-auto"
+              className="h-28 w-auto"
             />
           </div>
 
-          {/* Utilities à droite - Style Playground */}
-          <div className="flex items-center space-x-1 bg-white/20 backdrop-blur-sm px-4 py-2 rounded-sm flex-shrink-0">
-            <LanguageSelector />
-            <div className="w-px h-6 bg-white/20 mx-2"></div>
-            <Button 
-              onClick={() => scrollToSection('#contact')}
-              className="bg-transparent hover:bg-white/10 text-white text-sm font-medium px-3 py-2 h-auto flex items-center space-x-2 transition-all duration-300"
-            >
-              <ArrowRight className="h-4 w-4" />
-              <span>Réserver</span>
-            </Button>
-            <Button 
-              onClick={openLocation}
-              className="bg-transparent hover:bg-white/10 text-white text-sm font-medium px-3 py-2 h-auto flex items-center space-x-2 transition-all duration-300"
-            >
-              <MapPin className="h-4 w-4" />
-              <span>Visite</span>
-            </Button>
+          {/* Utilities à droite avec distance égale */}
+          <div className="w-1/3 flex justify-end pr-8">
+            <div className="flex items-center space-x-1 bg-white/20 backdrop-blur-sm px-4 py-2 rounded-sm">
+              <LanguageSelector />
+              <div className="w-px h-6 bg-white/20 mx-2"></div>
+              <Button 
+                onClick={() => scrollToSection('#contact')}
+                className="bg-transparent hover:bg-white/10 text-white text-sm font-medium px-3 py-2 h-auto flex items-center space-x-2 transition-all duration-300"
+              >
+                <ArrowRight className="h-4 w-4" />
+                <span>Réserver</span>
+              </Button>
+              <Button 
+                onClick={openLocation}
+                className="bg-transparent hover:bg-white/10 text-white text-sm font-medium px-3 py-2 h-auto flex items-center space-x-2 transition-all duration-300"
+              >
+                <MapPin className="h-4 w-4" />
+                <span>Visite</span>
+              </Button>
+            </div>
           </div>
         </div>
       </div>
