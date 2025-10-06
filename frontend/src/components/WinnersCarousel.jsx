@@ -170,14 +170,27 @@ const WinnersCarousel = () => {
           </div>
         </div>
 
-        {/* CTA Section */}
-        <div className="text-center mt-16">
-          <p className="text-xl text-white/80 mb-6">Vous pourriez être le prochain grand gagnant!</p>
+        {/* CTA Section Améliorée */}
+        <div className="text-center mt-20">
+          <div className="mb-8">
+            <p className="text-2xl md:text-3xl text-white font-bold mb-4 drop-shadow-lg">
+              Vous pourriez être le prochain grand gagnant!
+            </p>
+            <p className="text-lg text-white/80 max-w-2xl mx-auto">
+              Rejoignez nos tables et machines à sous pour votre chance de remporter le jackpot
+            </p>
+          </div>
           <Button 
             size="lg"
-            className="bg-yellow-600 hover:bg-yellow-700 text-black font-bold px-8 py-4 rounded-full shadow-2xl transition-all duration-300 transform hover:scale-105"
+            className="bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-black text-xl px-12 py-6 rounded-xl shadow-2xl transition-all duration-300 transform hover:scale-105 hover:shadow-red-600/25 border-2 border-red-500/50"
+            onClick={() => {
+              const element = document.querySelector('#contact');
+              if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+              }
+            }}
           >
-            Tentez Votre Chance
+            🎰 TENTEZ VOTRE CHANCE MAINTENANT 🎰
           </Button>
         </div>
       </div>
