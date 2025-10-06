@@ -82,17 +82,17 @@ const WinnersCarousel = () => {
                 <Card className="bg-gradient-to-br from-black via-gray-900/90 to-black backdrop-blur-sm border-2 border-yellow-500/30 hover:border-yellow-400/60 transition-all duration-300 transform hover:scale-105 shadow-2xl hover:shadow-yellow-500/20">
                   <CardContent className="p-8">
                     <div className="flex flex-col lg:flex-row items-center gap-8">
-                      {/* Winner Photo */}
+                      {/* Winner Photo Améliorée */}
                       <div className="relative">
-                        <div className="w-32 h-32 rounded-full overflow-hidden border-4 border-gradient-to-br from-yellow-400 to-red-500 shadow-2xl">
+                        <div className="w-36 h-36 rounded-full overflow-hidden border-4 border-gradient-to-br from-yellow-400 via-yellow-500 to-red-500 shadow-2xl shadow-yellow-500/25">
                           <img 
                             src={winner.photo} 
                             alt={winner.name}
-                            className="w-full h-full object-cover"
+                            className="w-full h-full object-cover transition-transform duration-300 hover:scale-110"
                           />
                         </div>
-                        <div className="absolute -top-2 -right-2">
-                          <Trophy className="h-8 w-8 text-yellow-400 drop-shadow-lg" />
+                        <div className="absolute -top-3 -right-3 bg-yellow-400 rounded-full p-2 shadow-lg">
+                          <Trophy className="h-6 w-6 text-black" />
                         </div>
                       </div>
 
