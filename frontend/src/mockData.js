@@ -16,12 +16,11 @@ export const mockData = {
     }
   },
 
-  // Navigation du menu
+  // Navigation du menu - One Page Website
   navigation: [
     { id: 'accueil', label: 'Accueil', href: '#hero' },
     { id: 'gagnants', label: 'Gagnants', href: '#winners' },
     { id: 'services', label: 'Services', href: '#services' },
-    { id: 'promotions', label: 'Promotions', href: '#promotions' },
     { id: 'contact', label: 'Contact', href: '#contact' }
   ],
 
