@@ -56,6 +56,7 @@ export const translations = {
       reserveNow: 'Réserver Maintenant',
       reserveService: 'Réserver Ce Service',
       characteristics: 'Caractéristiques',
+      premiumCharacteristics: 'Caractéristiques Premium',
       reserve: 'Réserver',
       openingHours: 'Heures d\'Ouverture',
       contactReservation: 'Contact & Réservation',
