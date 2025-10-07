@@ -13,8 +13,10 @@ import {
 } from 'lucide-react';
 import { Button } from './ui/button';
 import { mockData } from '../mockData';
+import { useLanguage } from '../context/LanguageContext';
 
 const Footer = () => {
+  const { t } = useLanguage();
   const currentYear = new Date().getFullYear();
 
   const scrollToSection = (href) => {
