@@ -124,7 +124,7 @@ const Footer = () => {
               <div className="flex items-center space-x-3">
                 <Phone className="h-5 w-5 text-red-400" />
                 <div>
-                  <p className="text-white/80 font-medium">Téléphone</p>
+                  <p className="text-white/80 font-medium">{t('footer.phone')}</p>
                   <p className="text-white/60">{mockData.casinoInfo.phone}</p>
                 </div>
               </div>
