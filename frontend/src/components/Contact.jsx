@@ -191,7 +191,7 @@ const Contact = () => {
                   </div>
                   <div className="flex items-center space-x-2">
                     <Bus className="h-5 w-5 text-yellow-400" />
-                    <span className="text-white/80">Transport en commun</span>
+                    <span className="text-white/80">{t('contact.cards.publicTransport')}</span>
                   </div>
                   <div className="flex items-center space-x-2">
                     <Info className="h-5 w-5 text-yellow-400" />
