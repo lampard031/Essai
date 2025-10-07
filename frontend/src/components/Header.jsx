@@ -34,19 +34,19 @@ const Header = () => {
   const navigation = [
     { 
       id: 'accueil', 
-      label: 'Accueil',
+      label: t('nav.home'),
       hasDropdown: false,
       href: '#hero'
     },
     { 
       id: 'gagnants', 
-      label: 'Gagnants',
+      label: t('nav.winners'),
       hasDropdown: false,
       href: '#winners'
     },
     { 
       id: 'services', 
-      label: 'Services',
+      label: t('nav.services'),
       hasDropdown: false,
       href: '#services'
     },
@@ -58,7 +58,7 @@ const Header = () => {
     },
     { 
       id: 'contact', 
-      label: 'Contact',
+      label: t('nav.contact'),
       hasDropdown: false,
       href: '#contact'
     }
