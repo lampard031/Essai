@@ -186,6 +186,13 @@ export const translations = {
       dimanche: 'Dimanche'
     },
 
+    // Events Section
+    events: {
+      badge: 'ÉVÉNEMENTS À VENIR',
+      title: 'Promotions & Concours',
+      description: 'Ne manquez aucune de nos promotions exceptionnelles et événements exclusifs'
+    },
+
     // Common
     common: {
       phone: 'Téléphone',
