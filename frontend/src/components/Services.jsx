@@ -185,7 +185,7 @@ const Services = () => {
                   onClick={() => openServiceModal(service)}
                 >
                   <Info className="h-5 w-5 mr-2" />
-                  Plus de Détails
+                  {t('services.moreDetails')}
                 </Button>
               </CardContent>
             </Card>
