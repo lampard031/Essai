@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Card, CardContent } from './ui/card';
 import { Button } from './ui/button';
 import { Badge } from './ui/badge';
-import { Calendar, Clock, Trophy, MapPin, ArrowLeft, ArrowRight } from 'lucide-react';
+import { Calendar, Clock, Trophy, MapPin, ArrowLeft, ArrowRight, X, Info } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 
 const Events = () => {
