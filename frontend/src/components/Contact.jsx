@@ -248,7 +248,7 @@ const Contact = () => {
                       <div>
                         <label className="block text-white/80 text-sm font-medium mb-2">
                           <Mail className="h-4 w-4 inline mr-2" />
-                          Email *
+                          {t('contact.form.email')} *
                         </label>
                         <Input
                           type="email"
