@@ -70,6 +70,30 @@ const Services = () => {
     }
   };
 
+  const openServiceModal = (service) => {
+    setSelectedService(service);
+    setCurrentImageIndex(0);
+  };
+
+  const closeModal = () => {
+    setSelectedService(null);
+    setCurrentImageIndex(0);
+  };
+
+  const nextImage = () => {
+    if (selectedService) {
+      const images = serviceImages[selectedService.id] || [];
+      setCurrentImageIndex((prev) => (prev + 1) % images.length);
+    }
+  };
+
+  const prevImage = () => {
+    if (selectedService) {
+      const images = serviceImages[selectedService.id] || [];
+      setCurrentImageIndex((prev) => (prev - 1 + images.length) % images.length);
+    }
+  };
+
   return (
     <section id="services" className="py-20 bg-gradient-to-br from-black via-red-950/20 to-black">
       <div className="container mx-auto px-4">
