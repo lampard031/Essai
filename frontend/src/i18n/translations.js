@@ -385,6 +385,13 @@ export const translations = {
       dimanche: 'Sunday'
     },
 
+    // Events Section
+    events: {
+      badge: 'UPCOMING EVENTS',
+      title: 'Promotions & Contests',
+      description: 'Don\'t miss any of our exceptional promotions and exclusive events'
+    },
+
     // Common
     common: {
       phone: 'Phone',
