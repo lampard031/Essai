@@ -130,7 +130,7 @@ const Header = () => {
         <div className="w-12 h-12 bg-black/70 backdrop-blur-sm rounded-lg flex items-center justify-center hover:bg-black/80 transition-all duration-300 border border-white/10">
           <MapPin className="h-5 w-5 text-white" strokeWidth={2} />
         </div>
-        <span className="text-xs text-white mt-1 font-medium">Visite</span>
+        <span className="text-xs text-white mt-1 font-medium">{t('nav.visit')}</span>
       </div>
 
       {/* Bouton Menu avec 3 lignes */}
