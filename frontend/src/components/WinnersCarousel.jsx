@@ -7,6 +7,7 @@ import { mockData } from '../mockData';
 import { useLanguage } from '../context/LanguageContext';
 
 const WinnersCarousel = () => {
+  const { t, language } = useLanguage();
   const [currentSlide, setCurrentSlide] = useState(0);
   const [isAutoPlay, setIsAutoPlay] = useState(true);
 
