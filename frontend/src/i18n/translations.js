@@ -212,10 +212,13 @@ export const translations = {
       features: {
         machines: '300+ Machines',
         machinesDesc: 'Modern slot machines with progressive jackpots',
+        machinesBadge: '300+ MACHINES',
         promotions: 'Exclusive Promotions',
         promotionsDesc: '$20,000 in prizes to win every month',
+        promotionsBadge: 'DAILY PROMOS',
         hours: 'Open 7 Days',
-        hoursDesc: 'Until 4am on weekends'
+        hoursDesc: 'Until 4am on weekends',
+        hoursBadge: 'OPEN 7 DAYS'
       },
       cta: {
         discover: 'Discover Our Services',
