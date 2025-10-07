@@ -269,6 +269,7 @@ export const translations = {
       reserveNow: 'Reserve Now',
       reserveService: 'Reserve This Service',
       characteristics: 'Features',
+      premiumCharacteristics: 'Premium Features',
       reserve: 'Reserve',
       openingHours: 'Opening Hours',
       contactReservation: 'Contact & Reservation',
