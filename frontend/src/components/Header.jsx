@@ -112,7 +112,7 @@ const Header = () => {
                 className="bg-transparent hover:bg-white/10 text-white text-sm font-medium px-3 py-2 h-auto flex items-center space-x-2 transition-all duration-300"
               >
                 <MapPin className="h-4 w-4" />
-                <span>Visite</span>
+                <span>{t('nav.visit')}</span>
               </Button>
             </div>
           </div>
