@@ -166,7 +166,7 @@ const Contact = () => {
                 </CardHeader>
                 <CardContent className="space-y-4">
                   <div>
-                    <p className="text-white/60 text-sm">Téléphone</p>
+                    <p className="text-white/60 text-sm">{t('contact.form.phone')}</p>
                     <p className="text-white font-semibold text-lg">{mockData.casinoInfo.phone}</p>
                   </div>
                   <div>
