@@ -324,7 +324,7 @@ const Contact = () => {
                       ) : (
                         <Send className="h-5 w-5 mr-2" />
                       )}
-                      {isSubmitting ? 'Envoi en cours...' : 'Envoyer le Message'}
+                      {isSubmitting ? t('contact.form.sending') : t('contact.form.send')}
                     </Button>
                   </form>
                 )}
