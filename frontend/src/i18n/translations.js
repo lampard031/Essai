@@ -195,6 +195,7 @@ export const translations = {
       home: 'Home',
       winners: 'Winners',
       services: 'Services',
+      events: 'Events',
       promotions: 'Promotions', 
       contact: 'Contact',
       reserve: 'Reserve'
