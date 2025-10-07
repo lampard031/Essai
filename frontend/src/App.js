@@ -20,6 +20,7 @@ const HomePage = () => (
       <Hero />
       <WinnersCarousel />
       <Services />
+      <Events />
       <Contact />
     </main>
     <Footer />
