@@ -53,6 +53,8 @@ export const translations = {
       description: 'Découvrez nos services exceptionnels alliant jeu, gastronomie et divertissement dans un environnement luxueux et accueillant',
       moreDetails: 'Plus de Détails',
       readyForExperience: 'Prêt pour une expérience inoubliable?',
+      reserveNow: 'Réserver Maintenant',
+      reserveService: 'Réserver Ce Service',
       characteristics: 'Caractéristiques',
       reserve: 'Réserver',
       openingHours: 'Heures d\'Ouverture',
