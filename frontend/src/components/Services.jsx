@@ -163,7 +163,7 @@ const Services = () => {
                 {/* Features Améliorées */}
                 <div className="space-y-3">
                   <h4 className="text-yellow-400 font-black text-base uppercase tracking-wide drop-shadow-lg">
-                    ⭐ CARACTÉRISTIQUES ⭐
+                    ⭐ {t('services.characteristics').toUpperCase()} ⭐
                   </h4>
                   <div className="grid grid-cols-1 gap-3">
                     {service.features.map((feature, index) => (
