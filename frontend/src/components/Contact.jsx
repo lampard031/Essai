@@ -280,7 +280,7 @@ const Contact = () => {
                         />
                       </div>
                       <div>
-                        <label className="block text-white/80 text-sm font-medium mb-2">Service</label>
+                        <label className="block text-white/80 text-sm font-medium mb-2">{t('contact.form.service')}</label>
                         <select
                           name="service"
                           value={formData.service}
