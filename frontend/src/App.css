@@ -5,6 +5,13 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Hero Video Mobile */
+.hero-video {
+  width: 100vw;
+  height: 55vh; /* environ 55 à 60 % de la hauteur de l'écran mobile */
+  object-fit: cover;
+}
+
 /* Custom animations */
 @keyframes fade-in-up {
   from {
