@@ -79,15 +79,36 @@ const Footer = () => {
           <div className="space-y-6">
             <h4 className="text-xl font-bold text-white">{t('footer.navigation')}</h4>
             <nav className="space-y-3">
-              {mockData.navigation.map((item) => (
-                <button
-                  key={item.id}
-                  onClick={() => scrollToSection(item.href)}
-                  className="block text-white/70 hover:text-yellow-400 transition-colors duration-300 text-left"
-                >
-                  {item.label}
-                </button>
-              ))}
+              <button
+                onClick={() => scrollToSection('#hero')}
+                className="block text-white/70 hover:text-yellow-400 transition-colors duration-300 text-left"
+              >
+                {t('nav.home')}
+              </button>
+              <button
+                onClick={() => scrollToSection('#winners')}
+                className="block text-white/70 hover:text-yellow-400 transition-colors duration-300 text-left"
+              >
+                {t('nav.winners')}
+              </button>
+              <button
+                onClick={() => scrollToSection('#services')}
+                className="block text-white/70 hover:text-yellow-400 transition-colors duration-300 text-left"
+              >
+                {t('nav.services')}
+              </button>
+              <button
+                onClick={() => scrollToSection('#events')}
+                className="block text-white/70 hover:text-yellow-400 transition-colors duration-300 text-left"
+              >
+                {t('nav.events')}
+              </button>
+              <button
+                onClick={() => scrollToSection('#contact')}
+                className="block text-white/70 hover:text-yellow-400 transition-colors duration-300 text-left"
+              >
+                {t('nav.contact')}
+              </button>
             </nav>
             
             <div className="pt-4">
