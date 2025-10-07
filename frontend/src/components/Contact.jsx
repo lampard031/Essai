@@ -300,7 +300,7 @@ const Contact = () => {
                     <div>
                       <label className="block text-white/80 text-sm font-medium mb-2">
                         <MessageSquare className="h-4 w-4 inline mr-2" />
-                        Message *
+                        {t('contact.form.message')} *
                       </label>
                       <Textarea
                         name="message"
