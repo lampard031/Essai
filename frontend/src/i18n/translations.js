@@ -22,10 +22,13 @@ export const translations = {
       features: {
         machines: '300+ Machines',
         machinesDesc: 'Machines à sous modernes avec jackpots progressifs',
+        machinesBadge: '300+ MACHINES',
         promotions: 'Promotions Exclusives',
         promotionsDesc: '20 000$ en prix à gagner chaque mois',
+        promotionsBadge: 'PROMOS QUOTIDIENNES',
         hours: 'Ouvert 7j/7',
-        hoursDesc: 'Jusqu\'à 4h du matin les weekends'
+        hoursDesc: 'Jusqu\'à 4h du matin les weekends',
+        hoursBadge: 'OUVERT 7J/7'
       },
       cta: {
         discover: 'Découvrir Nos Services',
