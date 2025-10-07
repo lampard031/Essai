@@ -132,7 +132,7 @@ const Footer = () => {
               <div className="flex items-center space-x-3">
                 <Mail className="h-5 w-5 text-yellow-400" />
                 <div>
-                  <p className="text-white/80 font-medium">Email</p>
+                  <p className="text-white/80 font-medium">{t('footer.email')}</p>
                   <p className="text-white/60">{mockData.casinoInfo.email}</p>
                 </div>
               </div>
