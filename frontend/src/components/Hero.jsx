@@ -45,7 +45,12 @@ const Hero = () => {
           <div className="absolute inset-0 z-0">
             <video
               ref={videoRef}
-              className="w-full h-full object-cover"
+              className="hero-video"
+              style={{
+                width: '100vw',
+                height: '55vh',
+                objectFit: 'cover'
+              }}
               muted
               autoPlay
               loop
