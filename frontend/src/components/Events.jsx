@@ -122,7 +122,7 @@ const Events = () => {
               <div className="grid md:grid-cols-2 gap-0">
                 
                 {/* Event Image */}
-                <div className="relative h-80 md:h-96 overflow-hidden rounded-l-xl">
+                <div className="relative h-96 md:h-[600px] overflow-hidden rounded-l-xl">
                   <img 
                     src={currentEvent.image}
                     alt={currentEvent.title}
