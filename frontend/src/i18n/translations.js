@@ -423,7 +423,13 @@ export const translations = {
     events: {
       badge: 'UPCOMING EVENTS',
       title: 'Promotions & Contests',
-      description: 'Don\'t miss any of our exceptional promotions and exclusive events'
+      description: 'Don\'t miss any of our exceptional promotions and exclusive events',
+      details: 'DETAILS',
+      status: {
+        ongoing: 'Ongoing',
+        active: 'Active',
+        upcoming: 'Upcoming'
+      }
     },
 
     // Common
