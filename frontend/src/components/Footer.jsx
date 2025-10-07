@@ -77,7 +77,7 @@ const Footer = () => {
 
           {/* Quick Links */}
           <div className="space-y-6">
-            <h4 className="text-xl font-bold text-white">Navigation</h4>
+            <h4 className="text-xl font-bold text-white">{t('footer.navigation')}</h4>
             <nav className="space-y-3">
               {mockData.navigation.map((item) => (
                 <button
