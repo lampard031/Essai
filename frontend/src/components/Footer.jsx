@@ -195,9 +195,9 @@ const Footer = () => {
             </div>
             
             <div className="flex items-center space-x-1 text-white/60 text-sm">
-              <span>Fait avec</span>
+              <span>{t('footer.madeWith')}</span>
               <Heart className="h-4 w-4 text-red-400 animate-pulse" />
-              <span>à Oka, Québec</span>
+              <span>{t('footer.location')}</span>
             </div>
             
             <div className="flex space-x-6 text-white/60 text-sm">
