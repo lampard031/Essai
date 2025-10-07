@@ -203,7 +203,7 @@ const Services = () => {
               onClick={scrollToContact}
             >
               <Phone className="h-5 w-5 mr-2" />
-              📞 Réserver Maintenant
+              📞 {t('services.reserveNow')}
             </Button>
             <Button 
               variant="outline"
