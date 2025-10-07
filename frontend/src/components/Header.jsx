@@ -80,17 +80,17 @@ const Header = () => {
             </nav>
           </div>
 
-          {/* Logo au centre parfait */}
-          <div className="w-1/3 flex justify-center">
+          {/* Logo au centre parfait - Position absolue pour vraie centrage */}
+          <div className="absolute left-1/2 transform -translate-x-1/2">
             <img 
               src="https://customer-assets.emergentagent.com/job_bfcf573f-3f35-45ed-8482-517185aee71f/artifacts/89y4fcq0_Untitled%20design%20%281%29.png" 
               alt="TRIPLE 7 Casino" 
-              className="h-28 w-auto"
+              className="h-16 w-auto"
             />
           </div>
 
-          {/* Utilities à droite avec distance égale */}
-          <div className="w-1/3 flex justify-end pr-8">
+          {/* Utilities à droite */}
+          <div className="flex justify-end">
             <div className="flex items-center space-x-1 bg-white/20 backdrop-blur-sm px-4 py-2 rounded-sm">
               <LanguageSelector />
               <div className="w-px h-6 bg-white/20 mx-2"></div>
