@@ -267,7 +267,7 @@ const Contact = () => {
                       <div>
                         <label className="block text-white/80 text-sm font-medium mb-2">
                           <Phone className="h-4 w-4 inline mr-2" />
-                          Téléphone
+                          {t('contact.form.phone')}
                         </label>
                         <Input
                           type="tel"
