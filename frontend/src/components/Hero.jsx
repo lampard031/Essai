@@ -210,9 +210,7 @@ const Hero = () => {
             <h2 className="text-3xl md:text-5xl font-black text-white drop-shadow-lg mb-2">
               {t('hero.subtitle')}
             </h2>
-            <div className="inline-block bg-red-600 text-white px-6 py-2 rounded-full font-bold text-lg">
-              🏆 L'EXPÉRIENCE ULTIME DU JEU 🏆
-            </div>
+            {/* Badge supprimé */}
           </div>
 
           {/* Description Renforcée */}
