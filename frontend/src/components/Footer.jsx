@@ -205,7 +205,7 @@ const Footer = () => {
                 {t('footer.terms')}
               </button>
               <button className="hover:text-yellow-400 transition-colors duration-300">
-                Politique de confidentialité
+                {t('footer.privacy')}
               </button>
             </div>
           </div>
