@@ -238,14 +238,11 @@ const WinnersCarousel = () => {
           </div>
         </div>
 
-        {/* CTA Section Améliorée */}
+        {/* CTA Section */}
         <div className="text-center mt-20">
           <div className="mb-8">
             <p className="text-2xl md:text-3xl text-white font-bold mb-4 drop-shadow-lg">
-              Vous pourriez être le prochain grand gagnant!
-            </p>
-            <p className="text-lg text-white/80 max-w-2xl mx-auto">
-              Rejoignez nos tables et machines à sous pour votre chance de remporter le jackpot
+              {t('winners.nextWinner')}
             </p>
           </div>
           <Button 
@@ -258,7 +255,7 @@ const WinnersCarousel = () => {
               }
             }}
           >
-            🎰 TENTEZ VOTRE CHANCE MAINTENANT 🎰
+            🎰 {t('winners.tryLuck').toUpperCase()} 🎰
           </Button>
         </div>
       </div>
