@@ -61,8 +61,8 @@ const Header = () => {
   return (
     <>
     {/* Header Desktop avec Menu Transparent */}
-    <header className="absolute top-0 left-0 right-0 z-50 bg-black/90 backdrop-blur-lg border-b border-white/10 hidden lg:block">
-      <div className="container mx-auto px-6 py-4">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-black/90 backdrop-blur-lg border-b border-white/10 hidden lg:block h-20">
+      <div className="container mx-auto px-6 h-full flex items-center">
         {/* VERSION DESKTOP - Layout équilibré avec logo centré parfaitement */}
         <div className="flex items-center w-full relative">
           {/* Navigation à gauche avec distance calculée */}
