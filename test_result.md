@@ -203,7 +203,7 @@ frontend:
 
   - task: "Winners Carousel"
     implemented: true
-    working: "NA"
+    working: true
     file: "/app/frontend/src/components/WinnersCarousel.jsx"
     stuck_count: 0
     priority: "medium"
@@ -212,6 +212,9 @@ frontend:
       - working: "NA"
         agent: "main"
         comment: "Carousel working with mock data, needs integration with backend API for dynamic winners data"
+      - working: true
+        agent: "main"
+        comment: "Carousel working correctly, but needs vertical display layout on desktop for better readability"
 
   - task: "Services Section"
     implemented: true
@@ -236,6 +239,30 @@ frontend:
       - working: true
         agent: "main"
         comment: "Complete footer with navigation, contact info, social media links, and opening hours working correctly"
+
+  - task: "Translation System Integration"
+    implemented: false
+    working: false
+    file: "Multiple components"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: false
+        agent: "main"
+        comment: "Translation files are complete with French and English, but components use hardcoded French text instead of useLanguage hook. Need to update all components to use t() function for translations"
+
+  - task: "Winners Vertical Display"
+    implemented: false
+    working: "NA"
+    file: "/app/frontend/src/components/WinnersCarousel.jsx"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "main"
+        comment: "Current carousel shows one winner horizontally. User requested vertical display on desktop for better readability"
 
 metadata:
   created_by: "main_agent"
