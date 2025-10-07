@@ -258,3 +258,5 @@ agent_communication:
     message: "Starting automated frontend testing per user request. Will test navigation, carousel functionality, form interactions, responsive design, and API integrations."
   - agent: "testing"
     message: "✅ BACKEND TESTING COMPLETED SUCCESSFULLY: All 4 high-priority backend tasks are now working correctly. Fixed critical ObjectId serialization issue in GET endpoints by excluding _id field from MongoDB queries. All API endpoints tested comprehensively including edge cases, validation, error handling, and data persistence. Created comprehensive test suite (backend_test.py) with 12 test cases - all passing. Backend is production-ready for Casino TRIPLE 7 website."
+  - agent: "main"
+    message: "Starting implementation of pending tasks: 1) English translation integration (translation files are complete but components use hardcoded French text instead of translation system), 2) Winners carousel vertical display on desktop. Will update all components to use useLanguage hook and t() function, then modify WinnersCarousel layout."
