@@ -189,7 +189,7 @@ const Hero = () => {
           <div className="mb-8 animate-fade-in-up">
             <h1 className="text-7xl md:text-9xl font-black mb-4 tracking-tight">
               <span className="text-transparent bg-gradient-to-r from-yellow-400 via-yellow-500 to-red-500 bg-clip-text drop-shadow-2xl">
-                🎰 TRIPLE 7 🎰
+                TRIPLE 7
               </span>
             </h1>
             <div className="h-2 w-32 bg-gradient-to-r from-yellow-400 to-red-500 mx-auto rounded-full"></div>
