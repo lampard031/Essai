@@ -171,7 +171,7 @@ const Header = () => {
                   }}
                   className="w-full text-left text-white/90 hover:text-yellow-400 transition-colors duration-300 font-bold py-4 px-4 rounded-sm hover:bg-white/5 border-b border-white/10 last:border-b-0 text-lg uppercase tracking-wide"
                 >
-                  🎰 {item.label}
+                  {item.label}
                 </button>
               ))}
             </nav>
