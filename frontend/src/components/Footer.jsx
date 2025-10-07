@@ -191,7 +191,7 @@ const Footer = () => {
         <div className="border-t border-white/10 py-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <div className="flex items-center space-x-4 text-white/60 text-sm">
-              <span>© {currentYear} Casino TRIPLE 7. Tous droits réservés.</span>
+              <span>© {currentYear} Casino TRIPLE 7. {t('footer.rights')}</span>
             </div>
             
             <div className="flex items-center space-x-1 text-white/60 text-sm">
