@@ -103,18 +103,17 @@ const Services = () => {
         <div className="text-center mb-16">
           <div className="inline-block bg-gradient-to-r from-yellow-400 via-yellow-500 to-red-500 text-transparent bg-clip-text mb-6">
             <h2 className="text-5xl md:text-7xl font-black tracking-tight drop-shadow-2xl">
-              🎯 NOS SERVICES 🎯
+              🎯 {t('services.badge')} 🎯
             </h2>
           </div>
           <div className="mb-6">
             <span className="text-4xl md:text-6xl font-bold text-white drop-shadow-lg">
-              Expérience Premium
+              {t('services.title')}
             </span>
           </div>
           <div className="h-2 w-40 bg-gradient-to-r from-yellow-400 to-red-500 mx-auto rounded-full mb-6"></div>
           <p className="text-xl md:text-2xl text-white font-bold max-w-4xl mx-auto drop-shadow-lg">
-            Découvrez nos services exceptionnels alliant jeu, gastronomie et divertissement 
-            dans un environnement luxueux et accueillant
+            {t('services.description')}
           </p>
         </div>
 
