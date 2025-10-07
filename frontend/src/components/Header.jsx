@@ -51,6 +51,12 @@ const Header = () => {
       href: '#services'
     },
     { 
+      id: 'events', 
+      label: 'Événements',
+      hasDropdown: false,
+      href: '#events'
+    },
+    { 
       id: 'contact', 
       label: 'Contact',
       hasDropdown: false,
