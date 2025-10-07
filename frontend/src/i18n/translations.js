@@ -50,6 +50,8 @@ export const translations = {
       badge: 'NOS SERVICES',
       title: 'Expérience Premium',
       description: 'Découvrez nos services exceptionnels alliant jeu, gastronomie et divertissement dans un environnement luxueux et accueillant',
+      moreDetails: 'Plus de Détails',
+      readyForExperience: 'Prêt pour une expérience inoubliable?',
       characteristics: 'Caractéristiques',
       reserve: 'Réserver',
       openingHours: 'Heures d\'Ouverture',
