@@ -67,6 +67,19 @@ const Events = () => {
     }
   };
 
+  const getTranslatedStatus = (status) => {
+    switch (status) {
+      case 'En cours':
+        return t('events.status.ongoing');
+      case 'Actif':
+        return t('events.status.active');
+      case 'À venir':
+        return t('events.status.upcoming');
+      default:
+        return status;
+    }
+  };
+
   const currentEvent = events[currentEventIndex];
 
   return (
