@@ -118,7 +118,7 @@ const Events = () => {
             
             <div className="text-center">
               <Badge className={`${getStatusColor(currentEvent.status)} text-white font-bold px-4 py-2 text-lg`}>
-                {currentEvent.status}
+                {getTranslatedStatus(currentEvent.status)}
               </Badge>
             </div>
             
