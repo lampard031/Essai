@@ -288,11 +288,11 @@ const Contact = () => {
                           className="w-full bg-black/50 border border-white/20 text-white rounded-md px-3 py-2 focus:border-yellow-400 focus:outline-none disabled:opacity-50"
                           disabled={isSubmitting}
                         >
-                          <option value="">Sélectionnez un service</option>
-                          <option value="reservation-table">Réservation Table</option>
-                          <option value="reservation-restaurant">Réservation Restaurant</option>
-                          <option value="evenement-prive">Événement Privé</option>
-                          <option value="information">Information Générale</option>
+                          <option value="">{t('contact.form.services.default')}</option>
+                          <option value="reservation-table">{t('contact.form.services.table')}</option>
+                          <option value="reservation-restaurant">{t('contact.form.services.restaurant')}</option>
+                          <option value="evenement-prive">{t('contact.form.services.private')}</option>
+                          <option value="information">{t('contact.form.services.info')}</option>
                         </select>
                       </div>
                     </div>
