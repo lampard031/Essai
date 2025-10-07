@@ -11,7 +11,8 @@ export const translations = {
       events: 'Événements',
       promotions: 'Promotions',
       contact: 'Contact',
-      reserve: 'Réserver'
+      reserve: 'Réserver',
+      visit: 'Visite'
     },
 
     // Hero Section
