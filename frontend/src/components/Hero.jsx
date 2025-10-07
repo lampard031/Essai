@@ -153,8 +153,8 @@ const Hero = () => {
         </div>
       </div>
 
-      {/* Desktop Version - Reste identique */}
-      <div className="hidden lg:flex min-h-screen items-center justify-center py-16">
+      {/* Desktop Version - Avec espacement pour header fixe */}
+      <div className="hidden lg:flex min-h-screen items-center justify-center pt-20 pb-16">
         {/* Video Background Desktop */}
         <div className="absolute inset-0 z-0">
           <video
