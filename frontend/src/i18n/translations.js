@@ -8,6 +8,7 @@ export const translations = {
       home: 'Accueil',
       winners: 'Gagnants',
       services: 'Services', 
+      events: 'Événements',
       promotions: 'Promotions',
       contact: 'Contact',
       reserve: 'Réserver'
