@@ -21,11 +21,13 @@ import {
   AlertCircle
 } from 'lucide-react';
 import { mockData } from '../mockData';
+import { useLanguage } from '../context/LanguageContext';
 import axios from 'axios';
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 
 const Contact = () => {
+  const { t } = useLanguage();
   const [formData, setFormData] = useState({
     name: '',
     email: '',
