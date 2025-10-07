@@ -322,7 +322,7 @@ const Services = () => {
                       }}
                     >
                       <Phone className="h-5 w-5 mr-2" />
-                      📞 Réserver Ce Service
+                      📞 {t('services.reserveService')}
                     </Button>
                     <Button 
                       variant="outline"
