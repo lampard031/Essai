@@ -23,6 +23,32 @@ import { mockData } from '../mockData';
 
 const Services = () => {
   const [hoveredService, setHoveredService] = useState(null);
+  const [selectedService, setSelectedService] = useState(null);
+  const [currentImageIndex, setCurrentImageIndex] = useState(0);
+
+  // Images additionnelles pour chaque service
+  const serviceImages = {
+    1: [
+      "https://images.unsplash.com/photo-1596838132731-3301c3fd4317?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1561133036-6e4ba62b8ef4?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=600&fit=crop"
+    ],
+    2: [
+      "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=600&fit=crop"
+    ],
+    3: [
+      "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1571068316344-75bc76f77890?w=800&h=600&fit=crop"
+    ],
+    4: [
+      "https://images.unsplash.com/photo-1574391884720-bbc2f89684df?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1577971132647-f26d8ac5a514?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1579952363873-27d3bfad9c0d?w=800&h=600&fit=crop"
+    ]
+  };
 
   const getIcon = (iconName) => {
     const icons = {
