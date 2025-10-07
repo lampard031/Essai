@@ -122,14 +122,23 @@ const Events = () => {
             <CardContent className="p-0">
               <div className="grid md:grid-cols-2 gap-0">
                 
-                {/* Event Image */}
-                <div className="relative h-96 md:h-[600px] overflow-hidden rounded-l-xl">
+                {/* Event Image avec hover */}
+                <div className="relative h-96 md:h-[600px] overflow-hidden rounded-l-xl cursor-pointer group"
+                     onClick={() => setShowEventModal(true)}>
                   <img 
                     src={currentEvent.image}
                     alt={currentEvent.title}
-                    className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                   />
-                  <div className="absolute inset-0 bg-black/30"></div>
+                  <div className="absolute inset-0 bg-black/30 group-hover:bg-black/60 transition-all duration-300"></div>
+                  
+                  {/* Hover overlay avec "Détails" */}
+                  <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    <div className="bg-black/80 backdrop-blur-sm text-white px-6 py-3 rounded-xl border-2 border-yellow-400">
+                      <Info className="h-5 w-5 inline-block mr-2" />
+                      <span className="font-black text-lg">DÉTAILS</span>
+                    </div>
+                  </div>
                   
                   {/* Prize Badge */}
                   <div className="absolute top-4 right-4 bg-yellow-400 text-black font-black px-4 py-2 rounded-full border-2 border-yellow-300">
