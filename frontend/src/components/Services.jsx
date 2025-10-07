@@ -191,30 +191,151 @@ const Services = () => {
           ))}
         </div>
 
-        {/* Contact CTA Section */}
-        <div className="bg-black/60 backdrop-blur-sm rounded-2xl p-8 border border-yellow-500/20 text-center">
-          <h3 className="text-3xl font-bold text-white mb-4">Prêt à Jouer ?</h3>
-          <p className="text-white/80 mb-6 max-w-2xl mx-auto">
-            Rejoignez-nous dès aujourd'hui et découvrez pourquoi le Casino TRIPLE 7 est la destination de choix pour le divertissement à Oka.
+        {/* CTA Section */}
+        <div className="text-center mt-16">
+          <p className="text-2xl md:text-3xl text-white font-bold mb-6 drop-shadow-lg">
+            Prêt pour une expérience inoubliable?
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <div className="flex flex-col sm:flex-row gap-6 justify-center">
             <Button 
-              className="bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded-full"
+              className="bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-black text-xl px-12 py-6 rounded-xl shadow-2xl transition-all duration-300 transform hover:scale-105"
               onClick={scrollToContact}
             >
               <Phone className="h-5 w-5 mr-2" />
-              Réserver Maintenant
+              📞 Réserver Maintenant
             </Button>
             <Button 
               variant="outline"
-              className="border-2 border-yellow-500 text-yellow-500 hover:bg-yellow-500 hover:text-black font-bold py-3 px-8 rounded-full"
+              className="bg-transparent border-2 border-yellow-400 text-yellow-400 hover:bg-yellow-400 hover:text-black font-black text-xl px-12 py-6 rounded-xl shadow-2xl transition-all duration-300 transform hover:scale-105 backdrop-blur-sm"
               onClick={scrollToContact}
             >
               <Mail className="h-5 w-5 mr-2" />
-              Nous Contacter
+              ✉️ Nous Contacter
             </Button>
           </div>
         </div>
+
+        {/* Modal Pop-up pour les détails du service */}
+        {selectedService && (
+          <div className="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+            <div className="bg-gradient-to-br from-black via-gray-900 to-black rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-hidden border-2 border-yellow-500/30 shadow-2xl">
+              
+              {/* Header Modal */}
+              <div className="flex justify-between items-center p-6 border-b border-white/10">
+                <h3 className="text-2xl md:text-3xl font-black text-white">
+                  🎲 {selectedService.title}
+                </h3>
+                <Button
+                  onClick={closeModal}
+                  className="bg-red-600/20 hover:bg-red-600/40 text-red-400 border-2 border-red-500/30 rounded-full p-2"
+                >
+                  <X className="h-6 w-6" />
+                </Button>
+              </div>
+
+              {/* Content Modal */}
+              <div className="p-6 max-h-[70vh] overflow-y-auto">
+                
+                {/* Image Carousel */}
+                <div className="relative mb-8">
+                  <div className="relative h-64 md:h-80 rounded-xl overflow-hidden">
+                    <img 
+                      src={serviceImages[selectedService.id]?.[currentImageIndex] || selectedService.image}
+                      alt={`${selectedService.title} - Image ${currentImageIndex + 1}`}
+                      className="w-full h-full object-cover transition-transform duration-300"
+                    />
+                    
+                    {/* Navigation Images */}
+                    {serviceImages[selectedService.id]?.length > 1 && (
+                      <>
+                        <Button
+                          onClick={prevImage}
+                          className="absolute left-4 top-1/2 transform -translate-y-1/2 bg-black/60 hover:bg-black/80 text-white border-0 rounded-full p-2"
+                        >
+                          <ChevronLeft className="h-6 w-6" />
+                        </Button>
+                        <Button
+                          onClick={nextImage}
+                          className="absolute right-4 top-1/2 transform -translate-y-1/2 bg-black/60 hover:bg-black/80 text-white border-0 rounded-full p-2"
+                        >
+                          <ChevronRight className="h-6 w-6" />
+                        </Button>
+                      </>
+                    )}
+
+                    {/* Indicateurs d'images */}
+                    {serviceImages[selectedService.id]?.length > 1 && (
+                      <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-2">
+                        {serviceImages[selectedService.id].map((_, index) => (
+                          <button
+                            key={index}
+                            onClick={() => setCurrentImageIndex(index)}
+                            className={`w-3 h-3 rounded-full transition-all duration-300 ${
+                              index === currentImageIndex 
+                                ? 'bg-yellow-400 scale-125' 
+                                : 'bg-white/50 hover:bg-white/70'
+                            }`}
+                          />
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                </div>
+
+                {/* Service Details */}
+                <div className="space-y-6">
+                  <div>
+                    <h4 className="text-xl font-black text-yellow-400 mb-3 drop-shadow-lg">
+                      📋 Description Complète
+                    </h4>
+                    <p className="text-white/90 font-medium text-lg leading-relaxed">
+                      {selectedService.description}
+                    </p>
+                  </div>
+
+                  <div>
+                    <h4 className="text-xl font-black text-yellow-400 mb-3 drop-shadow-lg">
+                      ⭐ Caractéristiques Premium
+                    </h4>
+                    <div className="grid grid-cols-1 gap-3">
+                      {selectedService.features.map((feature, index) => (
+                        <div key={index} className="bg-gradient-to-r from-red-500/20 to-yellow-500/20 rounded-lg p-4 border border-yellow-500/30">
+                          <div className="flex items-center space-x-3">
+                            <div className="bg-yellow-400 rounded-full p-2">
+                              <Star className="h-4 w-4 text-black" />
+                            </div>
+                            <span className="text-white font-bold">{feature}</span>
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+
+                  {/* CTA Modal */}
+                  <div className="flex flex-col sm:flex-row gap-4 pt-6 border-t border-white/10">
+                    <Button 
+                      className="flex-1 bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-black text-lg px-8 py-4 rounded-xl shadow-2xl transition-all duration-300 transform hover:scale-105"
+                      onClick={() => {
+                        closeModal();
+                        scrollToContact();
+                      }}
+                    >
+                      <Phone className="h-5 w-5 mr-2" />
+                      📞 Réserver Ce Service
+                    </Button>
+                    <Button 
+                      variant="outline"
+                      className="flex-1 bg-transparent border-2 border-yellow-400 text-yellow-400 hover:bg-yellow-400 hover:text-black font-black text-lg px-8 py-4 rounded-xl shadow-2xl transition-all duration-300 transform hover:scale-105 backdrop-blur-sm"
+                      onClick={closeModal}
+                    >
+                      👁️ Continuer à Explorer
+                    </Button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        )}
       </div>
     </section>
   );
