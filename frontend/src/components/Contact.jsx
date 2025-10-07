@@ -216,8 +216,8 @@ const Contact = () => {
                 {formSubmitted ? (
                   <div className="text-center py-8">
                     <CheckCircle className="h-16 w-16 text-green-400 mx-auto mb-4" />
-                    <h3 className="text-xl font-bold text-white mb-2">Message envoyé!</h3>
-                    <p className="text-white/80">Nous vous répondrons dans les plus brefs délais.</p>
+                    <h3 className="text-xl font-bold text-white mb-2">{t('contact.form.success')}</h3>
+                    <p className="text-white/80">{t('contact.form.successDesc')}</p>
                   </div>
                 ) : (
                   <form onSubmit={handleSubmit} className="space-y-6">
