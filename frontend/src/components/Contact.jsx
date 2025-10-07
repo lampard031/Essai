@@ -187,7 +187,7 @@ const Contact = () => {
                 <CardContent className="space-y-4">
                   <div className="flex items-center space-x-2">
                     <Car className="h-5 w-5 text-yellow-400" />
-                    <span className="text-white/80">Stationnement gratuit</span>
+                    <span className="text-white/80">{t('contact.cards.freeParking')}</span>
                   </div>
                   <div className="flex items-center space-x-2">
                     <Bus className="h-5 w-5 text-yellow-400" />
