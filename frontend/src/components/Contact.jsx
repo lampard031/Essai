@@ -208,7 +208,7 @@ const Contact = () => {
               <CardHeader>
                 <CardTitle className="text-2xl text-white flex items-center space-x-3">
                   <MessageSquare className="h-7 w-7 text-yellow-400" />
-                  <span>Nous Contacter</span>
+                  <span>{t('contact.form.title')}</span>
                 </CardTitle>
                 <p className="text-white/70">Réservation, information ou demande particulière</p>
               </CardHeader>
