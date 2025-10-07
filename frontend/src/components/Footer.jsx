@@ -178,11 +178,11 @@ const Footer = () => {
 
             {/* Responsible Gaming */}
             <div className="pt-4 border-t border-white/10">
-              <h5 className="text-white font-semibold mb-2 text-sm">Jeu Responsable</h5>
+              <h5 className="text-white font-semibold mb-2 text-sm">{t('footer.responsibleGaming')}</h5>
               <p className="text-white/60 text-xs leading-relaxed">
-                Le jeu doit rester un plaisir. Jouez de manière responsable et dans vos limites.
+                {t('footer.responsibleDesc')}
               </p>
-              <p className="text-yellow-400 text-xs mt-2">18+ seulement</p>
+              <p className="text-yellow-400 text-xs mt-2">{t('footer.ageRestriction')}</p>
             </div>
           </div>
         </div>
