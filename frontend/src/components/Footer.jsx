@@ -53,7 +53,7 @@ const Footer = () => {
             
             {/* Social Media */}
             <div>
-              <h4 className="text-white font-semibold mb-3">Suivez-nous</h4>
+              <h4 className="text-white font-semibold mb-3">{t('footer.follow')}</h4>
               <div className="flex space-x-3">
                 <Button 
                   variant="ghost" 
