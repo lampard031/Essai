@@ -157,7 +157,7 @@ const Hero = () => {
               className="w-full max-w-sm bg-transparent border-2 border-yellow-400 text-yellow-400 hover:bg-yellow-400 hover:text-black font-black text-lg px-8 py-4 rounded-xl shadow-2xl transition-all duration-300 transform hover:scale-105 backdrop-blur-sm"
               onClick={() => scrollToSection('#winners')}
             >
-              🏆 VOIR LES GAGNANTS 🏆
+              🏆 {t('nav.winners').toUpperCase()} 🏆
             </Button>
           </div>
         </div>
@@ -266,7 +266,7 @@ const Hero = () => {
               className="bg-yellow-400 hover:bg-yellow-500 text-black font-black text-xl px-12 py-6 rounded-xl shadow-2xl transition-all duration-300 transform hover:scale-105 border-2 border-yellow-300"
               onClick={() => scrollToSection('#winners')}
             >
-              🏆 VOIR LES GAGNANTS 🏆
+              🏆 {t('nav.winners').toUpperCase()} 🏆
             </Button>
           </div>
         </div>
