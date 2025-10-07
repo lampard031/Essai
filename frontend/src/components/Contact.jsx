@@ -256,7 +256,7 @@ const Contact = () => {
                           value={formData.email}
                           onChange={handleInputChange}
                           className="bg-black/50 border-white/20 text-white placeholder:text-white/50 focus:border-yellow-400"
-                          placeholder="votre@email.com"
+                          placeholder={t('contact.form.emailPlaceholder')}
                           required
                           disabled={isSubmitting}
                         />
