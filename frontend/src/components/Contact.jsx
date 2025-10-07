@@ -308,7 +308,7 @@ const Contact = () => {
                         onChange={handleInputChange}
                         rows={4}
                         className="bg-black/50 border-white/20 text-white placeholder:text-white/50 focus:border-yellow-400 resize-none"
-                        placeholder="Votre message..."
+                        placeholder={t('contact.form.messagePlaceholder')}
                         required
                         disabled={isSubmitting}
                       />
