@@ -4,6 +4,7 @@ import { Badge } from './ui/badge';
 import { ChevronLeft, ChevronRight, Trophy, Calendar, DollarSign } from 'lucide-react';
 import { Button } from './ui/button';
 import { mockData } from '../mockData';
+import { useLanguage } from '../context/LanguageContext';
 
 const WinnersCarousel = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
