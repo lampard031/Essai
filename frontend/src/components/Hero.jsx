@@ -72,7 +72,7 @@ const Hero = () => {
             <div className="text-center">
               <h1 className="text-5xl md:text-6xl font-black tracking-tight">
                 <span className="text-transparent bg-gradient-to-r from-yellow-400 via-yellow-500 to-red-500 bg-clip-text drop-shadow-2xl">
-                  🎰 TRIPLE 7 🎰
+                  TRIPLE 7
                 </span>
               </h1>
               <div className="h-2 w-20 bg-gradient-to-r from-yellow-400 to-red-500 mx-auto rounded-full mt-3"></div>
