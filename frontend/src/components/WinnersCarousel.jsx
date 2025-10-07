@@ -36,14 +36,16 @@ const WinnersCarousel = () => {
   };
 
   const formatAmount = (amount) => {
-    return new Intl.NumberFormat('fr-CA', {
+    const locale = language === 'en' ? 'en-CA' : 'fr-CA';
+    return new Intl.NumberFormat(locale, {
       style: 'currency',
       currency: 'CAD'
     }).format(amount);
   };
 
   const formatDate = (dateString) => {
-    return new Date(dateString).toLocaleDateString('fr-CA', {
+    const locale = language === 'en' ? 'en-CA' : 'fr-CA';
+    return new Date(dateString).toLocaleDateString(locale, {
       day: 'numeric',
       month: 'long',
       year: 'numeric'
