@@ -213,6 +213,57 @@ const Events = () => {
             ))}
           </div>
         </div>
+
+        {/* Modal Pop-up pour l'image complète */}
+        {showEventModal && (
+          <div 
+            className="fixed inset-0 bg-black/90 backdrop-blur-sm z-50 flex items-center justify-center p-4"
+            onClick={() => setShowEventModal(false)}
+          >
+            <div className="relative max-w-4xl w-full max-h-[90vh] overflow-hidden">
+              {/* Bouton fermer */}
+              <Button
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setShowEventModal(false);
+                }}
+                className="absolute top-4 right-4 z-10 bg-red-600/80 hover:bg-red-600 text-white border-0 rounded-full p-3 shadow-2xl"
+              >
+                <X className="h-6 w-6" />
+              </Button>
+
+              {/* Image complète */}
+              <div className="relative">
+                <img 
+                  src={currentEvent.image}
+                  alt={`${currentEvent.title} - Image complète`}
+                  className="w-full h-auto max-h-[85vh] object-contain rounded-xl shadow-2xl"
+                  onClick={(e) => e.stopPropagation()}
+                />
+                
+                {/* Overlay avec infos de l'événement */}
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent p-6 rounded-b-xl">
+                  <h3 className="text-2xl font-black text-white mb-2 drop-shadow-lg">
+                    🎰 {currentEvent.title}
+                  </h3>
+                  <p className="text-lg text-white/90 font-medium mb-3">
+                    {currentEvent.description}
+                  </p>
+                  <div className="flex items-center space-x-4 text-white/80">
+                    <div className="flex items-center space-x-2">
+                      <Calendar className="h-4 w-4 text-yellow-400" />
+                      <span className="font-medium">{currentEvent.date}</span>
+                    </div>
+                    <div className="flex items-center space-x-2">
+                      <Clock className="h-4 w-4 text-yellow-400" />
+                      <span className="font-medium">{currentEvent.time}</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        )}
       </div>
     </section>
   );
