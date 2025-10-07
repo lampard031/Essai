@@ -336,7 +336,7 @@ const Contact = () => {
               <CardHeader>
                 <CardTitle className="text-white flex items-center space-x-3">
                   <Clock className="h-6 w-6 text-yellow-400" />
-                  <span>Heures d'Ouverture</span>
+                  <span>{t('contact.cards.hours')}</span>
                 </CardTitle>
               </CardHeader>
               <CardContent>
