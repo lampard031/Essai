@@ -136,7 +136,7 @@ const Events = () => {
                   <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                     <div className="bg-black/80 backdrop-blur-sm text-white px-6 py-3 rounded-xl border-2 border-yellow-400">
                       <Info className="h-5 w-5 inline-block mr-2" />
-                      <span className="font-black text-lg">DÉTAILS</span>
+                      <span className="font-black text-lg">{t('events.details')}</span>
                     </div>
                   </div>
                   
