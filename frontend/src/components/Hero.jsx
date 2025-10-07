@@ -72,9 +72,17 @@ const Hero = () => {
             <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1596838132731-3301c3fd4317?w=1920&h=1080&fit=crop')] bg-cover bg-center opacity-30"></div>
           </div>
 
-          {/* SEULEMENT le nom du casino */}
+          {/* Logo + nom du casino au centre */}
           <div className="absolute inset-0 z-20 flex items-center justify-center">
             <div className="text-center">
+              {/* Logo du casino */}
+              <div className="mb-4">
+                <img 
+                  src="https://customer-assets.emergentagent.com/job_bfcf573f-3f35-45ed-8482-517185aee71f/artifacts/89y4fcq0_Untitled%20design%20%281%29.png" 
+                  alt="TRIPLE 7 Casino" 
+                  className="h-16 w-auto mx-auto drop-shadow-2xl"
+                />
+              </div>
               <h1 className="text-5xl md:text-6xl font-black tracking-tight">
                 <span className="text-transparent bg-gradient-to-r from-yellow-400 via-yellow-500 to-red-500 bg-clip-text drop-shadow-2xl">
                   TRIPLE 7
