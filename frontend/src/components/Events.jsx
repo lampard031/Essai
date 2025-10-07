@@ -7,6 +7,7 @@ import { useLanguage } from '../context/LanguageContext';
 
 const Events = () => {
   const [currentEventIndex, setCurrentEventIndex] = useState(0);
+  const [showEventModal, setShowEventModal] = useState(false);
   const { t } = useLanguage();
 
   const events = [
