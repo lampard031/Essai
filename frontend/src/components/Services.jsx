@@ -13,7 +13,11 @@ import {
   Mail,
   Clock,
   Star,
-  ArrowRight
+  ArrowRight,
+  X,
+  ChevronLeft,
+  ChevronRight,
+  Info
 } from 'lucide-react';
 import { mockData } from '../mockData';
 
