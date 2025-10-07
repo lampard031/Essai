@@ -296,7 +296,7 @@ const Services = () => {
 
                   <div>
                     <h4 className="text-xl font-black text-yellow-400 mb-3 drop-shadow-lg">
-                      ⭐ Caractéristiques Premium
+                      ⭐ {t('services.premiumCharacteristics')}
                     </h4>
                     <div className="grid grid-cols-1 gap-3">
                       {selectedService.features.map((feature, index) => (
