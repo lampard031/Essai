@@ -47,8 +47,7 @@ const Footer = () => {
                 TRIPLE 7
               </h3>
               <p className="text-white/70 leading-relaxed">
-                L'expérience ultime du jeu au cœur d'Oka, Québec. Machines à sous, tables de jeu, 
-                restaurant gastronomique et divertissement de qualité.
+                {t('footer.description')}
               </p>
             </div>
             
