@@ -108,7 +108,7 @@ const Footer = () => {
               <div className="flex items-start space-x-3">
                 <MapPin className="h-5 w-5 text-yellow-400 mt-1 flex-shrink-0" />
                 <div>
-                  <p className="text-white/80 font-medium">Adresse</p>
+                  <p className="text-white/80 font-medium">{t('footer.address')}</p>
                   <p className="text-white/60 text-sm">{mockData.casinoInfo.address}</p>
                   <Button 
                     variant="link" 
