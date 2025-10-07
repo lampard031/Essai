@@ -40,7 +40,7 @@ const Hero = () => {
       <div className="lg:hidden">
         
         {/* SECTION 1 MOBILE : Vidéo horizontale + nom casino seulement */}
-        <div className="relative h-96 w-full overflow-hidden">
+        <div className="relative w-screen overflow-hidden" style={{height: '55vh'}}>
           {/* Video Background Horizontal */}
           <div className="absolute inset-0 z-0">
             <video
