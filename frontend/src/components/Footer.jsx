@@ -115,7 +115,7 @@ const Footer = () => {
                     className="text-yellow-400 hover:text-yellow-300 p-0 h-auto text-sm mt-1"
                     onClick={openGoogleMaps}
                   >
-                    Voir sur la carte
+                    {t('footer.viewMap')}
                     <ExternalLink className="h-3 w-3 ml-1" />
                   </Button>
                 </div>
