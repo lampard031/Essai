@@ -178,16 +178,14 @@ const Services = () => {
                   </div>
                 </div>
 
-                {/* Action Button */}
-                <div className="pt-4">
-                  <Button 
-                    className="w-full bg-red-600 hover:bg-red-700 text-white font-semibold py-2 rounded-lg transition-all duration-300 group-hover:shadow-lg group-hover:shadow-red-500/25"
-                    onClick={scrollToContact}
-                  >
-                    <span>Réserver</span>
-                    <ArrowRight className="h-4 w-4 ml-2 transition-transform duration-300 group-hover:translate-x-1" />
-                  </Button>
-                </div>
+                {/* Bouton Plus de détails */}
+                <Button 
+                  className="w-full bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-black text-lg px-6 py-3 rounded-xl shadow-2xl transition-all duration-300 transform hover:scale-105 mt-4"
+                  onClick={() => openServiceModal(service)}
+                >
+                  <Info className="h-5 w-5 mr-2" />
+                  🔍 Plus de Détails
+                </Button>
               </CardContent>
             </Card>
           ))}
