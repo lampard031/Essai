@@ -242,6 +242,8 @@ export const translations = {
       badge: 'OUR SERVICES',
       title: 'Premium Experience',
       description: 'Discover our exceptional services combining gaming, gastronomy and entertainment in a luxurious and welcoming environment',
+      moreDetails: 'More Details',
+      readyForExperience: 'Ready for an unforgettable experience?',
       characteristics: 'Features',
       reserve: 'Reserve',
       openingHours: 'Opening Hours',
