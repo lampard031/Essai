@@ -52,7 +52,7 @@ const Header = () => {
     },
     { 
       id: 'events', 
-      label: 'Événements',
+      label: t('nav.events'),
       hasDropdown: false,
       href: '#events'
     },
