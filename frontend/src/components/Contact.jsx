@@ -343,7 +343,7 @@ const Contact = () => {
                 <div className="grid grid-cols-2 gap-2">
                   {Object.entries(mockData.openingHours).map(([day, hours]) => (
                     <div key={day} className="flex justify-between items-center py-1">
-                      <span className="text-white/80 capitalize text-sm">{day}</span>
+                      <span className="text-white/80 capitalize text-sm">{t(`days.${day}`)}</span>
                       <span className="text-yellow-400 font-semibold text-sm">{hours}</span>
                     </div>
                   ))}
