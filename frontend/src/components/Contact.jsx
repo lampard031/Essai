@@ -115,28 +115,39 @@ const Contact = () => {
         <div className="grid grid-cols-1 xl:grid-cols-2 gap-12">
           {/* Google Maps & Location Info */}
           <div className="space-y-8">
-            {/* Google Maps Embed */}
-            <Card className="bg-gradient-to-br from-black/80 via-red-950/40 to-black/80 backdrop-blur-sm border border-yellow-500/20 overflow-hidden">
+            {/* Google Maps Embed Réel */}
+            <Card className="bg-gradient-to-br from-black/80 via-red-950/40 to-black/80 backdrop-blur-sm border-2 border-yellow-500/30 hover:border-yellow-400/60 transition-all duration-300 overflow-hidden shadow-2xl hover:shadow-yellow-500/20">
               <CardContent className="p-0">
-                <div className="relative h-80 bg-gray-900">
-                  {/* Placeholder for Google Maps */}
-                  <div className="absolute inset-0 bg-gradient-to-br from-red-900/50 to-yellow-900/50 flex items-center justify-center">
-                    <div className="text-center">
-                      <MapPin className="h-16 w-16 text-yellow-400 mx-auto mb-4" />
-                      <h3 className="text-2xl font-bold text-white mb-2">Casino TRIPLE 7</h3>
-                      <p className="text-white/80 mb-4">{mockData.casinoInfo.address}</p>
+                <div className="relative h-96">
+                  {/* Google Maps Embed */}
+                  <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2798.063245190227!2d-74.1189173240838!3d45.46852987107412!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cc9352341fbb02f%3A0xd2ee173d10a0ef5c!2sTriple%207%20Casino!5e0!3m2!1sen!2sca!4v1759807748906!5m2!1sen!2sca"
+                    width="100%" 
+                    height="100%" 
+                    style={{border: 0}} 
+                    allowFullScreen={true}
+                    loading="lazy" 
+                    referrerPolicy="no-referrer-when-downgrade"
+                    title="Casino TRIPLE 7 - Localisation"
+                    className="w-full h-full rounded-lg"
+                  />
+                  
+                  {/* Info overlay en bas */}
+                  <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-4">
+                    <div className="flex items-center justify-between">
+                      <div>
+                        <h3 className="text-white font-black text-lg drop-shadow-lg">📍 Casino TRIPLE 7</h3>
+                        <p className="text-white/90 text-sm font-medium">{mockData.casinoInfo.address}</p>
+                      </div>
                       <Button 
-                        className="bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-semibold px-6 py-2 rounded-full"
+                        className="bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-bold px-4 py-2 rounded-xl shadow-xl transition-all duration-300 transform hover:scale-105"
                         onClick={openGoogleMaps}
                       >
                         <Navigation className="h-4 w-4 mr-2" />
-                        Ouvrir dans Google Maps
+                        Itinéraire
                       </Button>
                     </div>
                   </div>
-                  
-                  {/* Interactive overlay */}
-                  <div className="absolute inset-0 bg-black/20 hover:bg-black/10 transition-colors duration-300 cursor-pointer" onClick={openGoogleMaps}></div>
                 </div>
               </CardContent>
             </Card>
