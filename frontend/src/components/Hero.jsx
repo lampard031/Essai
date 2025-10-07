@@ -137,7 +137,7 @@ const Hero = () => {
               <h3 className="text-lg font-black text-white mb-2 text-center drop-shadow-lg">⏰ {t('hero.features.hours')}</h3>
               <p className="text-white/90 text-center font-medium text-sm">{t('hero.features.hoursDesc')}</p>
               <div className="mt-3 bg-yellow-500/20 rounded-lg px-3 py-1 text-center">
-                <span className="text-yellow-400 font-bold text-sm">OUVERT 7J/7</span>
+                <span className="text-yellow-400 font-bold text-sm">{t('hero.features.hoursBadge')}</span>
               </div>
             </div>
           </div>
@@ -247,7 +247,7 @@ const Hero = () => {
               <h3 className="text-xl font-black text-white mb-3 drop-shadow-lg">⏰ {t('hero.features.hours')}</h3>
               <p className="text-white/90 font-medium">{t('hero.features.hoursDesc')}</p>
               <div className="mt-4 bg-yellow-500/20 rounded-lg px-3 py-1 text-center">
-                <span className="text-yellow-400 font-bold text-sm">OUVERT 7J/7</span>
+                <span className="text-yellow-400 font-bold text-sm">{t('hero.features.hoursBadge')}</span>
               </div>
             </div>
           </div>
