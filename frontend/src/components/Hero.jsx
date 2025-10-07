@@ -117,7 +117,7 @@ const Hero = () => {
               <h3 className="text-lg font-black text-white mb-2 text-center drop-shadow-lg">🎰 {t('hero.features.machines')}</h3>
               <p className="text-white/90 text-center font-medium text-sm">{t('hero.features.machinesDesc')}</p>
               <div className="mt-3 bg-yellow-500/20 rounded-lg px-3 py-1 text-center">
-                <span className="text-yellow-400 font-bold text-sm">300+ MACHINES</span>
+                <span className="text-yellow-400 font-bold text-sm">{t('hero.features.machinesBadge')}</span>
               </div>
             </div>
             <div className="bg-gradient-to-br from-black via-gray-900/90 to-black backdrop-blur-sm rounded-2xl p-6 border-2 border-red-500/40 shadow-2xl">
@@ -227,7 +227,7 @@ const Hero = () => {
               <h3 className="text-xl font-black text-white mb-3 drop-shadow-lg">🎰 {t('hero.features.machines')}</h3>
               <p className="text-white/90 font-medium">{t('hero.features.machinesDesc')}</p>
               <div className="mt-4 bg-yellow-500/20 rounded-lg px-3 py-1 text-center">
-                <span className="text-yellow-400 font-bold text-sm">300+ MACHINES</span>
+                <span className="text-yellow-400 font-bold text-sm">{t('hero.features.machinesBadge')}</span>
               </div>
             </div>
             <div className="bg-gradient-to-br from-black via-gray-900/90 to-black backdrop-blur-sm rounded-2xl p-8 border-2 border-red-500/40 hover:border-red-400/60 transition-all duration-300 transform hover:scale-105 shadow-2xl hover:shadow-red-500/20">
