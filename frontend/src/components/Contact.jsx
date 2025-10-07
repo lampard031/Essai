@@ -170,7 +170,7 @@ const Contact = () => {
                     <p className="text-white font-semibold text-lg">{mockData.casinoInfo.phone}</p>
                   </div>
                   <div>
-                    <p className="text-white/60 text-sm">Email</p>
+                    <p className="text-white/60 text-sm">{t('contact.form.email')}</p>
                     <p className="text-white font-semibold">{mockData.casinoInfo.email}</p>
                   </div>
                 </CardContent>
