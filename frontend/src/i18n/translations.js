@@ -118,6 +118,8 @@ export const translations = {
         sending: 'Envoi en cours...',
         success: 'Message envoyé!',
         successDesc: 'Nous vous répondrons dans les plus brefs délais.',
+        messagePlaceholder: 'Votre message...',
+        emailPlaceholder: 'votre@email.com',
         services: {
           default: 'Sélectionnez un service',
           table: 'Réservation Table',
@@ -125,6 +127,14 @@ export const translations = {
           private: 'Événement Privé',
           info: 'Information Générale'
         }
+      },
+      cards: {
+        contact: 'Contact',
+        access: 'Accès',
+        hours: 'Heures d\'Ouverture',
+        freeParking: 'Stationnement gratuit',
+        publicTransport: 'Transport en commun',
+        wheelchair: 'Accessible PMR'
       }
     },
 
