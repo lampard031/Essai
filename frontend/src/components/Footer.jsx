@@ -202,7 +202,7 @@ const Footer = () => {
             
             <div className="flex space-x-6 text-white/60 text-sm">
               <button className="hover:text-yellow-400 transition-colors duration-300">
-                Conditions d'utilisation
+                {t('footer.terms')}
               </button>
               <button className="hover:text-yellow-400 transition-colors duration-300">
                 Politique de confidentialité
