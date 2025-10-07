@@ -195,7 +195,7 @@ const Services = () => {
         {/* CTA Section */}
         <div className="text-center mt-16">
           <p className="text-2xl md:text-3xl text-white font-bold mb-6 drop-shadow-lg">
-            Prêt pour une expérience inoubliable?
+            {t('services.readyForExperience')}
           </p>
           <div className="flex flex-col sm:flex-row gap-6 justify-center">
             <Button 
