@@ -181,7 +181,7 @@ const Contact = () => {
                 <CardHeader>
                   <CardTitle className="text-white flex items-center space-x-3">
                     <Car className="h-6 w-6 text-yellow-400" />
-                    <span>Accès</span>
+                    <span>{t('contact.cards.access')}</span>
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="space-y-4">
