@@ -115,7 +115,7 @@ const Contact = () => {
         </div>
 
         <div className="grid grid-cols-1 xl:grid-cols-2 gap-12">
-          {/* Google Maps & Location Info */}
+          {/* Google Maps & Contact Form */}
           <div className="space-y-8">
             {/* Google Maps Embed Réel */}
             <Card className="bg-gradient-to-br from-black/80 via-red-950/40 to-black/80 backdrop-blur-sm border-2 border-yellow-500/30 hover:border-yellow-400/60 transition-all duration-300 overflow-hidden shadow-2xl hover:shadow-yellow-500/20">
@@ -145,66 +145,14 @@ const Contact = () => {
                         className="bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-bold px-4 py-2 rounded-xl shadow-xl transition-all duration-300 transform hover:scale-105"
                         onClick={openGoogleMaps}
                       >
-                        <Navigation className="h-4 w-4 mr-2" />
-                        Itinéraire
+                        <MapPin className="h-4 w-4 mr-2" />
+                        {t('footer.viewMap')}
                       </Button>
                     </div>
                   </div>
                 </div>
               </CardContent>
             </Card>
-
-            {/* Location Details */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {/* Contact Info */}
-              <Card className="bg-gradient-to-br from-black/80 via-red-950/40 to-black/80 backdrop-blur-sm border border-red-500/20">
-                <CardHeader>
-                  <CardTitle className="text-white flex items-center space-x-3">
-                    <Phone className="h-6 w-6 text-red-400" />
-                    <span>{t('contact.cards.contact')}</span>
-                  </CardTitle>
-                </CardHeader>
-                <CardContent className="space-y-4">
-                  <div>
-                    <p className="text-white/60 text-sm">{t('contact.form.phone')}</p>
-                    <a 
-                      href={`tel:${mockData.casinoInfo.phone}`}
-                      className="text-white font-semibold text-lg hover:text-yellow-400 transition-colors duration-300 cursor-pointer"
-                    >
-                      {mockData.casinoInfo.phone}
-                    </a>
-                  </div>
-                  <div>
-                    <p className="text-white/60 text-sm">{t('contact.form.email')}</p>
-                    <p className="text-white font-semibold">{mockData.casinoInfo.email}</p>
-                  </div>
-                </CardContent>
-              </Card>
-
-              {/* Access Info */}
-              <Card className="bg-gradient-to-br from-black/80 via-yellow-950/40 to-black/80 backdrop-blur-sm border border-yellow-500/20">
-                <CardHeader>
-                  <CardTitle className="text-white flex items-center space-x-3">
-                    <Car className="h-6 w-6 text-yellow-400" />
-                    <span>{t('contact.cards.access')}</span>
-                  </CardTitle>
-                </CardHeader>
-                <CardContent className="space-y-4">
-                  <div className="flex items-center space-x-2">
-                    <Car className="h-5 w-5 text-yellow-400" />
-                    <span className="text-white/80">{t('contact.cards.freeParking')}</span>
-                  </div>
-                  <div className="flex items-center space-x-2">
-                    <Bus className="h-5 w-5 text-yellow-400" />
-                    <span className="text-white/80">{t('contact.cards.publicTransport')}</span>
-                  </div>
-                  <div className="flex items-center space-x-2">
-                    <Info className="h-5 w-5 text-yellow-400" />
-                    <span className="text-white/80">{t('contact.cards.wheelchair')}</span>
-                  </div>
-                </CardContent>
-              </Card>
-            </div>
           </div>
 
           {/* Contact Form */}
@@ -250,6 +198,7 @@ const Contact = () => {
                           disabled={isSubmitting}
                         />
                       </div>
+
                       <div>
                         <label className="block text-white/80 text-sm font-medium mb-2">
                           <Mail className="h-4 w-4 inline mr-2" />
@@ -286,16 +235,14 @@ const Contact = () => {
 
                     <div>
                       <label className="block text-white/80 text-sm font-medium mb-2">
-                        <MessageSquare className="h-4 w-4 inline mr-2" />
                         {t('contact.form.message')} *
                       </label>
                       <Textarea
                         name="message"
                         value={formData.message}
                         onChange={handleInputChange}
-                        rows={4}
-                        className="bg-black/50 border-white/20 text-white placeholder:text-white/50 focus:border-yellow-400 resize-none"
                         placeholder={t('contact.form.messagePlaceholder')}
+                        className="bg-black/50 border-white/20 text-white placeholder:text-white/50 focus:border-yellow-400 min-h-32"
                         required
                         disabled={isSubmitting}
                       />
@@ -303,41 +250,88 @@ const Contact = () => {
 
                     <Button 
                       type="submit"
+                      className="w-full bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-bold py-4 rounded-xl shadow-xl transition-all duration-300 transform hover:scale-105"
                       disabled={isSubmitting}
-                      className="w-full bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-bold py-3 rounded-full shadow-lg hover:shadow-red-500/50 transition-all duration-300 transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none"
                     >
-                      {isSubmitting ? (
-                        <Loader2 className="h-5 w-5 mr-2 animate-spin" />
-                      ) : (
-                        <Send className="h-5 w-5 mr-2" />
-                      )}
                       {isSubmitting ? t('contact.form.sending') : t('contact.form.send')}
                     </Button>
                   </form>
                 )}
               </CardContent>
             </Card>
-
-            {/* Opening Hours */}
-            <Card className="bg-gradient-to-br from-black/80 via-yellow-950/40 to-black/80 backdrop-blur-sm border border-yellow-500/20">
-              <CardHeader>
-                <CardTitle className="text-white flex items-center space-x-3">
-                  <Clock className="h-6 w-6 text-yellow-400" />
-                  <span>{t('contact.cards.hours')}</span>
-                </CardTitle>
-              </CardHeader>
-              <CardContent>
-                <div className="grid grid-cols-2 gap-2">
-                  {Object.entries(mockData.openingHours).map(([day, hours]) => (
-                    <div key={day} className="flex justify-between items-center py-1">
-                      <span className="text-white/80 capitalize text-sm">{t(`days.${day}`)}</span>
-                      <span className="text-yellow-400 font-semibold text-sm">{hours}</span>
-                    </div>
-                  ))}
-                </div>
-              </CardContent>
-            </Card>
           </div>
+        </div>
+
+        {/* Bottom Info Cards - Contact, Accès, Horaires */}
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mt-12">
+          {/* Contact Info */}
+          <Card className="bg-gradient-to-br from-black/80 via-red-950/40 to-black/80 backdrop-blur-sm border border-red-500/20">
+            <CardHeader>
+              <CardTitle className="text-white flex items-center space-x-3">
+                <Phone className="h-6 w-6 text-red-400" />
+                <span>{t('contact.cards.contact')}</span>
+              </CardTitle>
+            </CardHeader>
+            <CardContent className="space-y-4">
+              <div>
+                <p className="text-white/60 text-sm">{t('contact.form.phone')}</p>
+                <a 
+                  href={`tel:${mockData.casinoInfo.phone}`}
+                  className="text-white font-semibold text-lg hover:text-yellow-400 transition-colors duration-300 cursor-pointer"
+                >
+                  {mockData.casinoInfo.phone}
+                </a>
+              </div>
+              <div>
+                <p className="text-white/60 text-sm">{t('contact.form.email')}</p>
+                <p className="text-white font-semibold">{mockData.casinoInfo.email}</p>
+              </div>
+            </CardContent>
+          </Card>
+
+          {/* Access Info */}
+          <Card className="bg-gradient-to-br from-black/80 via-yellow-950/40 to-black/80 backdrop-blur-sm border border-yellow-500/20">
+            <CardHeader>
+              <CardTitle className="text-white flex items-center space-x-3">
+                <Car className="h-6 w-6 text-yellow-400" />
+                <span>{t('contact.cards.access')}</span>
+              </CardTitle>
+            </CardHeader>
+            <CardContent className="space-y-4">
+              <div className="flex items-center space-x-2">
+                <Car className="h-5 w-5 text-yellow-400" />
+                <span className="text-white/80">{t('contact.cards.freeParking')}</span>
+              </div>
+              <div className="flex items-center space-x-2">
+                <Bus className="h-5 w-5 text-yellow-400" />
+                <span className="text-white/80">{t('contact.cards.publicTransport')}</span>
+              </div>
+              <div className="flex items-center space-x-2">
+                <Info className="h-5 w-5 text-yellow-400" />
+                <span className="text-white/80">{t('contact.cards.wheelchair')}</span>
+              </div>
+            </CardContent>
+          </Card>
+
+          {/* Opening Hours */}
+          <Card className="bg-gradient-to-br from-black/80 via-yellow-950/40 to-black/80 backdrop-blur-sm border border-yellow-500/20">
+            <CardHeader>
+              <CardTitle className="text-white flex items-center space-x-3">
+                <Clock className="h-6 w-6 text-yellow-400" />
+                <span>{t('contact.cards.hours')}</span>
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="space-y-2">
+                {Object.entries(mockData.openingHours).map(([day, hours]) => (
+                  <div key={day} className="flex justify-between items-center py-1">
+                    <span className="text-white/80 capitalize text-sm">{t(`days.${day}`)}</span>
+                    <span className="text-yellow-400 font-semibold text-sm">{hours}</span>
+                  </div>
+                ))}
+              </div>
+            </CardContent>
+          </Card>
         </div>
       </div>
     </section>
