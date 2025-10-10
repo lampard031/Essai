@@ -89,7 +89,7 @@ const Contact = () => {
     }
   };
 
-  const openGoogleMaps = () => {
+  const openLocation = () => {
     window.open(mockData.casinoInfo.googleMapsUrl, '_blank');
   };
 
