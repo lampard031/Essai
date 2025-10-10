@@ -439,6 +439,13 @@ export const translations = {
       }
     },
 
+    // Days
+    days: {
+      'lundi-mercredi': 'Monday - Wednesday',
+      'jeudi-samedi': 'Thursday - Saturday',
+      'dimanche': 'Sunday'
+    },
+
     // Common
     common: {
       phone: 'Phone',
