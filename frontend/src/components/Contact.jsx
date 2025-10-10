@@ -55,34 +55,38 @@ const Contact = () => {
     setSubmitError('');
 
     try {
-      const response = await axios.post(`${BACKEND_URL}/api/contact`, {
-        name: formData.name,
-        email: formData.email,
-        phone: formData.phone || null,
-        service: formData.service || null,
-        message: formData.message
+      // Using Formspree
+      const response = await fetch('https://formspree.io/f/xpwyyjon', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          name: formData.name,
+          email: formData.email,
+          phone: formData.phone || '',
+          message: formData.message
+        })
       });
 
-      if (response.data.success) {
+      if (response.ok) {
         setFormSubmitted(true);
         // Reset form
         setFormData({
           name: '',
           email: '',
           phone: '',
-          message: '',
-          service: ''
+          message: ''
         });
         
         // Hide success message after 5 seconds
         setTimeout(() => setFormSubmitted(false), 5000);
+      } else {
+        throw new Error('Form submission failed');
       }
     } catch (error) {
       console.error('Error submitting contact form:', error);
-      setSubmitError(
-        error.response?.data?.detail || 
-        'Une erreur est survenue. Veuillez réessayer ou nous appeler directement.'
-      );
+      setSubmitError('Une erreur est survenue. Veuillez réessayer.');
     } finally {
       setIsSubmitting(false);
     }
