@@ -84,15 +84,18 @@ const WinnersCarousel = () => {
                     <div className="flex items-center gap-6">
                       {/* Winner Photo */}
                       <div className="relative">
-                        <div className="w-20 h-20 rounded-full overflow-hidden border-4 border-gradient-to-br from-yellow-400 via-yellow-500 to-red-500 shadow-xl shadow-yellow-500/25">
+                        <div 
+                          className="w-32 h-32 rounded-lg overflow-hidden border-4 border-yellow-400 shadow-xl shadow-yellow-500/25 cursor-pointer transition-transform duration-300 hover:scale-105"
+                          onClick={() => setSelectedWinner(winner)}
+                        >
                           <img 
                             src={winner.photo} 
                             alt={winner.name}
-                            className="w-full h-full object-cover transition-transform duration-300 hover:scale-110"
+                            className="w-full h-full object-cover"
                           />
                         </div>
-                        <div className="absolute -top-2 -right-2 bg-yellow-400 rounded-full p-1 shadow-lg">
-                          <Trophy className="h-4 w-4 text-black" />
+                        <div className="absolute -top-2 -right-2 bg-yellow-400 rounded-full p-2 shadow-lg">
+                          <Trophy className="h-5 w-5 text-black" />
                         </div>
                       </div>
 
