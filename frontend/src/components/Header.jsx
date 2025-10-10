@@ -114,7 +114,7 @@ const Header = () => {
       </div>
     </header>
     
-    {/* Header mobile style Playground */}
+    {/* Boutons mobiles seulement - sans logo */}
     <div className="lg:hidden fixed top-4 left-0 right-0 z-50 flex items-center justify-between px-4">
       {/* Bouton Visite à GAUCHE */}
       <div 
@@ -125,15 +125,6 @@ const Header = () => {
           <MapPin className="h-5 w-5 text-white" strokeWidth={2} />
         </div>
         <span className="text-xs text-white mt-1 font-medium">{t('nav.visit')}</span>
-      </div>
-
-      {/* Logo centré */}
-      <div className="absolute left-1/2 top-0 transform -translate-x-1/2">
-        <img 
-          src="https://customer-assets.emergentagent.com/job_bfcf573f-3f35-45ed-8482-517185aee71f/artifacts/89y4fcq0_Untitled%20design%20%281%29.png" 
-          alt="TRIPLE 7 Casino" 
-          className="h-28 w-auto drop-shadow-2xl"
-        />
       </div>
 
       {/* Bouton Menu à DROITE */}
