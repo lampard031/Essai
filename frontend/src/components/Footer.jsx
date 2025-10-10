@@ -146,7 +146,12 @@ const Footer = () => {
                 <Phone className="h-5 w-5 text-red-400" />
                 <div>
                   <p className="text-white/80 font-medium">{t('footer.phone')}</p>
-                  <p className="text-white/60">{mockData.casinoInfo.phone}</p>
+                  <a 
+                    href={`tel:${mockData.casinoInfo.phone}`}
+                    className="text-white/60 hover:text-yellow-400 transition-colors duration-300 cursor-pointer"
+                  >
+                    {mockData.casinoInfo.phone}
+                  </a>
                 </div>
               </div>
               
