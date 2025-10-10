@@ -74,18 +74,18 @@ const WinnersCarousel = () => {
         </div>
 
         {/* Winners Container */}
-        <div className="relative max-w-6xl mx-auto">
-          {/* Desktop: Vertical Grid Layout */}
+        <div className="max-w-6xl mx-auto">
+          {/* Desktop: Compact Cards Layout */}
           <div className="hidden lg:block">
-            <div className="space-y-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {winners.map((winner, index) => (
                 <Card key={winner.id} className="bg-gradient-to-br from-black via-gray-900/90 to-black backdrop-blur-sm border-2 border-yellow-500/30 hover:border-yellow-400/60 transition-all duration-300 transform hover:scale-105 shadow-2xl hover:shadow-yellow-500/20">
                   <CardContent className="p-6">
-                    <div className="flex items-center gap-6">
+                    <div className="text-center space-y-4">
                       {/* Winner Photo */}
-                      <div className="relative">
+                      <div className="relative mx-auto w-fit">
                         <div 
-                          className="w-32 h-32 rounded-lg overflow-hidden border-4 border-yellow-400 shadow-xl shadow-yellow-500/25 cursor-pointer transition-transform duration-300 hover:scale-105"
+                          className="w-24 h-24 rounded-lg overflow-hidden border-4 border-yellow-400 shadow-xl shadow-yellow-500/25 cursor-pointer transition-transform duration-300 hover:scale-105"
                           onClick={() => setSelectedWinner(winner)}
                         >
                           <img 
@@ -94,40 +94,36 @@ const WinnersCarousel = () => {
                             className="w-full h-full object-cover"
                           />
                         </div>
-                        <div className="absolute -top-2 -right-2 bg-yellow-400 rounded-full p-2 shadow-lg">
-                          <Trophy className="h-5 w-5 text-black" />
+                        <div className="absolute -top-2 -right-2 bg-yellow-400 rounded-full p-1 shadow-lg">
+                          <Trophy className="h-4 w-4 text-black" />
                         </div>
                       </div>
 
                       {/* Winner Info */}
-                      <div className="flex-1">
-                        <h3 className="text-2xl font-bold text-white mb-1">{winner.name}</h3>
-                        <div className="flex items-center gap-4 mb-2">
-                          <div className="flex items-center gap-1">
+                      <div>
+                        <h3 className="text-lg font-bold text-white mb-2">{winner.name}</h3>
+                        <p className="text-2xl font-black text-transparent bg-gradient-to-r from-yellow-400 via-yellow-300 to-red-400 bg-clip-text drop-shadow-lg mb-2">
+                          {formatAmount(winner.amount)}
+                        </p>
+                        <div className="text-white/80 text-sm space-y-1">
+                          <div className="flex items-center justify-center gap-1">
                             <Trophy className="h-4 w-4 text-red-400" />
-                            <span className="text-white/80 font-medium">{winner.game}</span>
+                            <span>{winner.game}</span>
                           </div>
-                          <div className="flex items-center gap-1">
+                          <div className="flex items-center justify-center gap-1">
                             <Calendar className="h-4 w-4 text-yellow-400" />
-                            <span className="text-white/60">{formatDate(winner.date)}</span>
+                            <span>{formatDate(winner.date)}</span>
                           </div>
                         </div>
                       </div>
 
-                      {/* Amount Display */}
-                      <div className="text-right">
-                        <div className="bg-gradient-to-br from-yellow-500/20 via-yellow-400/10 to-red-500/20 rounded-xl p-4 border-2 border-yellow-500/40 shadow-lg backdrop-blur-sm">
-                          <p className="text-xs text-yellow-300 font-bold mb-1 tracking-wide">💰 GAINS 💰</p>
-                          <p className="text-2xl font-black text-transparent bg-gradient-to-r from-yellow-400 via-yellow-300 to-red-400 bg-clip-text drop-shadow-lg">
-                            {formatAmount(winner.amount)}
-                          </p>
-                          <div className="mt-2 flex justify-center">
-                            <div className="bg-red-600 text-white text-xs font-bold px-2 py-1 rounded-full">
-                              JACKPOT!
-                            </div>
-                          </div>
-                        </div>
-                      </div>
+                      {/* View Button */}
+                      <Button 
+                        onClick={() => setSelectedWinner(winner)}
+                        className="w-full bg-gradient-to-r from-yellow-600 to-yellow-700 hover:from-yellow-700 hover:to-yellow-800 text-black font-bold py-2 rounded-lg shadow-lg transition-all duration-300"
+                      >
+                        👁️ Voir Détails
+                      </Button>
                     </div>
                   </CardContent>
                 </Card>
