@@ -225,6 +225,20 @@ export const translations = {
         ongoing: 'En cours',
         active: 'Actif',
         upcoming: 'À venir'
+      },
+      content: {
+        doubleUp: {
+          title: 'Double Up Vendredi',
+          description: 'Votre mise de 25$ devient 50$'
+        },
+        jackpot: {
+          title: 'Jackpot Progressif',
+          description: 'Plus de 50 000$ à gagner'
+        },
+        brunch: {
+          title: 'Brunch Dominical',
+          description: 'Menu spécial weekend'
+        }
       }
     },
 
