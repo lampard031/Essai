@@ -114,10 +114,21 @@ const Header = () => {
       </div>
     </header>
     
-    {/* Logo centré et boutons pour mobile */}
+    {/* Header mobile style Playground */}
     <div className="lg:hidden fixed top-4 left-0 right-0 z-50 flex items-center justify-between px-4">
+      {/* Bouton Visite à GAUCHE */}
+      <div 
+        className="flex flex-col items-center cursor-pointer group"
+        onClick={openLocation}
+      >
+        <div className="w-12 h-12 bg-black/70 backdrop-blur-sm rounded-lg flex items-center justify-center hover:bg-black/80 transition-all duration-300 border border-white/10">
+          <MapPin className="h-5 w-5 text-white" strokeWidth={2} />
+        </div>
+        <span className="text-xs text-white mt-1 font-medium">{t('nav.visit')}</span>
+      </div>
+
       {/* Logo centré */}
-      <div className="flex-1 flex justify-center">
+      <div className="absolute left-1/2 top-0 transform -translate-x-1/2">
         <img 
           src="https://customer-assets.emergentagent.com/job_bfcf573f-3f35-45ed-8482-517185aee71f/artifacts/89y4fcq0_Untitled%20design%20%281%29.png" 
           alt="TRIPLE 7 Casino" 
@@ -125,29 +136,16 @@ const Header = () => {
         />
       </div>
 
-      {/* Boutons à droite */}
-      <div className="flex items-center space-x-4">
-        {/* Bouton Visite avec icône maps */}
-        <div 
-          className="flex flex-col items-center cursor-pointer group"
-          onClick={openLocation}
-        >
-          <div className="w-12 h-12 bg-black/70 backdrop-blur-sm rounded-lg flex items-center justify-center hover:bg-black/80 transition-all duration-300 border border-white/10">
-            <MapPin className="h-5 w-5 text-white" strokeWidth={2} />
-          </div>
-          <span className="text-xs text-white mt-1 font-medium">{t('nav.visit')}</span>
-        </div>
-
-        {/* Bouton Menu avec 3 lignes */}
-        <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
-          <SheetTrigger asChild>
-            <div className="flex flex-col items-center cursor-pointer group">
-              <div className="w-12 h-12 bg-black/70 backdrop-blur-sm rounded-lg flex items-center justify-center hover:bg-black/80 transition-all duration-300 border border-white/10">
-                <Menu className="h-5 w-5 text-white" strokeWidth={2} />
-              </div>
-              <span className="text-xs text-white mt-1 font-medium">Menu</span>
+      {/* Bouton Menu à DROITE */}
+      <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
+        <SheetTrigger asChild>
+          <div className="flex flex-col items-center cursor-pointer group">
+            <div className="w-12 h-12 bg-black/70 backdrop-blur-sm rounded-lg flex items-center justify-center hover:bg-black/80 transition-all duration-300 border border-white/10">
+              <Menu className="h-5 w-5 text-white" strokeWidth={2} />
             </div>
-          </SheetTrigger>
+            <span className="text-xs text-white mt-1 font-medium">Menu</span>
+          </div>
+        </SheetTrigger>
         <SheetContent side="right" className="w-80 bg-black/95 backdrop-blur-md border-red-600/20">
           <div className="flex flex-col space-y-6 mt-8">
             {/* Logo dans le menu */}
