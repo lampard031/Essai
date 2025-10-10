@@ -252,6 +252,40 @@ const WinnersCarousel = () => {
           </Button>
         </div>
       </div>
+
+      {/* Modal pour voir le gagnant */}
+      {selectedWinner && (
+        <div className="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+          <div className="bg-gradient-to-br from-black via-gray-900 to-black border-2 border-yellow-500/40 rounded-xl p-6 max-w-md w-full mx-auto">
+            <div className="flex justify-between items-center mb-4">
+              <h3 className="text-2xl font-bold text-white">🏆 Gagnant</h3>
+              <button
+                onClick={() => setSelectedWinner(null)}
+                className="text-white/60 hover:text-white transition-colors"
+              >
+                ✕
+              </button>
+            </div>
+            
+            <div className="text-center">
+              <div className="w-64 h-64 rounded-lg overflow-hidden border-4 border-yellow-400 shadow-2xl mx-auto mb-4">
+                <img 
+                  src={selectedWinner.photo} 
+                  alt={selectedWinner.name}
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              
+              <h4 className="text-xl font-bold text-white mb-2">{selectedWinner.name}</h4>
+              <p className="text-3xl font-black text-transparent bg-gradient-to-r from-yellow-400 to-red-500 bg-clip-text mb-2">
+                {formatAmount(selectedWinner.amount)}
+              </p>
+              <p className="text-white/80 mb-1">{selectedWinner.game}</p>
+              <p className="text-white/60 text-sm">{formatDate(selectedWinner.date)}</p>
+            </div>
+          </div>
+        </div>
+      )}
     </section>
   );
 };
