@@ -310,7 +310,7 @@ const Services = () => {
                       ⭐ {t('services.premiumCharacteristics')}
                     </h4>
                     <div className="grid grid-cols-1 gap-3">
-                      {selectedService.features.map((feature, index) => (
+                      {(getServiceTranslation(selectedService.id)?.features || selectedService.features).map((feature, index) => (
                         <div key={index} className="bg-gradient-to-r from-red-500/20 to-yellow-500/20 rounded-lg p-4 border border-yellow-500/30">
                           <div className="flex items-center space-x-3">
                             <div className="bg-yellow-400 rounded-full p-2">
