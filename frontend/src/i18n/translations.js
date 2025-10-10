@@ -57,6 +57,21 @@ export const translations = {
       reserveService: 'Réserver Ce Service',
       characteristics: 'Caractéristiques',
       premiumCharacteristics: 'Caractéristiques Premium',
+      slots: {
+        title: 'Machines à Sous',
+        description: 'Plus de 130 machines à sous modernes avec jackpots progressifs',
+        features: ['Machines progressives', 'Nouveautés régulières', 'Différents thèmes', 'Mise de 0.01$ à 25$']
+      },
+      tables: {
+        title: 'Tables de Jeu', 
+        description: 'Blackjack, Roulette et Baccarat électroniques',
+        features: ['Blackjack électronique', 'Roulette électronique', 'Baccarat électronique', 'Mise minimale 1$']
+      },
+      events: {
+        title: 'Événements',
+        description: 'Ambiance festive avec spectacles en direct et cocktails signature',
+        features: ['Spectacles live', 'DJ weekends', 'Cocktails signature', 'Happy hour']
+      },
       reserve: 'Réserver',
       openingHours: 'Heures d\'Ouverture',
       contactReservation: 'Contact & Réservation',
