@@ -78,7 +78,8 @@ const Hero = () => {
               <img 
                 src="https://customer-assets.emergentagent.com/job_bfcf573f-3f35-45ed-8482-517185aee71f/artifacts/89y4fcq0_Untitled%20design%20%281%29.png" 
                 alt="TRIPLE 7 Casino" 
-                className="h-28 w-auto mx-auto drop-shadow-2xl"
+                className="h-28 w-auto mx-auto drop-shadow-2xl cursor-pointer"
+                onClick={() => document.getElementById('menu-trigger')?.click()}
               />
             </div>
           </div>
