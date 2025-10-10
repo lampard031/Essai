@@ -40,7 +40,7 @@ export const translations = {
     // Winners Section
     winners: {
       badge: 'GAGNANTS DE LA SEMAINE',
-      title: 'Nos Champions',
+      title: 'Nos Gagnants',
       description: 'Découvrez nos derniers grands gagnants et rejoignez-les à nos tables de jeu exceptionnelles',
       tryLuck: 'Tentez Votre Chance',
       nextWinner: 'Vous pourriez être le prochain grand gagnant!'
