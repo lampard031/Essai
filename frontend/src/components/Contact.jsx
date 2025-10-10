@@ -143,7 +143,7 @@ const Contact = () => {
                       </div>
                       <Button 
                         className="bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-bold px-4 py-2 rounded-xl shadow-xl transition-all duration-300 transform hover:scale-105"
-                        onClick={openGoogleMaps}
+                        onClick={openLocation}
                       >
                         <MapPin className="h-4 w-4 mr-2" />
                         {t('footer.viewMap')}
