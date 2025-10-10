@@ -107,8 +107,8 @@ const Hero = () => {
             </h2>
           </div>
 
-          {/* Key Features Mobile */}
-          <div className="grid grid-cols-1 gap-6 mb-12">
+          {/* Key Features Mobile - Centré */}
+          <div className="grid grid-cols-1 gap-4 mb-8 max-w-sm mx-auto">
             <div className="bg-gradient-to-br from-black via-gray-900/90 to-black backdrop-blur-sm rounded-2xl p-6 border-2 border-yellow-500/40 shadow-2xl">
               <div className="bg-yellow-400 rounded-full p-3 w-fit mx-auto mb-4">
                 <Trophy className="h-8 w-8 text-black" />
