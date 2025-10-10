@@ -21,9 +21,9 @@ export const translations = {
       subtitle: 'CASINO • OKA',
       description: 'Découvrez l\'expérience ultime du jeu dans un cadre exceptionnel au cœur d\'Oka, Québec. Machines à sous, tables de jeu, restaurant gastronomique et promotions exclusives vous attendent.',
       features: {
-        machines: '300+ Machines',
+        machines: '130+ Machines',
         machinesDesc: 'Machines à sous modernes avec jackpots progressifs',
-        machinesBadge: '300+ MACHINES',
+        machinesBadge: '130+ MACHINES',
         promotions: 'Promotions Exclusives',
         promotionsDesc: '20 000$ en prix à gagner chaque mois',
         promotionsBadge: 'PROMOS QUOTIDIENNES',
