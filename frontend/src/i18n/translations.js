@@ -266,7 +266,7 @@ export const translations = {
     // Winners Section
     winners: {
       badge: 'WEEKLY WINNERS',
-      title: 'Our Champions', 
+      title: 'Our Winners', 
       description: 'Discover our latest big winners and join them at our exceptional gaming tables',
       tryLuck: 'Try Your Luck',
       nextWinner: 'You could be the next big winner!'
