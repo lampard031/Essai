@@ -85,7 +85,7 @@ const Hero = () => {
         </div>
         
         {/* SECTION 2 MOBILE : Background fixe couleur + tout le reste du contenu */}
-        <div className="bg-gradient-to-br from-gray-900 via-black to-gray-900 px-4 py-8">
+        <div className="bg-gradient-to-br from-gray-900 via-black to-gray-900 px-4 py-4">
           
           {/* Casino Oka Title + Description */}
           <div className="text-center mb-8">
