@@ -24,6 +24,17 @@ import { useLanguage } from '../context/LanguageContext';
 
 const Services = () => {
   const { t } = useLanguage();
+  
+  // Fonction pour obtenir les traductions des services
+  const getServiceTranslation = (serviceId) => {
+    const serviceMap = {
+      1: 'slots',
+      2: 'tables', 
+      3: 'events'
+    };
+    const key = serviceMap[serviceId];
+    return key ? t(`services.${key}`) : null;
+  };
   const [hoveredService, setHoveredService] = useState(null);
   const [selectedService, setSelectedService] = useState(null);
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
