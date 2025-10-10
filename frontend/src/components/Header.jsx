@@ -114,11 +114,13 @@ const Header = () => {
       </div>
     </header>
     
-    {/* Menu mobile caché - accessible par swipe ou geste */}
+    {/* Menu mobile caché - accessible en cliquant sur le logo */}
     <div className="lg:hidden">
       <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
         <SheetTrigger asChild>
-          <div className="hidden"></div>
+          <button id="menu-trigger" className="fixed top-4 right-4 w-8 h-8 bg-black/30 backdrop-blur-sm rounded-lg flex items-center justify-center border border-white/10 opacity-30">
+            <Menu className="h-4 w-4 text-white" strokeWidth={2} />
+          </button>
         </SheetTrigger>
         <SheetContent side="right" className="w-80 bg-black/95 backdrop-blur-md border-red-600/20">
           <div className="flex flex-col space-y-6 mt-8">
