@@ -73,7 +73,7 @@ export const mockData = {
     {
       id: 1,
       title: "Machines à Sous",
-      description: "Plus de 300 machines à sous modernes avec jackpots progressifs",
+      description: "Plus de 130 machines à sous modernes avec jackpots progressifs",
       icon: "Gamepad2",
       features: ["Machines progressives", "Nouveautés régulières", "Différents thèmes", "Mise de 0.01$ à 25$"],
       image: "https://images.unsplash.com/photo-1596838132731-3301c3fd4317?w=400&h=250&fit=crop"
@@ -81,42 +81,18 @@ export const mockData = {
     {
       id: 2,
       title: "Tables de Jeu",
-      description: "Poker, Blackjack, Roulette et autres jeux de table classiques",
+      description: "Blackjack, Roulette et Baccarat électroniques",
       icon: "Spade",
-      features: ["Poker Texas Hold'em", "Blackjack", "Roulette française", "Baccarat"],
+      features: ["Blackjack électronique", "Roulette électronique", "Baccarat électronique", "Mise minimale 1$"],
       image: "https://images.unsplash.com/photo-1541490554-bc6767ba0db7?w=400&h=250&fit=crop"
     },
     {
       id: 3,
-      title: "Restaurant",
-      description: "Menu gastronomique et promotions spéciales toute la semaine",
-      icon: "Utensils",
-      features: ["Lunch gratuit vendredi", "Homard 22$ jeudi", "AYCE 25$ mardi", "Vin 50% off"],
-      image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&h=250&fit=crop"
-    },
-    {
-      id: 4,
-      title: "Bar & Spectacles",
+      title: "Événements",
       description: "Ambiance festive avec spectacles en direct et cocktails signature",
       icon: "Music",
       features: ["Spectacles live", "DJ weekends", "Cocktails signature", "Happy hour"],
       image: "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=400&h=250&fit=crop"
-    },
-    {
-      id: 5,
-      title: "Événements Privés",
-      description: "Salles privées pour vos célébrations et événements corporatifs",
-      icon: "Calendar",
-      features: ["Salles privées", "Forfaits groupe", "Événements corporatifs", "Anniversaires"],
-      image: "https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=400&h=250&fit=crop"
-    },
-    {
-      id: 6,
-      title: "Programme VIP",
-      description: "Avantages exclusifs pour nos membres privilégiés",
-      icon: "Crown",
-      features: ["Points fidélité", "Bonus exclusifs", "Invitations spéciales", "Service personnalisé"],
-      image: "https://images.unsplash.com/photo-1549057446-9f5c6ac91a04?w=400&h=250&fit=crop"
     }
   ],
 
