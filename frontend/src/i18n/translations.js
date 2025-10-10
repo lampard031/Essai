@@ -480,6 +480,20 @@ export const translations = {
         ongoing: 'Ongoing',
         active: 'Active',
         upcoming: 'Upcoming'
+      },
+      content: {
+        doubleUp: {
+          title: 'Double Up Friday',
+          description: 'Your $25 bet becomes $50'
+        },
+        jackpot: {
+          title: 'Progressive Jackpot',
+          description: 'Over $50,000 to win'
+        },
+        brunch: {
+          title: 'Sunday Brunch',
+          description: 'Special weekend menu'
+        }
       }
     },
 
