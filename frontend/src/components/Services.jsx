@@ -97,7 +97,7 @@ const Services = () => {
   };
 
   return (
-    <section id="services" className="py-20 bg-gradient-to-br from-black via-red-950/20 to-black">
+    <section id="services" className="py-8 lg:py-20 bg-gradient-to-br from-black via-red-950/20 to-black">
       <div className="container mx-auto px-4">
         {/* Section Header Spectaculaire */}
         <div className="text-center mb-16">
