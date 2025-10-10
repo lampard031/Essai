@@ -114,29 +114,40 @@ const Header = () => {
       </div>
     </header>
     
-    {/* Boutons flottants pour mobile seulement */}
-    <div className="lg:hidden flex items-center justify-end fixed top-4 right-4 z-50 space-x-4">
-      {/* Bouton Visite avec icône maps */}
-      <div 
-        className="flex flex-col items-center cursor-pointer group"
-        onClick={openLocation}
-      >
-        <div className="w-12 h-12 bg-black/70 backdrop-blur-sm rounded-lg flex items-center justify-center hover:bg-black/80 transition-all duration-300 border border-white/10">
-          <MapPin className="h-5 w-5 text-white" strokeWidth={2} />
-        </div>
-        <span className="text-xs text-white mt-1 font-medium">{t('nav.visit')}</span>
+    {/* Logo centré et boutons pour mobile */}
+    <div className="lg:hidden fixed top-4 left-0 right-0 z-50 flex items-center justify-between px-4">
+      {/* Logo centré */}
+      <div className="flex-1 flex justify-center">
+        <img 
+          src="https://customer-assets.emergentagent.com/job_bfcf573f-3f35-45ed-8482-517185aee71f/artifacts/89y4fcq0_Untitled%20design%20%281%29.png" 
+          alt="TRIPLE 7 Casino" 
+          className="h-16 w-auto drop-shadow-2xl"
+        />
       </div>
 
-      {/* Bouton Menu avec 3 lignes */}
-      <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
-        <SheetTrigger asChild>
-          <div className="flex flex-col items-center cursor-pointer group">
-            <div className="w-12 h-12 bg-black/70 backdrop-blur-sm rounded-lg flex items-center justify-center hover:bg-black/80 transition-all duration-300 border border-white/10">
-              <Menu className="h-5 w-5 text-white" strokeWidth={2} />
-            </div>
-            <span className="text-xs text-white mt-1 font-medium">Menu</span>
+      {/* Boutons à droite */}
+      <div className="flex items-center space-x-4">
+        {/* Bouton Visite avec icône maps */}
+        <div 
+          className="flex flex-col items-center cursor-pointer group"
+          onClick={openLocation}
+        >
+          <div className="w-12 h-12 bg-black/70 backdrop-blur-sm rounded-lg flex items-center justify-center hover:bg-black/80 transition-all duration-300 border border-white/10">
+            <MapPin className="h-5 w-5 text-white" strokeWidth={2} />
           </div>
-        </SheetTrigger>
+          <span className="text-xs text-white mt-1 font-medium">{t('nav.visit')}</span>
+        </div>
+
+        {/* Bouton Menu avec 3 lignes */}
+        <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
+          <SheetTrigger asChild>
+            <div className="flex flex-col items-center cursor-pointer group">
+              <div className="w-12 h-12 bg-black/70 backdrop-blur-sm rounded-lg flex items-center justify-center hover:bg-black/80 transition-all duration-300 border border-white/10">
+                <Menu className="h-5 w-5 text-white" strokeWidth={2} />
+              </div>
+              <span className="text-xs text-white mt-1 font-medium">Menu</span>
+            </div>
+          </SheetTrigger>
         <SheetContent side="right" className="w-80 bg-black/95 backdrop-blur-md border-red-600/20">
           <div className="flex flex-col space-y-6 mt-8">
             {/* Logo dans le menu */}
