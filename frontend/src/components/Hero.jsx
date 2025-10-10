@@ -78,6 +78,19 @@ const Hero = () => {
         {/* SECTION 2 MOBILE : Background fixe couleur + tout le reste du contenu */}
         <div className="bg-gradient-to-br from-gray-900 via-black to-gray-900 px-4 py-8">
           
+          {/* Casino Oka Title + Description */}
+          <div className="text-center mb-8">
+            <h1 className="text-4xl md:text-5xl font-black tracking-tight mb-4">
+              <span className="text-transparent bg-gradient-to-r from-yellow-400 via-yellow-500 to-red-500 bg-clip-text drop-shadow-2xl">
+                CASINO OKA
+              </span>
+            </h1>
+            <p className="text-lg text-white font-bold max-w-md mx-auto text-center drop-shadow-lg mb-6">
+              {t('hero.description')}
+            </p>
+            <div className="h-2 w-20 bg-gradient-to-r from-yellow-400 to-red-500 mx-auto rounded-full"></div>
+          </div>
+
           {/* Subtitle et badge */}
           <div className="text-center mb-8">
             <h2 className="text-2xl md:text-3xl font-black text-white drop-shadow-lg mb-4">
