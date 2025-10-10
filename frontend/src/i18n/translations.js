@@ -240,9 +240,9 @@ export const translations = {
       subtitle: 'CASINO • OKA',
       description: 'Discover the ultimate gaming experience in an exceptional setting in the heart of Oka, Quebec. Slot machines, gaming tables, gourmet restaurant and exclusive promotions await you.',
       features: {
-        machines: '300+ Machines',
+        machines: '130+ Machines',
         machinesDesc: 'Modern slot machines with progressive jackpots',
-        machinesBadge: '300+ MACHINES',
+        machinesBadge: '130+ MACHINES',
         promotions: 'Exclusive Promotions',
         promotionsDesc: '$20,000 in prizes to win every month',
         promotionsBadge: 'DAILY PROMOS',
