@@ -72,20 +72,7 @@ const Hero = () => {
             <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1596838132731-3301c3fd4317?w=1920&h=1080&fit=crop')] bg-cover bg-center opacity-30"></div>
           </div>
 
-          {/* Texte Casino Oka au centre */}
-          <div className="absolute inset-0 z-20 flex items-center justify-center px-4">
-            <div className="text-center max-w-md">
-              <h1 className="text-4xl md:text-5xl font-black tracking-tight mb-4">
-                <span className="text-transparent bg-gradient-to-r from-yellow-400 via-yellow-500 to-red-500 bg-clip-text drop-shadow-2xl">
-                  CASINO OKA
-                </span>
-              </h1>
-              <p className="text-lg text-white font-bold max-w-sm mx-auto text-center drop-shadow-lg">
-                {t('hero.description')}
-              </p>
-              <div className="h-2 w-20 bg-gradient-to-r from-yellow-400 to-red-500 mx-auto rounded-full mt-4"></div>
-            </div>
-          </div>
+          {/* Hero vide - seulement la vidéo */}
         </div>
         
         {/* SECTION 2 MOBILE : Background fixe couleur + tout le reste du contenu */}
