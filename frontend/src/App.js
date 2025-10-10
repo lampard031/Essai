@@ -18,9 +18,9 @@ const HomePage = () => (
     <Header />
     <main>
       <Hero />
-      <WinnersCarousel />
-      <Services />
       <Events />
+      <Services />
+      <WinnersCarousel />
       <Contact />
     </main>
     <Footer />
