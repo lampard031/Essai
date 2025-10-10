@@ -101,11 +101,6 @@ const Hero = () => {
             </h2>
           </div>
 
-          {/* Description Mobile */}
-          <p className="text-lg text-white font-bold mb-8 max-w-2xl mx-auto text-center drop-shadow-lg">
-            {t('hero.description')}
-          </p>
-
           {/* Key Features Mobile */}
           <div className="grid grid-cols-1 gap-6 mb-12">
             <div className="bg-gradient-to-br from-black via-gray-900/90 to-black backdrop-blur-sm rounded-2xl p-6 border-2 border-yellow-500/40 shadow-2xl">
