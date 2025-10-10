@@ -114,28 +114,11 @@ const Header = () => {
       </div>
     </header>
     
-    {/* Boutons mobiles seulement - sans logo */}
-    <div className="lg:hidden fixed top-4 left-0 right-0 z-50 flex items-center justify-between px-4">
-      {/* Bouton Visite à GAUCHE */}
-      <div 
-        className="flex flex-col items-center cursor-pointer group"
-        onClick={openLocation}
-      >
-        <div className="w-12 h-12 bg-black/70 backdrop-blur-sm rounded-lg flex items-center justify-center hover:bg-black/80 transition-all duration-300 border border-white/10">
-          <MapPin className="h-5 w-5 text-white" strokeWidth={2} />
-        </div>
-        <span className="text-xs text-white mt-1 font-medium">{t('nav.visit')}</span>
-      </div>
-
-      {/* Bouton Menu à DROITE */}
+    {/* Menu mobile caché - accessible par swipe ou geste */}
+    <div className="lg:hidden">
       <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
         <SheetTrigger asChild>
-          <div className="flex flex-col items-center cursor-pointer group">
-            <div className="w-12 h-12 bg-black/70 backdrop-blur-sm rounded-lg flex items-center justify-center hover:bg-black/80 transition-all duration-300 border border-white/10">
-              <Menu className="h-5 w-5 text-white" strokeWidth={2} />
-            </div>
-            <span className="text-xs text-white mt-1 font-medium">Menu</span>
-          </div>
+          <div className="hidden"></div>
         </SheetTrigger>
         <SheetContent side="right" className="w-80 bg-black/95 backdrop-blur-md border-red-600/20">
           <div className="flex flex-col space-y-6 mt-8">
