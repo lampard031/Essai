@@ -83,7 +83,7 @@ const Events = () => {
   const currentEvent = events[currentEventIndex];
 
   return (
-    <section id="events" className="py-20 bg-gradient-to-br from-black via-gray-900 to-black relative">
+    <section id="events" className="py-8 lg:py-20 bg-gradient-to-br from-black via-gray-900 to-black relative">
       <div className="container mx-auto px-4">
         
         {/* Section Header Spectaculaire */}
