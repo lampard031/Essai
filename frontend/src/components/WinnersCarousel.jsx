@@ -10,6 +10,7 @@ const WinnersCarousel = () => {
   const { t, language } = useLanguage();
   const [currentSlide, setCurrentSlide] = useState(0);
   const [isAutoPlay, setIsAutoPlay] = useState(true);
+  const [selectedWinner, setSelectedWinner] = useState(null);
 
   const winners = mockData.weeklyWinners;
 
