@@ -263,38 +263,20 @@ const Contact = () => {
                       </div>
                     </div>
 
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                      <div>
-                        <label className="block text-white/80 text-sm font-medium mb-2">
-                          <Phone className="h-4 w-4 inline mr-2" />
-                          {t('contact.form.phone')}
-                        </label>
-                        <Input
-                          type="tel"
-                          name="phone"
-                          value={formData.phone}
-                          onChange={handleInputChange}
-                          className="bg-black/50 border-white/20 text-white placeholder:text-white/50 focus:border-yellow-400"
-                          placeholder="(450) 000-0000"
-                          disabled={isSubmitting}
-                        />
-                      </div>
-                      <div>
-                        <label className="block text-white/80 text-sm font-medium mb-2">{t('contact.form.service')}</label>
-                        <select
-                          name="service"
-                          value={formData.service}
-                          onChange={handleInputChange}
-                          className="w-full bg-black/50 border border-white/20 text-white rounded-md px-3 py-2 focus:border-yellow-400 focus:outline-none disabled:opacity-50"
-                          disabled={isSubmitting}
-                        >
-                          <option value="">{t('contact.form.services.default')}</option>
-                          <option value="reservation-table">{t('contact.form.services.table')}</option>
-                          <option value="reservation-restaurant">{t('contact.form.services.restaurant')}</option>
-                          <option value="evenement-prive">{t('contact.form.services.private')}</option>
-                          <option value="information">{t('contact.form.services.info')}</option>
-                        </select>
-                      </div>
+                    <div>
+                      <label className="block text-white/80 text-sm font-medium mb-2">
+                        <Phone className="h-4 w-4 inline mr-2" />
+                        {t('contact.form.phone')}
+                      </label>
+                      <Input
+                        type="tel"
+                        name="phone"
+                        value={formData.phone}
+                        onChange={handleInputChange}
+                        className="bg-black/50 border-white/20 text-white placeholder:text-white/50 focus:border-yellow-400"
+                        placeholder="(450) 000-0000"
+                        disabled={isSubmitting}
+                      />
                     </div>
 
                     <div>
