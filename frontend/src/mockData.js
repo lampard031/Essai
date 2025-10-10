@@ -127,12 +127,8 @@ export const mockData = {
 
   // Heures d'ouverture
   openingHours: {
-    lundi: "9h00 - 22h00",
-    mardi: "9h00 - 22h00", 
-    mercredi: "9h00 - 22h00",
-    jeudi: "9h00 - 2h00",
-    vendredi: "9h00 - 2h00",
-    samedi: "9h00 - 2h00",
-    dimanche: "9h00 - 0h00"
+    "lundi-mercredi": "9h00 - 22h00",
+    "jeudi-samedi": "9h00 - 2h00",
+    "dimanche": "9h00 - 0h00"
   }
 };
