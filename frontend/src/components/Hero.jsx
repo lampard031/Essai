@@ -137,13 +137,17 @@ const Hero = () => {
                 <span className="text-red-400 font-bold text-sm">{t('hero.features.promotionsBadge')}</span>
               </div>
             </div>
-            <div className="bg-gradient-to-br from-black via-gray-900/90 to-black backdrop-blur-sm rounded-2xl p-6 border-2 border-yellow-500/40 shadow-2xl">
-              <div className="bg-yellow-400 rounded-full p-3 w-fit mx-auto mb-4">
-                <Clock className="h-8 w-8 text-black" />
+            <div className="bg-black/30 backdrop-blur-sm rounded-xl p-4 border border-white/10 shadow-xl text-center">
+              <div className="flex flex-col items-center gap-2 mb-3">
+                <div className="w-10 h-10 bg-gradient-to-br from-yellow-500/20 to-red-500/20 rounded-lg flex items-center justify-center border border-yellow-500/30">
+                  <span className="text-xl">⏰</span>
+                </div>
+                <div className="text-center">
+                  <h3 className="text-lg font-bold text-white">{t('hero.features.hours')}</h3>
+                  <p className="text-white/70 text-sm">{t('hero.features.hoursDesc')}</p>
+                </div>
               </div>
-              <h3 className="text-lg font-black text-white mb-2 text-center drop-shadow-lg">⏰ {t('hero.features.hours')}</h3>
-              <p className="text-white/90 text-center font-medium text-sm">{t('hero.features.hoursDesc')}</p>
-              <div className="mt-3 bg-yellow-500/20 rounded-lg px-3 py-1 text-center">
+              <div className="text-center">
                 <span className="text-yellow-400 font-bold text-sm">{t('hero.features.hoursBadge')}</span>
               </div>
             </div>
