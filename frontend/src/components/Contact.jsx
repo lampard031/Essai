@@ -32,8 +32,7 @@ const Contact = () => {
     name: '',
     email: '',
     phone: '',
-    message: '',
-    service: ''
+    message: ''
   });
   const [formSubmitted, setFormSubmitted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
