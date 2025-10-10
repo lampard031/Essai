@@ -91,7 +91,7 @@ const Header = () => {
             <img 
               src="https://customer-assets.emergentagent.com/job_bfcf573f-3f35-45ed-8482-517185aee71f/artifacts/89y4fcq0_Untitled%20design%20%281%29.png" 
               alt="TRIPLE 7 Casino" 
-              className="h-16 w-auto"
+              className="h-32 w-auto"
             />
           </div>
 
