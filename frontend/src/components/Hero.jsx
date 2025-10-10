@@ -72,17 +72,18 @@ const Hero = () => {
             <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1596838132731-3301c3fd4317?w=1920&h=1080&fit=crop')] bg-cover bg-center opacity-30"></div>
           </div>
 
-          {/* Logo seulement au centre */}
+          {/* Texte Casino Oka au centre */}
           <div className="absolute inset-0 z-20 flex items-center justify-center">
             <div className="text-center">
-              {/* Logo du casino plus gros */}
-              <div>
-                <img 
-                  src="https://customer-assets.emergentagent.com/job_bfcf573f-3f35-45ed-8482-517185aee71f/artifacts/89y4fcq0_Untitled%20design%20%281%29.png" 
-                  alt="TRIPLE 7 Casino" 
-                  className="h-32 w-auto mx-auto drop-shadow-2xl"
-                />
-              </div>
+              <h1 className="text-4xl md:text-5xl font-black tracking-tight mb-2">
+                <span className="text-transparent bg-gradient-to-r from-yellow-400 via-yellow-500 to-red-500 bg-clip-text drop-shadow-2xl">
+                  CASINO OKA
+                </span>
+              </h1>
+              <h2 className="text-xl md:text-2xl font-bold text-white drop-shadow-lg">
+                Découvrez l'expérience
+              </h2>
+              <div className="h-2 w-20 bg-gradient-to-r from-yellow-400 to-red-500 mx-auto rounded-full mt-3"></div>
             </div>
           </div>
         </div>
