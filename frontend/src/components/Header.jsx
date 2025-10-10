@@ -39,22 +39,16 @@ const Header = () => {
       href: '#hero'
     },
     { 
-      id: 'gagnants', 
-      label: t('nav.winners'),
+      id: 'promotions', 
+      label: t('nav.promotions'),
       hasDropdown: false,
-      href: '#winners'
+      href: '#events'
     },
     { 
       id: 'services', 
       label: t('nav.services'),
       hasDropdown: false,
       href: '#services'
-    },
-    { 
-      id: 'events', 
-      label: t('nav.events'),
-      hasDropdown: false,
-      href: '#events'
     },
     { 
       id: 'contact', 
