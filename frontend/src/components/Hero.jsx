@@ -75,14 +75,11 @@ const Hero = () => {
           {/* Texte Casino Oka au centre */}
           <div className="absolute inset-0 z-20 flex items-center justify-center px-4">
             <div className="text-center max-w-md">
-              <h1 className="text-4xl md:text-5xl font-black tracking-tight mb-2">
+              <h1 className="text-4xl md:text-5xl font-black tracking-tight mb-4">
                 <span className="text-transparent bg-gradient-to-r from-yellow-400 via-yellow-500 to-red-500 bg-clip-text drop-shadow-2xl">
                   CASINO OKA
                 </span>
               </h1>
-              <h2 className="text-xl md:text-2xl font-bold text-white drop-shadow-lg mb-4">
-                Découvrez l'expérience
-              </h2>
               <p className="text-lg text-white font-bold max-w-sm mx-auto text-center drop-shadow-lg">
                 {t('hero.description')}
               </p>
