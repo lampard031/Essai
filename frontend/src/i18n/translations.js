@@ -298,6 +298,21 @@ export const translations = {
       reserveService: 'Reserve This Service',
       characteristics: 'Features',
       premiumCharacteristics: 'Premium Features',
+      slots: {
+        title: 'Slot Machines',
+        description: 'Over 130+ modern slot machines with progressive jackpots',
+        features: ['Progressive machines', 'Regular updates', 'Different themes', 'Bet from $0.01 to $25']
+      },
+      tables: {
+        title: 'Gaming Tables', 
+        description: 'Electronic Blackjack, Roulette and Baccarat',
+        features: ['Electronic Blackjack', 'Electronic Roulette', 'Electronic Baccarat', 'Minimum bet $1']
+      },
+      events: {
+        title: 'Events',
+        description: 'Festive atmosphere with live shows and signature cocktails',
+        features: ['Live shows', 'Weekend DJs', 'Signature cocktails', 'Happy hour']
+      },
       reserve: 'Reserve',
       openingHours: 'Opening Hours',
       contactReservation: 'Contact & Reservation',
