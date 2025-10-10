@@ -58,8 +58,8 @@ const Hero = () => {
               preload="metadata"
               poster="https://images.unsplash.com/photo-1596838132731-3301c3fd4317?w=1920&h=1080&fit=crop"
             >
-              <source src="/casino-video.mp4" type="video/mp4" />
-              <source src="./casino-video.mp4" type="video/mp4" />
+              <source src="/hero-mobile.mp4" type="video/mp4" />
+              <source src="./hero-mobile.mp4" type="video/mp4" />
               Votre navigateur ne supporte pas la lecture vidéo.
             </video>
             
