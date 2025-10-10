@@ -167,7 +167,12 @@ const Contact = () => {
                 <CardContent className="space-y-4">
                   <div>
                     <p className="text-white/60 text-sm">{t('contact.form.phone')}</p>
-                    <p className="text-white font-semibold text-lg">{mockData.casinoInfo.phone}</p>
+                    <a 
+                      href={`tel:${mockData.casinoInfo.phone}`}
+                      className="text-white font-semibold text-lg hover:text-yellow-400 transition-colors duration-300 cursor-pointer"
+                    >
+                      {mockData.casinoInfo.phone}
+                    </a>
                   </div>
                   <div>
                     <p className="text-white/60 text-sm">{t('contact.form.email')}</p>
