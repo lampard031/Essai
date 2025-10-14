@@ -154,24 +154,7 @@ const Hero = () => {
             </div>
           </div>
 
-          {/* CTA Buttons Mobile */}
-          <div className="flex flex-col gap-4 justify-center items-center">
-            <Button 
-              size="lg"
-              className="w-full max-w-sm bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-black text-lg px-8 py-4 rounded-xl shadow-2xl transition-all duration-300 transform hover:scale-105"
-              onClick={() => scrollToSection('#contact')}
-            >
-              🎰 {t('hero.cta.reserve')} 🎰
-            </Button>
-            <Button 
-              size="lg" 
-              variant="outline"
-              className="w-full max-w-sm bg-transparent border-2 border-yellow-400 text-yellow-400 hover:bg-yellow-400 hover:text-black font-black text-lg px-8 py-4 rounded-xl shadow-2xl transition-all duration-300 transform hover:scale-105 backdrop-blur-sm"
-              onClick={() => scrollToSection('#winners')}
-            >
-              🏆 {t('nav.winners').toUpperCase()} 🏆
-            </Button>
-          </div>
+          {/* CTA Buttons supprimés pour hero épuré */}
         </div>
       </div>
 
