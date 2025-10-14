@@ -82,10 +82,10 @@ const WinnersCarousel = () => {
                 <Card key={winner.id} className="bg-gradient-to-br from-black via-gray-900/90 to-black backdrop-blur-sm border-2 border-yellow-500/30 hover:border-yellow-400/60 transition-all duration-300 transform hover:scale-105 shadow-2xl hover:shadow-yellow-500/20">
                   <CardContent className="p-6">
                     <div className="text-center space-y-4">
-                      {/* Winner Photo */}
+                      {/* Winner Photo - Plus grande */}
                       <div className="relative mx-auto w-fit">
                         <div 
-                          className="w-24 h-24 rounded-lg overflow-hidden border-4 border-yellow-400 shadow-xl shadow-yellow-500/25 cursor-pointer transition-transform duration-300 hover:scale-105"
+                          className="w-32 h-32 rounded-lg overflow-hidden border-4 border-yellow-400 shadow-xl shadow-yellow-500/25 cursor-pointer transition-transform duration-300 hover:scale-105"
                           onClick={() => setSelectedWinner(winner)}
                         >
                           <img 
@@ -94,8 +94,8 @@ const WinnersCarousel = () => {
                             className="w-full h-full object-cover"
                           />
                         </div>
-                        <div className="absolute -top-2 -right-2 bg-yellow-400 rounded-full p-1 shadow-lg">
-                          <Trophy className="h-4 w-4 text-black" />
+                        <div className="absolute -top-2 -right-2 bg-yellow-400 rounded-full p-2 shadow-lg">
+                          <Trophy className="h-5 w-5 text-black" />
                         </div>
                       </div>
 
